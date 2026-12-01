@@ -1,0 +1,3 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+census_kdd_A30,DivExplorer,DivExplorer,88.88081474999854,88.88081474999854,10.26593017578125,7938228,124,124,100.0,100.0,0,
+census_kdd_A30,MCTS,DivExplorer,11.222898791998887,3.3549833340002806,0.3705596923828125,10424,114,124,91.93548387096774,90.0,0,"iterazioni=7048, valutazioni=154608, nodi=4925, frequenti=10424, fermato_da=pazienza"

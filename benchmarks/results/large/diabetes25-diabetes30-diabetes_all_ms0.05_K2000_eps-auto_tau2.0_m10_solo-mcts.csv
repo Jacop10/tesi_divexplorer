@@ -1,0 +1,7 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+diabetes_A25,DivExplorer,DivExplorer,58.63949474999936,58.63949474999936,1.0159149169921875,208929,25,25,100.0,100.0,0,
+diabetes_A25,MCTS,DivExplorer,3.9330797500006156,2.1160876250014553,0.237274169921875,10062,25,25,100.0,100.0,0,"iterazioni=8176, valutazioni=157600, nodi=5369, frequenti=10062, fermato_da=pazienza"
+diabetes_A30,DivExplorer,DivExplorer,215.22465779200138,215.22465779200138,6.3376922607421875,4452189,26,26,100.0,100.0,0,
+diabetes_A30,MCTS,DivExplorer,5.449094416999287,2.101053291999051,0.2620391845703125,19173,26,26,100.0,100.0,0,"iterazioni=7636, valutazioni=158613, nodi=5939, frequenti=19173, fermato_da=pazienza"
+diabetes_Aall,DivExplorer,DivExplorer,1470.0907645419993,1470.0907645419993,8.758712768554688,34370104,28,28,100.0,100.0,0,
+diabetes_Aall,MCTS,DivExplorer,6.675834625000789,2.660645208999995,0.296295166015625,24340,28,28,100.0,100.0,0,"iterazioni=8030, valutazioni=176993, nodi=6352, frequenti=24340, fermato_da=pazienza"

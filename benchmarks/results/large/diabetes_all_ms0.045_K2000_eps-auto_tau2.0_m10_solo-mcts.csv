@@ -1,0 +1,3 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+diabetes_Aall,DivExplorer,unione,,,,,,,,,,timeout (3600 s)
+diabetes_Aall,MCTS,unione,7.1363460829998075,3.880289583001286,0.3006591796875,25344.0,31.0,31.0,100.0,100.0,,"iterazioni=8809, valutazioni=180678, nodi=7084, frequenti=25344, fermato_da=pazienza"

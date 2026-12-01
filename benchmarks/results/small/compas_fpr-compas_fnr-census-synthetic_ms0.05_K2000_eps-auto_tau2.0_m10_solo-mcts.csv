@@ -1,0 +1,9 @@
+dataset,algoritmo,tempo_s,t_ultimo_s,frequenti,frequenti_su,importanti,importanti_su,recall_%,top10_%,falsi,max_diff_div,note
+compas_fpr,DivExplorer,0.04520487499939918,0.04520487499939918,315,315,10,10,100.0,100.0,0,0.0,
+compas_fpr,MCTS,0.04980970899850945,0.005681833999915398,315,315,10,10,100.0,100.0,0,0.0,"iterazioni=1123, valutazioni=1629, nodi=316, frequenti=315, fermato_da=albero esaurito"
+compas_fnr,DivExplorer,0.04466570900149236,0.04466570900149236,315,315,36,36,100.0,100.0,0,0.0,
+compas_fnr,MCTS,0.04773212500003865,0.014407000000574044,315,315,36,36,100.0,100.0,0,0.0,"iterazioni=1122, valutazioni=1631, nodi=316, frequenti=315, fermato_da=albero esaurito"
+census,DivExplorer,0.5159366669995507,0.5159366669995507,44,44,33,33,100.0,100.0,0,0.0,
+census,MCTS,0.11712387499937904,0.08897712500038324,44,44,33,33,100.0,100.0,0,0.0,"iterazioni=103, valutazioni=2605, nodi=45, frequenti=44, fermato_da=albero esaurito"
+synthetic_small,DivExplorer,0.5383762499986915,0.5383762499986915,2084,2084,94,94,100.0,100.0,0,0.0,
+synthetic_small,MCTS,0.6618370409996714,0.462159040998813,2084,2084,94,94,100.0,100.0,0,0.0,"iterazioni=8939, valutazioni=21955, nodi=2085, frequenti=2084, fermato_da=albero esaurito"

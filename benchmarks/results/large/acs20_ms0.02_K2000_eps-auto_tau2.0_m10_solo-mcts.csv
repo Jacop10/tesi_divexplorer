@@ -1,0 +1,3 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+acs_A20,DivExplorer,DivExplorer,39.01845270800004,39.01845270800004,3.7889251708984375,2118717,3340,3340,100.0,100.0,0,
+acs_A20,MCTS,DivExplorer,38.83649074999994,37.63639179200072,1.1369476318359375,91642,2066,3340,61.8562874251497,100.0,0,"iterazioni=147020, valutazioni=1186035, nodi=53202, frequenti=91642, fermato_da=pazienza"

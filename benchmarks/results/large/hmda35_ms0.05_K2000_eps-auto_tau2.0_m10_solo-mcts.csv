@@ -1,0 +1,3 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+hmda_NY2022_A35,DivExplorer,DivExplorer,524.6384999170004,524.6384999170004,10.11090087890625,5843971,268,268,100.0,100.0,0,
+hmda_NY2022_A35,MCTS,DivExplorer,57.01204295900243,46.01760450000074,0.84271240234375,56002,261,268,97.38805970149254,100.0,0,"iterazioni=30227, valutazioni=583906, nodi=20625, frequenti=56002, fermato_da=pazienza"

@@ -1,0 +1,4 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+airbnb2_Aall,Random rows,unione,131.6744670420012,130.48697295900274,0.1384124755859375,,7323,7511,97.49700439355611,70.0,,"campioni=223624, frequenti=None, importanti_trovati=7323, fermato_da=pazienza, evaluation=matrix, output=important"
+airbnb2_Aall,Beam search,unione,62.11470220800038,58.25705999999991,5.93731689453125,222635.0,4961,7511,66.04979363600053,100.0,,"passi=2447, valutazioni=4306562, frequenti=222635, riserva=200526, fermato_da=pazienza"
+airbnb2_Aall,MCTS,unione,68.46398870799749,66.33443887500107,1.521270751953125,430530.0,4209,7511,56.037811210225,30.0,,"iterazioni=44655, valutazioni=1388485, nodi=31722, frequenti=430530, fermato_da=pazienza"

@@ -1,0 +1,3 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+airbnb,DivExplorer,DivExplorer,14.799256082998909,14.799256082998909,0.4783477783203125,191986,142,142,100.0,100.0,0,
+airbnb,MCTS,DivExplorer,3.700665874999686,1.5914502500017988,0.160186767578125,11949,137,142,96.47887323943662,70.0,0,"iterazioni=8308, valutazioni=98222, nodi=5709, frequenti=11949, fermato_da=pazienza"
