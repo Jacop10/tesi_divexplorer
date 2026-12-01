@@ -14,7 +14,24 @@ Rispetto a compare.py:
   all'unione e' una stima per eccesso.
 Il processo figlio restituisce solo i sottogruppi importanti (non tutti i
 frequenti), cosi' anche con milioni di frequenti il passaggio dei dati e' leggero.
+
+Riuso di DivExplorer (--riusa-divexplorer): il risultato di DivExplorer (T_min,
+tempo, memoria) dipende solo da dataset, supporto minimo, tau ed eps. Ogni volta che
+DivExplorer finisce, il risultato viene salvato in benchmarks/data_cache/divexplorer/;
+con --riusa-divexplorer, se c'e' gia' un risultato per la stessa combinazione, lo si
+legge da li' invece di rilanciare DivExplorer. Serve per le prove sui parametri degli
+algoritmi (K, m, beam, MCTS), dove il riferimento non cambia. Tempo e memoria di
+DivExplorer nella tabella sono quelli della prova in cui e' stato lanciato davvero.
+
+Match tra i metodi: per ogni dataset si stampa quanti sottogruppi importanti del
+riferimento trova ogni combinazione di metodi (solo random rows, solo beam, solo
+MCTS, due metodi, tutti e tre; con DivExplorer anche "nessuno" = persi da tutti).
+La tabella si salva in results/<gruppo>/..._match.csv. I sottogruppi trovati da ogni
+metodo (con divergenza e istante in cui sono stati trovati) si salvano in
+results/<gruppo>/sottogruppi/, un file .pkl per dataset, per le analisi successive
+(grafici delle divergenze, probabilita').
 """
+import pickle
 import multiprocessing as mp
 import os
 import queue
@@ -108,6 +125,41 @@ def run_isolated(method, df, attrs, outcome, kind, p, timeout):
     return out
 
 
+def _dx_cache_path(name, args, eps):
+    d = os.path.join(HERE, "data_cache", "divexplorer")
+    os.makedirs(d, exist_ok=True)
+    return os.path.join(d, f"{name}_ms{args.min_support}_tau{args.tau}_eps{eps:.6g}.pkl")
+
+
+APPROX = ["Random rows", "Beam search", "MCTS"]
+SHORT = {"Random rows": "random", "Beam search": "beam", "MCTS": "mcts"}
+
+
+def match_rows(name, outs, T_ref, exact):
+    """Per ogni combinazione di metodi approssimati: quanti sottogruppi del riferimento
+    sono trovati ESATTAMENTE da quei metodi (e non dagli altri)."""
+    methods = [m for m in APPROX if m in outs and "errore" not in outs[m]]
+    found = {m: set(outs[m]["div"]) & T_ref for m in methods}
+    counts = {}
+    for I in T_ref:
+        key = tuple(m for m in methods if I in found[m])
+        counts[key] = counts.get(key, 0) + 1
+    rows = []
+    combos = [()] if exact else []          # "nessuno" ha senso solo con T_min esatto
+    for r in range(1, len(methods) + 1):
+        from itertools import combinations
+        combos += list(combinations(methods, r))
+    for key in combos:
+        label = "nessuno" if not key else (
+            "tutti" if len(key) == len(methods) and len(methods) > 1
+            else "solo " + " + ".join(SHORT[m] for m in key))
+        n = counts.get(key, 0)
+        rows.append({"dataset": name, "riferimento": "DivExplorer" if exact else "unione",
+                     "trovati_da": label, "sottogruppi": n,
+                     "percentuale": 100 * n / max(len(T_ref), 1)})
+    return rows
+
+
 def main(group, loaders, doc):
     import argparse
     p = argparse.ArgumentParser(description=doc,
@@ -117,9 +169,14 @@ def main(group, loaders, doc):
                    help="secondi massimi per ogni metodo (default 1800 = 30 minuti)")
     p.add_argument("--skip-divexplorer", action="store_true",
                    help="non lanciare DivExplorer (riferimento = unione dei metodi)")
+    p.add_argument("--riusa-divexplorer", action="store_true",
+                   help="usa il risultato di DivExplorer salvato da una prova precedente "
+                        "con stesso dataset, supporto, tau ed eps (se c'e')")
     args = p.parse_args()
 
-    rows = []
+    rows, match = [], []
+    sub_dir = os.path.join(HERE, "results", group, "sottogruppi")
+    stem = result_name(args, "_noDX" if args.skip_divexplorer else "")[:-4]
     for ds in args.datasets:
         df, attrs, outcome, kind, name = loaders[ds]()
         eps = args.eps if args.eps is not None else (
@@ -136,7 +193,17 @@ def main(group, loaders, doc):
                   [KEY[a] for a in ["random", "beam", "mcts"] if a in args.algorithms]
         outs = {}
         for method in methods:
-            out = run_isolated(method, df, attrs, outcome, kind, params, args.timeout)
+            cache = _dx_cache_path(name, args, eps) if method == "DivExplorer" else None
+            if cache and args.riusa_divexplorer and os.path.exists(cache):
+                with open(cache, "rb") as f:
+                    out = pickle.load(f)
+                out["note"] = "risultato salvato, non rilanciato"
+                print(f"(DivExplorer dalla cache: {os.path.basename(cache)})", flush=True)
+            else:
+                out = run_isolated(method, df, attrs, outcome, kind, params, args.timeout)
+                if cache and "errore" not in out:
+                    with open(cache, "wb") as f:
+                        pickle.dump(out, f)
             outs[method] = out
             if "errore" in out:
                 print(f"{method:12s}: {out['errore']}", flush=True)
@@ -179,6 +246,22 @@ def main(group, loaders, doc):
                         "note": out["note"]})
             rows.append(row)
 
+        # match tra i metodi e sottogruppi salvati per le analisi successive
+        m_rows = match_rows(name, outs, T_ref, exact)
+        match += m_rows
+        print("\nMatch (" + ("su T_min di DivExplorer" if exact else "sull'unione") + "):")
+        for r in m_rows:
+            print(f"  {r['trovati_da']:28s} {r['sottogruppi']:7d}  ({r['percentuale']:.1f}%)")
+        os.makedirs(sub_dir, exist_ok=True)
+        saved = {"dataset": name, "riferimento": "DivExplorer" if exact else "unione",
+                 "eps": eps, "tau": args.tau, "min_support": args.min_support,
+                 "ref_div": ref_div,
+                 "metodi": {m: {"div": o["div"], "t_found": o["t_found"], "tempo": o["tempo"]}
+                            for m, o in outs.items() if "errore" not in o}}
+        path = os.path.join(sub_dir, f"{name}__{stem}.pkl")
+        with open(path, "wb") as f:
+            pickle.dump(saved, f)
+
     table = pd.DataFrame(rows)
     cols = ["dataset", "algoritmo", "riferimento", "tempo_s", "t_ultimo_s", "mem_GB",
             "frequenti", "importanti", "importanti_su", "recall_%", "top10_%", "falsi", "note"]
@@ -193,3 +276,8 @@ def main(group, loaders, doc):
     out = os.path.join(out_dir, result_name(args, "_noDX" if args.skip_divexplorer else ""))
     table.to_csv(out, index=False)
     print(f"\nSalvato in {out}")
+    if match:
+        out_m = out[:-4] + "_match.csv"
+        pd.DataFrame(match).to_csv(out_m, index=False)
+        print(f"Match salvato in {out_m}")
+        print(f"Sottogruppi salvati in {sub_dir}")
