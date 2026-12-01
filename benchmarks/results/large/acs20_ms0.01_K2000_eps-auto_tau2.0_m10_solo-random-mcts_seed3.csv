@@ -1,0 +1,4 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+acs_A20,DivExplorer,DivExplorer,126.79035600000134,126.79035600000134,6.6150665283203125,7223192.0,6873,6873,100.0,100.0,0,"risultato salvato, non rilanciato"
+acs_A20,Random rows,DivExplorer,68.45465866700033,64.60173304199998,0.19085693359375,,6851,6873,99.67990688200204,100.0,0,"campioni=35886, frequenti=None, importanti_trovati=6851, fermato_da=pazienza, evaluation=matrix, output=important"
+acs_A20,MCTS,DivExplorer,78.90842737499952,76.09095870800047,2.4144134521484375,274899.0,5622,6873,81.79834133566128,100.0,0,"iterazioni=316689, valutazioni=2412450, nodi=142857, frequenti=274899, fermato_da=pazienza"

@@ -1,0 +1,25 @@
+dataset,riferimento,trovati_da,sottogruppi,percentuale
+airbnb2_A20,DivExplorer,nessuno,0,0.0
+airbnb2_A20,DivExplorer,solo random,0,0.0
+airbnb2_A20,DivExplorer,solo beam,0,0.0
+airbnb2_A20,DivExplorer,solo mcts,0,0.0
+airbnb2_A20,DivExplorer,solo random + beam,0,0.0
+airbnb2_A20,DivExplorer,solo random + mcts,7,5.555555555555555
+airbnb2_A20,DivExplorer,solo beam + mcts,0,0.0
+airbnb2_A20,DivExplorer,tutti,119,94.44444444444444
+airbnb2_A25,DivExplorer,nessuno,0,0.0
+airbnb2_A25,DivExplorer,solo random,2,0.6968641114982579
+airbnb2_A25,DivExplorer,solo beam,0,0.0
+airbnb2_A25,DivExplorer,solo mcts,0,0.0
+airbnb2_A25,DivExplorer,solo random + beam,5,1.7421602787456445
+airbnb2_A25,DivExplorer,solo random + mcts,36,12.543554006968641
+airbnb2_A25,DivExplorer,solo beam + mcts,0,0.0
+airbnb2_A25,DivExplorer,tutti,244,85.01742160278745
+airbnb2_A30,DivExplorer,nessuno,0,0.0
+airbnb2_A30,DivExplorer,solo random,25,3.7481259370314843
+airbnb2_A30,DivExplorer,solo beam,0,0.0
+airbnb2_A30,DivExplorer,solo mcts,0,0.0
+airbnb2_A30,DivExplorer,solo random + beam,54,8.095952023988007
+airbnb2_A30,DivExplorer,solo random + mcts,93,13.943028485757122
+airbnb2_A30,DivExplorer,solo beam + mcts,0,0.0
+airbnb2_A30,DivExplorer,tutti,495,74.2128935532234

@@ -1,0 +1,4 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+airbnb,DivExplorer,DivExplorer,73.3701270420006,73.3701270420006,4.008758544921875,2176436.0,923,923,100.0,100.0,0,"risultato salvato, non rilanciato"
+airbnb,Random rows,DivExplorer,12.82307900000069,11.364848500000335,0.113189697265625,,923,923,100.0,100.0,0,"campioni=17406, frequenti=None, importanti_trovati=923, fermato_da=pazienza, evaluation=matrix, output=important"
+airbnb,MCTS,DivExplorer,27.212071584000114,23.856365542000276,0.872039794921875,131073.0,818,923,88.62405200433369,50.0,0,"iterazioni=93155, valutazioni=1065218, nodi=45266, frequenti=131073, fermato_da=pazienza"

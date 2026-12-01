@@ -1,0 +1,17 @@
+dataset,riferimento,trovati_da,sottogruppi,percentuale
+acs_A30,DivExplorer,nessuno,0,0.0
+acs_A30,DivExplorer,solo random,16,0.5718370264474625
+acs_A30,DivExplorer,solo beam,0,0.0
+acs_A30,DivExplorer,solo mcts,1,0.035739814152966405
+acs_A30,DivExplorer,solo random + beam,138,4.932094353109364
+acs_A30,DivExplorer,solo random + mcts,49,1.751250893495354
+acs_A30,DivExplorer,solo beam + mcts,7,0.25017869907076484
+acs_A30,DivExplorer,tutti,2587,92.4588992137241
+census_kdd_A30,DivExplorer,nessuno,0,0.0
+census_kdd_A30,DivExplorer,solo random,0,0.0
+census_kdd_A30,DivExplorer,solo beam,0,0.0
+census_kdd_A30,DivExplorer,solo mcts,0,0.0
+census_kdd_A30,DivExplorer,solo random + beam,10,8.064516129032258
+census_kdd_A30,DivExplorer,solo random + mcts,0,0.0
+census_kdd_A30,DivExplorer,solo beam + mcts,0,0.0
+census_kdd_A30,DivExplorer,tutti,114,91.93548387096774

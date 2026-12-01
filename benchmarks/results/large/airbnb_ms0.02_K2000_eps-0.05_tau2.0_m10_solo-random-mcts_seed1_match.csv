@@ -1,0 +1,5 @@
+dataset,riferimento,trovati_da,sottogruppi,percentuale
+airbnb,DivExplorer,nessuno,0,0.0
+airbnb,DivExplorer,solo random,105,11.375947995666305
+airbnb,DivExplorer,solo mcts,0,0.0
+airbnb,DivExplorer,tutti,818,88.62405200433369

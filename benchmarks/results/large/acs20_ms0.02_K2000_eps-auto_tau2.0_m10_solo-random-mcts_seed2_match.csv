@@ -1,0 +1,5 @@
+dataset,riferimento,trovati_da,sottogruppi,percentuale
+acs_A20,DivExplorer,nessuno,4,0.11976047904191617
+acs_A20,DivExplorer,solo random,1809,54.16167664670659
+acs_A20,DivExplorer,solo mcts,1,0.029940119760479042
+acs_A20,DivExplorer,tutti,1526,45.68862275449102

@@ -31,6 +31,8 @@ from datasets_medium import acs, synthetic_medium
 
 LOADERS = {
     "synthetic25": lambda: synthetic_medium(25),
+    "synthetic15": lambda: synthetic_medium(15),
+    "synthetic20": lambda: synthetic_medium(20),
     "acs15": lambda: acs(15),
     "acs20": lambda: acs(20),
     "acs25": lambda: acs(25),

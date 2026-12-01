@@ -1,5 +1,5 @@
 dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
-acs_A20,DivExplorer,DivExplorer,38.432587625,38.432587625,3.8829345703125,2118717.0,3340,3340,100.0,100.0,0,
-acs_A20,Random rows,DivExplorer,39.11637900000005,35.123499333999916,0.17657470703125,,3334,3340,99.82035928143712,100.0,0,"campioni=19764, frequenti=None, importanti_trovati=3334, fermato_da=pazienza, evaluation=matrix, output=important"
-acs_A20,Beam search,DivExplorer,22.14449650000006,19.61925250000013,1.10052490234375,63544.0,3294,3340,98.62275449101796,100.0,0,"passi=1687, valutazioni=652148, frequenti=63544, riserva=48566, fermato_da=pazienza"
-acs_A20,MCTS,DivExplorer,68.37798929100018,64.94313016600017,1.41650390625,211512.0,2903,3340,86.91616766467065,100.0,0,"iterazioni=146992, valutazioni=1336960, nodi=66164, frequenti=211512, fermato_da=pazienza"
+acs_A20,DivExplorer,DivExplorer,39.01845270800004,39.01845270800004,3.7889251708984375,2118717.0,3340,3340,100.0,100.0,0,"risultato salvato, non rilanciato"
+acs_A20,Random rows,DivExplorer,37.97149845800004,34.17106149999972,0.1724090576171875,,3334,3340,99.82035928143712,100.0,0,"campioni=19764, frequenti=None, importanti_trovati=3334, fermato_da=pazienza, evaluation=matrix, output=important"
+acs_A20,Beam search,DivExplorer,22.607167249999748,19.858508915999664,1.09747314453125,63544.0,3294,3340,98.62275449101796,100.0,0,"passi=1687, valutazioni=652148, frequenti=63544, riserva=48566, fermato_da=pazienza"
+acs_A20,MCTS,DivExplorer,39.50783441700014,38.28685854200012,1.1326446533203125,91642.0,2066,3340,61.8562874251497,100.0,0,"iterazioni=147020, valutazioni=1186035, nodi=53202, frequenti=91642, fermato_da=pazienza"

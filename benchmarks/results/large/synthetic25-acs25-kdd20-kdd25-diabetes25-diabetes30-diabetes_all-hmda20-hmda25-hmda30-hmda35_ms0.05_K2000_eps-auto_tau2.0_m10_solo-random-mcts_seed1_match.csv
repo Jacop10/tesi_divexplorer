@@ -1,0 +1,45 @@
+dataset,riferimento,trovati_da,sottogruppi,percentuale
+synthetic_A25,DivExplorer,nessuno,0,0.0
+synthetic_A25,DivExplorer,solo random,24,21.05263157894737
+synthetic_A25,DivExplorer,solo mcts,0,0.0
+synthetic_A25,DivExplorer,tutti,90,78.94736842105263
+acs_A25,DivExplorer,nessuno,16,0.5985783763561542
+acs_A25,DivExplorer,solo random,1249,46.72652450430228
+acs_A25,DivExplorer,solo mcts,4,0.14964459408903855
+acs_A25,DivExplorer,tutti,1404,52.525252525252526
+census_kdd_A20,DivExplorer,nessuno,0,0.0
+census_kdd_A20,DivExplorer,solo random,0,0.0
+census_kdd_A20,DivExplorer,solo mcts,0,0.0
+census_kdd_A20,DivExplorer,tutti,246,100.0
+census_kdd_A25,DivExplorer,nessuno,1,0.27548209366391185
+census_kdd_A25,DivExplorer,solo random,5,1.3774104683195592
+census_kdd_A25,DivExplorer,solo mcts,0,0.0
+census_kdd_A25,DivExplorer,tutti,357,98.34710743801652
+diabetes_A25,DivExplorer,nessuno,0,0.0
+diabetes_A25,DivExplorer,solo random,0,0.0
+diabetes_A25,DivExplorer,solo mcts,0,0.0
+diabetes_A25,DivExplorer,tutti,25,100.0
+diabetes_A30,DivExplorer,nessuno,0,0.0
+diabetes_A30,DivExplorer,solo random,0,0.0
+diabetes_A30,DivExplorer,solo mcts,0,0.0
+diabetes_A30,DivExplorer,tutti,26,100.0
+diabetes_Aall,DivExplorer,nessuno,0,0.0
+diabetes_Aall,DivExplorer,solo random,0,0.0
+diabetes_Aall,DivExplorer,solo mcts,0,0.0
+diabetes_Aall,DivExplorer,tutti,28,100.0
+hmda_NY2022_A20,DivExplorer,nessuno,0,0.0
+hmda_NY2022_A20,DivExplorer,solo random,0,0.0
+hmda_NY2022_A20,DivExplorer,solo mcts,0,0.0
+hmda_NY2022_A20,DivExplorer,tutti,88,100.0
+hmda_NY2022_A25,DivExplorer,nessuno,0,0.0
+hmda_NY2022_A25,DivExplorer,solo random,0,0.0
+hmda_NY2022_A25,DivExplorer,solo mcts,0,0.0
+hmda_NY2022_A25,DivExplorer,tutti,156,100.0
+hmda_NY2022_A30,DivExplorer,nessuno,0,0.0
+hmda_NY2022_A30,DivExplorer,solo random,1,0.390625
+hmda_NY2022_A30,DivExplorer,solo mcts,0,0.0
+hmda_NY2022_A30,DivExplorer,tutti,255,99.609375
+hmda_NY2022_A35,DivExplorer,nessuno,0,0.0
+hmda_NY2022_A35,DivExplorer,solo random,24,8.955223880597014
+hmda_NY2022_A35,DivExplorer,solo mcts,0,0.0
+hmda_NY2022_A35,DivExplorer,tutti,244,91.04477611940298

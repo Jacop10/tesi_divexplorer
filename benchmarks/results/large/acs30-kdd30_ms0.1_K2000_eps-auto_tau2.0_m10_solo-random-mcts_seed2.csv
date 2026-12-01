@@ -1,0 +1,7 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+acs_A30,DivExplorer,DivExplorer,134.21385391700096,134.21385391700096,10.086318969726562,9323197.0,2798,2798,100.0,100.0,0,"risultato salvato, non rilanciato"
+acs_A30,Random rows,DivExplorer,42.77035462499953,38.77443879199927,0.2263946533203125,,2775,2798,99.17798427448177,50.0,0,"campioni=21281, frequenti=None, importanti_trovati=2775, fermato_da=pazienza, evaluation=matrix, output=important"
+acs_A30,MCTS,DivExplorer,49.296961041999566,47.457854500000394,0.9885711669921875,76001.0,2491,2798,89.02787705503931,0.0,0,"iterazioni=88682, valutazioni=1113353, nodi=41950, frequenti=76001, fermato_da=pazienza"
+census_kdd_A30,DivExplorer,DivExplorer,88.88081474999854,88.88081474999854,10.26593017578125,7938228.0,124,124,100.0,100.0,0,"risultato salvato, non rilanciato"
+census_kdd_A30,Random rows,DivExplorer,13.334326999999575,5.065597916000115,0.3940277099609375,,124,124,100.0,100.0,0,"campioni=3066, frequenti=None, importanti_trovati=124, fermato_da=pazienza, evaluation=matrix, output=important"
+census_kdd_A30,MCTS,DivExplorer,11.258549915999538,4.0213291249992835,0.3554840087890625,10487.0,114,124,91.93548387096774,90.0,0,"iterazioni=7362, valutazioni=154074, nodi=5134, frequenti=10487, fermato_da=pazienza"

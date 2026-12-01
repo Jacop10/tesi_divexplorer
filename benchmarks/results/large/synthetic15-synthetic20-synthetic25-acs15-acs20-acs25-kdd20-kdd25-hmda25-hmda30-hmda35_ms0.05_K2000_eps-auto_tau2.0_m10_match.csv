@@ -1,0 +1,89 @@
+dataset,riferimento,trovati_da,sottogruppi,percentuale
+synthetic_A15,DivExplorer,nessuno,0,0.0
+synthetic_A15,DivExplorer,solo random,0,0.0
+synthetic_A15,DivExplorer,solo beam,0,0.0
+synthetic_A15,DivExplorer,solo mcts,0,0.0
+synthetic_A15,DivExplorer,solo random + beam,1,0.8849557522123894
+synthetic_A15,DivExplorer,solo random + mcts,0,0.0
+synthetic_A15,DivExplorer,solo beam + mcts,0,0.0
+synthetic_A15,DivExplorer,tutti,112,99.11504424778761
+synthetic_A20,DivExplorer,nessuno,0,0.0
+synthetic_A20,DivExplorer,solo random,0,0.0
+synthetic_A20,DivExplorer,solo beam,0,0.0
+synthetic_A20,DivExplorer,solo mcts,0,0.0
+synthetic_A20,DivExplorer,solo random + beam,6,5.217391304347826
+synthetic_A20,DivExplorer,solo random + mcts,0,0.0
+synthetic_A20,DivExplorer,solo beam + mcts,0,0.0
+synthetic_A20,DivExplorer,tutti,109,94.78260869565217
+synthetic_A25,DivExplorer,nessuno,0,0.0
+synthetic_A25,DivExplorer,solo random,0,0.0
+synthetic_A25,DivExplorer,solo beam,0,0.0
+synthetic_A25,DivExplorer,solo mcts,0,0.0
+synthetic_A25,DivExplorer,solo random + beam,24,21.05263157894737
+synthetic_A25,DivExplorer,solo random + mcts,0,0.0
+synthetic_A25,DivExplorer,solo beam + mcts,0,0.0
+synthetic_A25,DivExplorer,tutti,90,78.94736842105263
+acs_A15,DivExplorer,nessuno,0,0.0
+acs_A15,DivExplorer,solo random,0,0.0
+acs_A15,DivExplorer,solo beam,0,0.0
+acs_A15,DivExplorer,solo mcts,0,0.0
+acs_A15,DivExplorer,solo random + beam,0,0.0
+acs_A15,DivExplorer,solo random + mcts,4,1.550387596899225
+acs_A15,DivExplorer,solo beam + mcts,0,0.0
+acs_A15,DivExplorer,tutti,254,98.44961240310077
+acs_A20,DivExplorer,nessuno,0,0.0
+acs_A20,DivExplorer,solo random,4,0.41025641025641024
+acs_A20,DivExplorer,solo beam,0,0.0
+acs_A20,DivExplorer,solo mcts,0,0.0
+acs_A20,DivExplorer,solo random + beam,214,21.94871794871795
+acs_A20,DivExplorer,solo random + mcts,14,1.435897435897436
+acs_A20,DivExplorer,solo beam + mcts,0,0.0
+acs_A20,DivExplorer,tutti,743,76.2051282051282
+acs_A25,DivExplorer,nessuno,0,0.0
+acs_A25,DivExplorer,solo random,16,0.5985783763561542
+acs_A25,DivExplorer,solo beam,13,0.48634493078937524
+acs_A25,DivExplorer,solo mcts,0,0.0
+acs_A25,DivExplorer,solo random + beam,1364,51.02880658436214
+acs_A25,DivExplorer,solo random + mcts,39,1.4590347923681257
+acs_A25,DivExplorer,solo beam + mcts,0,0.0
+acs_A25,DivExplorer,tutti,1241,46.427235316124204
+census_kdd_A20,DivExplorer,nessuno,0,0.0
+census_kdd_A20,DivExplorer,solo random,0,0.0
+census_kdd_A20,DivExplorer,solo beam,0,0.0
+census_kdd_A20,DivExplorer,solo mcts,0,0.0
+census_kdd_A20,DivExplorer,solo random + beam,1,0.4065040650406504
+census_kdd_A20,DivExplorer,solo random + mcts,0,0.0
+census_kdd_A20,DivExplorer,solo beam + mcts,0,0.0
+census_kdd_A20,DivExplorer,tutti,245,99.59349593495935
+census_kdd_A25,DivExplorer,nessuno,0,0.0
+census_kdd_A25,DivExplorer,solo random,0,0.0
+census_kdd_A25,DivExplorer,solo beam,0,0.0
+census_kdd_A25,DivExplorer,solo mcts,0,0.0
+census_kdd_A25,DivExplorer,solo random + beam,12,3.3057851239669422
+census_kdd_A25,DivExplorer,solo random + mcts,0,0.0
+census_kdd_A25,DivExplorer,solo beam + mcts,0,0.0
+census_kdd_A25,DivExplorer,tutti,351,96.69421487603306
+hmda_NY2022_A25,DivExplorer,nessuno,0,0.0
+hmda_NY2022_A25,DivExplorer,solo random,0,0.0
+hmda_NY2022_A25,DivExplorer,solo beam,0,0.0
+hmda_NY2022_A25,DivExplorer,solo mcts,0,0.0
+hmda_NY2022_A25,DivExplorer,solo random + beam,2,1.2820512820512822
+hmda_NY2022_A25,DivExplorer,solo random + mcts,0,0.0
+hmda_NY2022_A25,DivExplorer,solo beam + mcts,0,0.0
+hmda_NY2022_A25,DivExplorer,tutti,154,98.71794871794872
+hmda_NY2022_A30,DivExplorer,nessuno,0,0.0
+hmda_NY2022_A30,DivExplorer,solo random,0,0.0
+hmda_NY2022_A30,DivExplorer,solo beam,0,0.0
+hmda_NY2022_A30,DivExplorer,solo mcts,0,0.0
+hmda_NY2022_A30,DivExplorer,solo random + beam,1,0.390625
+hmda_NY2022_A30,DivExplorer,solo random + mcts,6,2.34375
+hmda_NY2022_A30,DivExplorer,solo beam + mcts,0,0.0
+hmda_NY2022_A30,DivExplorer,tutti,249,97.265625
+hmda_NY2022_A35,DivExplorer,nessuno,0,0.0
+hmda_NY2022_A35,DivExplorer,solo random,0,0.0
+hmda_NY2022_A35,DivExplorer,solo beam,0,0.0
+hmda_NY2022_A35,DivExplorer,solo mcts,0,0.0
+hmda_NY2022_A35,DivExplorer,solo random + beam,7,2.611940298507463
+hmda_NY2022_A35,DivExplorer,solo random + mcts,11,4.104477611940299
+hmda_NY2022_A35,DivExplorer,solo beam + mcts,0,0.0
+hmda_NY2022_A35,DivExplorer,tutti,250,93.28358208955224

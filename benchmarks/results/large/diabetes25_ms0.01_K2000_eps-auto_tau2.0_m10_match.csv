@@ -1,0 +1,9 @@
+dataset,riferimento,trovati_da,sottogruppi,percentuale
+diabetes_A25,DivExplorer,nessuno,0,0.0
+diabetes_A25,DivExplorer,solo random,9,4.66321243523316
+diabetes_A25,DivExplorer,solo beam,0,0.0
+diabetes_A25,DivExplorer,solo mcts,0,0.0
+diabetes_A25,DivExplorer,solo random + beam,15,7.772020725388601
+diabetes_A25,DivExplorer,solo random + mcts,18,9.32642487046632
+diabetes_A25,DivExplorer,solo beam + mcts,0,0.0
+diabetes_A25,DivExplorer,tutti,151,78.23834196891191

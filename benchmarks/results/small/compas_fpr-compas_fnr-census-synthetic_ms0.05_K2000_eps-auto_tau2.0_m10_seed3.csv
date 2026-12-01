@@ -1,0 +1,17 @@
+dataset,algoritmo,tempo_s,t_ultimo_s,frequenti,frequenti_su,importanti,importanti_su,recall_%,top10_%,falsi,max_diff_div,note
+compas_fpr,DivExplorer,0.04539745799957018,0.04539745799957018,315.0,315,10,10,100.0,100.0,0,0.0,
+compas_fpr,Random rows,0.32475433299987344,0.006324124999991909,,315,10,10,100.0,100.0,0,0.0,"campioni=2015, frequenti=None, importanti_trovati=10, fermato_da=pazienza, evaluation=matrix, output=important"
+compas_fpr,Beam search,0.028283167000154208,0.005189791999328008,315.0,315,10,10,100.0,100.0,0,0.0,"passi=39, valutazioni=1619, frequenti=315, riserva=0, fermato_da=riserva vuota"
+compas_fpr,MCTS,0.04886687499947584,0.011930457999369537,315.0,315,10,10,100.0,100.0,0,0.0,"iterazioni=1126, valutazioni=1629, nodi=316, frequenti=315, fermato_da=albero esaurito"
+compas_fnr,DivExplorer,0.044474375000390864,0.044474375000390864,315.0,315,36,36,100.0,100.0,0,0.0,
+compas_fnr,Random rows,0.3348680830004014,0.01361341700066987,,315,36,36,100.0,100.0,0,0.0,"campioni=2061, frequenti=None, importanti_trovati=36, fermato_da=pazienza, evaluation=matrix, output=important"
+compas_fnr,Beam search,0.029613374999826192,0.016442166000160796,315.0,315,36,36,100.0,100.0,0,0.0,"passi=40, valutazioni=1619, frequenti=315, riserva=0, fermato_da=riserva vuota"
+compas_fnr,MCTS,0.04785854200054018,0.012849875000028987,315.0,315,36,36,100.0,100.0,0,0.0,"iterazioni=1123, valutazioni=1636, nodi=316, frequenti=315, fermato_da=albero esaurito"
+census,DivExplorer,0.521897667000303,0.521897667000303,44.0,44,33,33,100.0,100.0,0,0.0,
+census,Random rows,4.005845290999787,0.20249629099998856,,44,33,33,100.0,100.0,0,0.0,"campioni=2058, frequenti=None, importanti_trovati=33, fermato_da=pazienza, evaluation=matrix, output=important"
+census,Beam search,0.10914170800060674,0.07272329200077365,44.0,44,33,33,100.0,100.0,0,0.0,"passi=4, valutazioni=2599, frequenti=44, riserva=0, fermato_da=riserva vuota"
+census,MCTS,0.11772537500019098,0.08767929100031324,44.0,44,33,33,100.0,100.0,0,0.0,"iterazioni=104, valutazioni=2603, nodi=45, frequenti=44, fermato_da=albero esaurito"
+synthetic_small,DivExplorer,0.5047549999999319,0.5047549999999319,2084.0,2084,94,94,100.0,100.0,0,0.0,
+synthetic_small,Random rows,1.2729135829995357,0.05714404199989076,,2084,94,94,100.0,100.0,0,0.0,"campioni=2066, frequenti=None, importanti_trovati=94, fermato_da=pazienza, evaluation=matrix, output=important"
+synthetic_small,Beam search,0.5623199580004439,0.04848908300027688,2063.0,2084,94,94,100.0,100.0,0,0.0,"passi=208, valutazioni=19578, frequenti=2063, riserva=347, fermato_da=pazienza"
+synthetic_small,MCTS,0.6457178339996972,0.4606409170000916,2084.0,2084,94,94,100.0,100.0,0,0.0,"iterazioni=8941, valutazioni=21955, nodi=2085, frequenti=2084, fermato_da=albero esaurito"

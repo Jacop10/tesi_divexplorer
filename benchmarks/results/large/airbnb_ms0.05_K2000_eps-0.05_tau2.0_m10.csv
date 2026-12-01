@@ -1,5 +1,5 @@
 dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
-airbnb,DivExplorer,DivExplorer,15.125965291000284,15.125965291000284,0.479278564453125,191986.0,142,142,100.0,100.0,0,
-airbnb,Random rows,DivExplorer,2.625186500000382,1.118142500000431,0.107940673828125,,142,142,100.0,100.0,0,"campioni=3360, frequenti=None, importanti_trovati=142, fermato_da=pazienza, evaluation=matrix, output=important"
-airbnb,Beam search,DivExplorer,4.096081500000764,1.6275734160008142,0.318084716796875,5218.0,128,142,90.14084507042253,100.0,0,"passi=326, valutazioni=185436, frequenti=5218, riserva=2520, fermato_da=pazienza"
-airbnb,MCTS,DivExplorer,4.322594207999828,2.3655776670002524,0.1641693115234375,14341.0,137,142,96.47887323943662,70.0,0,"iterazioni=8567, valutazioni=103363, nodi=5886, frequenti=14341, fermato_da=pazienza"
+airbnb,DivExplorer,DivExplorer,14.799256082998909,14.799256082998909,0.4783477783203125,191986.0,142,142,100.0,100.0,0,"risultato salvato, non rilanciato"
+airbnb,Random rows,DivExplorer,2.5870382910002263,1.1338755000001584,0.1082916259765625,,142,142,100.0,100.0,0,"campioni=3360, frequenti=None, importanti_trovati=142, fermato_da=pazienza, evaluation=matrix, output=important"
+airbnb,Beam search,DivExplorer,4.037821749999694,1.6006432499998482,0.3198089599609375,5218.0,128,142,90.14084507042253,100.0,0,"passi=326, valutazioni=185436, frequenti=5218, riserva=2520, fermato_da=pazienza"
+airbnb,MCTS,DivExplorer,3.593133708000096,1.5608928330002527,0.1577301025390625,11949.0,137,142,96.47887323943662,70.0,0,"iterazioni=8308, valutazioni=98222, nodi=5709, frequenti=11949, fermato_da=pazienza"
