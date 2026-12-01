@@ -1,7 +1,7 @@
 dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
-acs_A30,Random rows,unione,163.86374858300042,159.66219062500022,0.2197265625,,7210,7334,98.30924461412599,100.0,,"campioni=78618, frequenti=None, importanti_trovati=7210, fermato_da=pazienza, evaluation=matrix, output=important"
-acs_A30,Beam search,unione,206.4430586669987,198.29957441700026,5.587005615234375,347958.0,7155,7334,97.55931278974639,100.0,,"passi=4984, valutazioni=3009809, frequenti=347958, riserva=300735, fermato_da=pazienza"
-acs_A30,MCTS,unione,26.31113862499842,23.80777237499933,0.6849365234375,72016.0,2330,7334,31.769839105535862,60.0,,"iterazioni=53628, valutazioni=631057, nodi=27849, frequenti=72016, fermato_da=pazienza"
-acs_A35,Random rows,unione,320.719587167001,316.41339770800187,0.2469024658203125,,7174,7433,96.5155388133997,100.0,,"campioni=149494, frequenti=None, importanti_trovati=7174, fermato_da=pazienza, evaluation=matrix, output=important"
-acs_A35,Beam search,unione,280.4926474579988,270.0294482499994,7.20672607421875,466892.0,7095,7433,95.45271088389615,100.0,,"passi=5199, valutazioni=3850786, frequenti=466892, riserva=417461, fermato_da=pazienza"
-acs_A35,MCTS,unione,28.834685207999428,26.85729479099973,0.797454833984375,78772.0,2095,7433,28.18512040898695,60.0,,"iterazioni=57933, valutazioni=747109, nodi=28642, frequenti=78772, fermato_da=pazienza"
+acs_A30,Random rows,unione,160.68718829199997,156.6976320000001,0.2195587158203125,,7210,7334,98.30924461412599,100.0,,"campioni=78618, frequenti=None, importanti_trovati=7210, fermato_da=pazienza, evaluation=matrix, output=important"
+acs_A30,Beam search,unione,205.009861,196.81042104199992,5.4670867919921875,347958.0,7155,7334,97.55931278974639,100.0,,"passi=4984, valutazioni=3009809, frequenti=347958, riserva=300735, fermato_da=pazienza"
+acs_A30,MCTS,unione,25.871356792000142,23.39965954200011,0.693389892578125,72016.0,2330,7334,31.769839105535862,60.0,,"iterazioni=53628, valutazioni=631057, nodi=27849, frequenti=72016, fermato_da=pazienza"
+acs_A35,Random rows,unione,322.8964967500001,318.49716387499984,0.239166259765625,,7174,7433,96.5155388133997,100.0,,"campioni=149494, frequenti=None, importanti_trovati=7174, fermato_da=pazienza, evaluation=matrix, output=important"
+acs_A35,Beam search,unione,282.85868725,270.65116395799987,5.955322265625,466892.0,7095,7433,95.45271088389615,100.0,,"passi=5199, valutazioni=3850786, frequenti=466892, riserva=417461, fermato_da=pazienza"
+acs_A35,MCTS,unione,28.914700750000065,26.94564845800005,0.793975830078125,78772.0,2095,7433,28.18512040898695,60.0,,"iterazioni=57933, valutazioni=747109, nodi=28642, frequenti=78772, fermato_da=pazienza"

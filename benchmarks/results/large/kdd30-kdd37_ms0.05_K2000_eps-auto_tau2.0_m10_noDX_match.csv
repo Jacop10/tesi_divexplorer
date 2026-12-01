@@ -1,0 +1,15 @@
+dataset,riferimento,trovati_da,sottogruppi,percentuale
+census_kdd_A30,unione,solo random,0,0.0
+census_kdd_A30,unione,solo beam,1,0.2785515320334262
+census_kdd_A30,unione,solo mcts,0,0.0
+census_kdd_A30,unione,solo random + beam,9,2.5069637883008355
+census_kdd_A30,unione,solo random + mcts,0,0.0
+census_kdd_A30,unione,solo beam + mcts,0,0.0
+census_kdd_A30,unione,tutti,349,97.21448467966574
+census_kdd_A37,unione,solo random,0,0.0
+census_kdd_A37,unione,solo beam,1,0.2840909090909091
+census_kdd_A37,unione,solo mcts,0,0.0
+census_kdd_A37,unione,solo random + beam,79,22.443181818181817
+census_kdd_A37,unione,solo random + mcts,0,0.0
+census_kdd_A37,unione,solo beam + mcts,0,0.0
+census_kdd_A37,unione,tutti,272,77.27272727272727

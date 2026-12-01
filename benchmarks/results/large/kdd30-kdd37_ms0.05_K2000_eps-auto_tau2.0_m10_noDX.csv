@@ -1,7 +1,7 @@
 dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
-census_kdd_A30,Random rows,unione,30.470365249999304,22.039808957997593,0.397064208984375,,358,359,99.72144846796657,100.0,,"campioni=7001, frequenti=None, importanti_trovati=358, fermato_da=pazienza, evaluation=matrix, output=important"
-census_kdd_A30,Beam search,unione,21.355524999999034,9.724340167002083,0.8445892333984375,16947.0,359,359,100.0,100.0,,"passi=325, valutazioni=358092, frequenti=16947, riserva=14039, fermato_da=pazienza"
-census_kdd_A30,MCTS,unione,33.03488720799942,26.946673124999506,0.741729736328125,43960.0,349,359,97.21448467966574,80.0,,"iterazioni=31465, valutazioni=715840, nodi=18270, frequenti=43960, fermato_da=pazienza"
-census_kdd_A37,Random rows,unione,54.71845816599671,45.25124437499835,0.4969329833984375,,351,352,99.7159090909091,100.0,,"campioni=11415, frequenti=None, importanti_trovati=351, fermato_da=pazienza, evaluation=matrix, output=important"
-census_kdd_A37,Beam search,unione,33.50702037500014,17.54618074999962,1.1475372314453125,28370.0,352,352,100.0,100.0,,"passi=363, valutazioni=483577, frequenti=28370, riserva=24947, fermato_da=pazienza"
-census_kdd_A37,MCTS,unione,22.67848779199994,7.505245416999969,0.5529937744140625,33113.0,272,352,77.27272727272727,70.0,,"iterazioni=9992, valutazioni=336744, nodi=7022, frequenti=33113, fermato_da=pazienza"
+census_kdd_A30,Random rows,unione,29.88163775000021,21.600514041000224,0.397735595703125,,358,359,99.72144846796657,100.0,,"campioni=7001, frequenti=None, importanti_trovati=358, fermato_da=pazienza, evaluation=matrix, output=important"
+census_kdd_A30,Beam search,unione,21.497137332999955,9.69834949999995,0.8410491943359375,16947.0,359,359,100.0,100.0,,"passi=325, valutazioni=358092, frequenti=16947, riserva=14039, fermato_da=pazienza"
+census_kdd_A30,MCTS,unione,33.10858624999992,26.984077333000187,0.738677978515625,43960.0,349,359,97.21448467966574,80.0,,"iterazioni=31465, valutazioni=715840, nodi=18270, frequenti=43960, fermato_da=pazienza"
+census_kdd_A37,Random rows,unione,54.891799167000045,45.30864708299987,0.456787109375,,351,352,99.7159090909091,100.0,,"campioni=11415, frequenti=None, importanti_trovati=351, fermato_da=pazienza, evaluation=matrix, output=important"
+census_kdd_A37,Beam search,unione,33.64643654099973,17.662417000000005,1.1695556640625,28370.0,352,352,100.0,100.0,,"passi=363, valutazioni=483577, frequenti=28370, riserva=24947, fermato_da=pazienza"
+census_kdd_A37,MCTS,unione,23.01602237499992,7.723322250000365,0.5164031982421875,33113.0,272,352,77.27272727272727,70.0,,"iterazioni=9992, valutazioni=336744, nodi=7022, frequenti=33113, fermato_da=pazienza"

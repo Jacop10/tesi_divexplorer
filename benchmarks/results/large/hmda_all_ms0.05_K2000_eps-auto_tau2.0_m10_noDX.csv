@@ -1,4 +1,4 @@
 dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
-hmda_NY2022_Aall,Random rows,unione,87.55933625000034,70.06159000000116,0.952056884765625,,273,274,99.63503649635037,100.0,,"campioni=10118, frequenti=None, importanti_trovati=273, fermato_da=pazienza, evaluation=matrix, output=important"
-hmda_NY2022_Aall,Beam search,unione,93.09211479200167,63.35249337500136,2.1091461181640625,38686.0,258,274,94.16058394160584,100.0,,"passi=528, valutazioni=818516, frequenti=38686, riserva=33562, fermato_da=pazienza"
-hmda_NY2022_Aall,MCTS,unione,52.201062332998845,42.84625570799835,0.8816986083984375,58066.0,250,274,91.24087591240875,100.0,,"iterazioni=13236, valutazioni=332483, nodi=10744, frequenti=58066, fermato_da=pazienza"
+hmda_NY2022_Aall,Random rows,unione,86.2743009589999,69.50977937500011,0.950714111328125,,273,274,99.63503649635037,100.0,,"campioni=10118, frequenti=None, importanti_trovati=273, fermato_da=pazienza, evaluation=matrix, output=important"
+hmda_NY2022_Aall,Beam search,unione,92.99761037500002,62.92676100000017,2.1482391357421875,38686.0,258,274,94.16058394160584,100.0,,"passi=528, valutazioni=818516, frequenti=38686, riserva=33562, fermato_da=pazienza"
+hmda_NY2022_Aall,MCTS,unione,52.80505729200013,43.36026508299983,0.8848724365234375,58066.0,250,274,91.24087591240875,100.0,,"iterazioni=13236, valutazioni=332483, nodi=10744, frequenti=58066, fermato_da=pazienza"
