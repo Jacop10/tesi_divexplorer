@@ -1,0 +1,23 @@
+dataset,riferimento,trovati_da,sottogruppi,percentuale
+synthetic_A25,DivExplorer,nessuno,1,0.8771929824561403
+synthetic_A25,DivExplorer,solo random,113,99.12280701754386
+acs_A25,DivExplorer,nessuno,23,0.8604564160119715
+acs_A25,DivExplorer,solo random,2650,99.13954358398803
+census_kdd_A20,DivExplorer,nessuno,0,0.0
+census_kdd_A20,DivExplorer,solo random,246,100.0
+census_kdd_A25,DivExplorer,nessuno,0,0.0
+census_kdd_A25,DivExplorer,solo random,363,100.0
+diabetes_A25,DivExplorer,nessuno,0,0.0
+diabetes_A25,DivExplorer,solo random,25,100.0
+diabetes_A30,DivExplorer,nessuno,0,0.0
+diabetes_A30,DivExplorer,solo random,26,100.0
+diabetes_Aall,DivExplorer,nessuno,0,0.0
+diabetes_Aall,DivExplorer,solo random,28,100.0
+hmda_NY2022_A20,DivExplorer,nessuno,0,0.0
+hmda_NY2022_A20,DivExplorer,solo random,88,100.0
+hmda_NY2022_A25,DivExplorer,nessuno,0,0.0
+hmda_NY2022_A25,DivExplorer,solo random,156,100.0
+hmda_NY2022_A30,DivExplorer,nessuno,0,0.0
+hmda_NY2022_A30,DivExplorer,solo random,256,100.0
+hmda_NY2022_A35,DivExplorer,nessuno,1,0.373134328358209
+hmda_NY2022_A35,DivExplorer,solo random,267,99.6268656716418

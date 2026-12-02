@@ -80,9 +80,10 @@ def add_args(p, loaders):
                    help="random rows: riga pesata con direzione (default, V0), "
                         "uniforme tra tutte le righe (V1) o pesata anche con il tasso "
                         "dei suoi item (V2a)")
-    p.add_argument("--attributi", default="uniforme", choices=["uniforme", "tasso"],
-                   help="random rows: attributi a caso (default, V0) o pesati con il "
-                        "tasso del valore della riga (V2b)")
+    p.add_argument("--attributi", default="uniforme",
+                   choices=["uniforme", "tasso", "tasso-sqrt"],
+                   help="random rows: attributi a caso (default, V0), pesati con il "
+                        "tasso del valore della riga (V2b) o con la sua radice (V2 radice)")
     p.add_argument("--output", default="important", choices=["important", "all"],
                    help="random rows: salvare solo i sottogruppi importanti (poca memoria, "
                         "default) o tutti i frequenti (come DivExplorer)")

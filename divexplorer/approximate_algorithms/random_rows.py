@@ -28,7 +28,9 @@ riga (scelta della riga ai passi 1-2):
 attributi (scelta degli m attributi al passo 3):
 - "uniforme" (default, V0): m attributi a caso;
 - "tasso" (V2b): attributi scelti senza ripetizioni con probabilita' proporzionale
-  al tasso del valore che la riga ha su quell'attributo.
+  al tasso del valore che la riga ha su quell'attributo;
+- "tasso-sqrt" (V2 radice): come "tasso" ma con probabilita' proporzionale alla
+  radice del tasso, cioe' una preferenza piu' morbida per i valori "sospetti".
 
 Prior sul tasso degli item (proposto dal prof. De Alfaro, 30/11): per ogni item i,
   direzione +: (P_i + 1) / (N_i + 2), direzione -: (N_i - P_i + 1) / (N_i + 2),
@@ -95,7 +97,7 @@ def random_rows(df, attributes, outcome, kind, min_support, tau=2.0, eps=0.05,
                 riga="pesata", attributi="uniforme"):
     assert evaluation in ("matrix", "zeta")
     assert riga in ("pesata", "uniforme", "tasso")
-    assert attributi in ("uniforme", "tasso")
+    assert attributi in ("uniforme", "tasso", "tasso-sqrt")
     assert output in ("all", "important")
     t0 = time.perf_counter()
     rng = np.random.default_rng(seed)
@@ -117,7 +119,7 @@ def random_rows(df, attributes, outcome, kind, min_support, tau=2.0, eps=0.05,
         weights = {+1: y - y.min(), -1: y.max() - y}
     # prior sul tasso degli item: rate[d][i] per ogni item i e direzione d
     rate = None
-    if riga == "tasso" or attributi == "tasso":
+    if riga == "tasso" or attributi != "uniforme":
         if kind == "bool":
             pos, cnt = (y == 1).astype(float), ((y == 0) | (y == 1)).astype(float)
             P = np.array([pos[mk].sum() for mk in ev.masks])
@@ -159,7 +161,7 @@ def random_rows(df, attributes, outcome, kind, min_support, tau=2.0, eps=0.05,
 
         # 1-4. direzione, riga, attributi -> itemset campionato
         if riga == "uniforme":                         # V1: nessun prior sulla riga
-            if attributi == "tasso":                   # la direzione serve ai pesi
+            if attributi != "uniforme":                # la direzione serve ai pesi
                 d = +1 if rng.random() < 0.5 else -1
             r = int(rng.integers(n))
         else:                                          # V0 / V2a: riga pesata
@@ -171,8 +173,10 @@ def random_rows(df, attributes, outcome, kind, min_support, tau=2.0, eps=0.05,
         mm = min(m, len(avail))
         if mm == 0:
             continue
-        if attributi == "tasso":                       # V2b: attributi pesati
+        if attributi != "uniforme":                    # V2b / V2 radice: attributi pesati
             pw = rate[d][row_items[r, avail]]
+            if attributi == "tasso-sqrt":
+                pw = np.sqrt(pw)
             chosen = rng.choice(avail, size=mm, replace=False, p=pw / pw.sum())
         else:                                          # V0: attributi uniformi
             chosen = rng.choice(avail, size=mm, replace=False)
