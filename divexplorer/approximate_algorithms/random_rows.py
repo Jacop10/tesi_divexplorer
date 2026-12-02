@@ -20,7 +20,23 @@ riga (scelta della riga ai passi 1-2):
   (prior: si parte da righe che spingono la divergenza in quella direzione);
 - "uniforme" (V1, nessun prior): niente direzione, riga scelta in modo uniforme
   tra TUTTE le righe del dataset. Un sottogruppo viene colpito con probabilita'
-  proporzionale al suo supporto invece che ai suoi positivi/negativi.
+  proporzionale al suo supporto invece che ai suoi positivi/negativi;
+- "tasso" (V2a): come "pesata", ma il peso della riga si moltiplica per la media
+  dei tassi dei suoi item (prior sul tasso degli item, vedi sotto): le righe con
+  valori piu' "sospetti" vengono scelte piu' spesso.
+
+attributi (scelta degli m attributi al passo 3):
+- "uniforme" (default, V0): m attributi a caso;
+- "tasso" (V2b): attributi scelti senza ripetizioni con probabilita' proporzionale
+  al tasso del valore che la riga ha su quell'attributo.
+
+Prior sul tasso degli item (proposto dal prof. De Alfaro, 30/11): per ogni item i,
+  direzione +: (P_i + 1) / (N_i + 2), direzione -: (N_i - P_i + 1) / (N_i + 2),
+con N_i = righe che hanno l'item e contano per l'outcome (booleano: outcome 0 o 1)
+e P_i = quelle con outcome 1 (per l'FPR, P_i / N_i e' l'FPR dell'item). Per gli
+outcome numerici: media del voto dell'item riscalato tra 0 e 1 (direzione +) e
+1 meno questa (direzione -). Lo smoothing +1/+2 evita che un item con pochi casi
+abbia tasso 0 o 1.
 
 Due scelte per tenere bassi memoria e tempo (come in random_explorer.py):
 - ogni sottogruppo frequente e' salvato come un intero (un bit per item) e le sue
@@ -76,9 +92,10 @@ def superset_sum(H, m):
 def random_rows(df, attributes, outcome, kind, min_support, tau=2.0, eps=0.05,
                 m=10, K=2000, max_samples=None, time_budget=None,
                 evaluation="matrix", output="all", seed=0, verbose=False,
-                riga="pesata"):
+                riga="pesata", attributi="uniforme"):
     assert evaluation in ("matrix", "zeta")
-    assert riga in ("pesata", "uniforme")
+    assert riga in ("pesata", "uniforme", "tasso")
+    assert attributi in ("uniforme", "tasso")
     assert output in ("all", "important")
     t0 = time.perf_counter()
     rng = np.random.default_rng(seed)
@@ -98,6 +115,25 @@ def random_rows(df, attributes, outcome, kind, min_support, tau=2.0, eps=0.05,
         weights = {+1: (y == 1).astype(float), -1: (y == 0).astype(float)}
     else:
         weights = {+1: y - y.min(), -1: y.max() - y}
+    # prior sul tasso degli item: rate[d][i] per ogni item i e direzione d
+    rate = None
+    if riga == "tasso" or attributi == "tasso":
+        if kind == "bool":
+            pos, cnt = (y == 1).astype(float), ((y == 0) | (y == 1)).astype(float)
+            P = np.array([pos[mk].sum() for mk in ev.masks])
+            N = np.array([cnt[mk].sum() for mk in ev.masks])
+            rate = {+1: (P + 1) / (N + 2), -1: (N - P + 1) / (N + 2)}
+        else:
+            yn = (y - y.min()) / max(y.max() - y.min(), 1e-12)
+            mean = np.array([yn[mk].mean() if mk.any() else 0.5 for mk in ev.masks])
+            rate = {+1: mean, -1: 1 - mean}
+    if riga == "tasso":
+        valid = row_items >= 0
+        for d in (+1, -1):
+            r_items = rate[d][np.where(valid, row_items, 0)]
+            score = (r_items * valid).sum(axis=1) / np.maximum(valid.sum(axis=1), 1)
+            weights[d] = weights[d] * score
+
     samplers = {}
     for d, w in weights.items():
         rows = np.nonzero(w > 0)[0]
@@ -122,9 +158,11 @@ def random_rows(df, attributes, outcome, kind, min_support, tau=2.0, eps=0.05,
         since_new += 1
 
         # 1-4. direzione, riga, attributi -> itemset campionato
-        if riga == "uniforme":                         # V1: nessun prior
+        if riga == "uniforme":                         # V1: nessun prior sulla riga
+            if attributi == "tasso":                   # la direzione serve ai pesi
+                d = +1 if rng.random() < 0.5 else -1
             r = int(rng.integers(n))
-        else:                                          # V0: direzione + riga pesata
+        else:                                          # V0 / V2a: riga pesata
             d = +1 if rng.random() < 0.5 else -1
             rows, cdf = samplers[d]
             r = rows[min(int(np.searchsorted(cdf, rng.random(), side="right")),
@@ -133,7 +171,12 @@ def random_rows(df, attributes, outcome, kind, min_support, tau=2.0, eps=0.05,
         mm = min(m, len(avail))
         if mm == 0:
             continue
-        items = [int(i) for i in row_items[r, rng.choice(avail, size=mm, replace=False)]]
+        if attributi == "tasso":                       # V2b: attributi pesati
+            pw = rate[d][row_items[r, avail]]
+            chosen = rng.choice(avail, size=mm, replace=False, p=pw / pw.sum())
+        else:                                          # V0: attributi uniformi
+            chosen = rng.choice(avail, size=mm, replace=False)
+        items = [int(i) for i in row_items[r, chosen]]
 
         # 5. matrice compatta: codici, istogramma, statistiche di tutti i sottogruppi
         code = np.zeros(n, dtype=np.int64)
@@ -213,5 +256,5 @@ def random_rows(df, attributes, outcome, kind, min_support, tau=2.0, eps=0.05,
             "frequenti": n_frequent if output == "all" else None,
             "importanti_trovati": n_important,
             "fermato_da": stopped_by, "evaluation": evaluation, "output": output,
-            "riga": riga}
+            "riga": riga, "attributi": attributi}
     return res, ev, info

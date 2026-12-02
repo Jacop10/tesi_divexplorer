@@ -1,0 +1,3 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+diabetes_A25,DivExplorer,DivExplorer,692.4838675829997,692.4838675829997,7.343780517578125,9232827.0,193,193,100.0,100.0,0,"risultato salvato, non rilanciato"
+diabetes_A25,Random rows,DivExplorer,16.781730084001538,13.064726167000117,0.256256103515625,,193,193,100.0,100.0,0,"campioni=8856, frequenti=None, importanti_trovati=193, fermato_da=pazienza, evaluation=matrix, output=important, riga=tasso, attributi=uniforme"

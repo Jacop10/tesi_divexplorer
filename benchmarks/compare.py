@@ -76,9 +76,13 @@ def add_args(p, loaders):
     p.add_argument("--K-beam", type=int, default=200, help="pazienza della beam search (passi)")
     p.add_argument("--K-mcts", type=int, default=5000, help="pazienza di MCTS (iterazioni)")
     p.add_argument("--m", type=int, default=10, help="attributi per campione")
-    p.add_argument("--riga", default="pesata", choices=["pesata", "uniforme"],
-                   help="random rows: riga pesata con direzione (default, V0) o "
-                        "uniforme tra tutte le righe (V1, nessun prior)")
+    p.add_argument("--riga", default="pesata", choices=["pesata", "uniforme", "tasso"],
+                   help="random rows: riga pesata con direzione (default, V0), "
+                        "uniforme tra tutte le righe (V1) o pesata anche con il tasso "
+                        "dei suoi item (V2a)")
+    p.add_argument("--attributi", default="uniforme", choices=["uniforme", "tasso"],
+                   help="random rows: attributi a caso (default, V0) o pesati con il "
+                        "tasso del valore della riga (V2b)")
     p.add_argument("--output", default="important", choices=["important", "all"],
                    help="random rows: salvare solo i sottogruppi importanti (poca memoria, "
                         "default) o tutti i frequenti (come DivExplorer)")
@@ -124,7 +128,8 @@ def run_dataset(df, attrs, outcome, kind, name, args):
         res, ev, info = random_rows(df, attrs, outcome, kind, args.min_support, args.tau,
                                     eps, m=args.m, K=args.K, evaluation=args.evaluation,
                                     output=args.output,
-                                    seed=args.seed, riga=args.riga)
+                                    seed=args.seed, riga=args.riga,
+                                    attributi=args.attributi)
         add("Random rows", res, ev, info)
         budget = args.budget or 10 * info["tempo"]
     if "beam" in args.algorithms:
@@ -155,6 +160,8 @@ def result_name(args, extra=""):
         parts.append(args.evaluation)
     if getattr(args, "riga", "pesata") != "pesata":
         parts.append(f"riga-{args.riga}")
+    if getattr(args, "attributi", "uniforme") != "uniforme":
+        parts.append(f"attributi-{args.attributi}")
     # parametri di beam search e MCTS: nel nome solo se diversi dal valore di default
     # (cosi' i nomi dei risultati gia' fatti non cambiano)
     for name, default, tag in [("K_beam", 200, "Kbeam"), ("K_mcts", 5000, "Kmcts"),

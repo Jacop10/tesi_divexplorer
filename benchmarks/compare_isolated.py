@@ -68,7 +68,8 @@ def _run_method(method, df, attrs, outcome, kind, p):
         res, ev, info = random_rows(df, attrs, outcome, kind, p["min_support"], p["tau"],
                                     p["eps"], m=p["m"], K=p["K"], evaluation=p["evaluation"],
                                     output=p["output"],
-                                    seed=p["seed"], riga=p["riga"])
+                                    seed=p["seed"], riga=p["riga"],
+                                    attributi=p["attributi"])
     elif method == "Beam search":
         res, ev, info = beam_search(df, attrs, outcome, kind, p["min_support"], p["tau"],
                                     p["eps"], beam_width=p["beam_width"], alpha=p["alpha"],
@@ -188,6 +189,7 @@ def main(group, loaders, doc):
                   "K": args.K, "K_beam": args.K_beam, "K_mcts": args.K_mcts,
                   "evaluation": args.evaluation, "output": args.output, "beam_width": args.beam_width,
                   "alpha": args.alpha, "ucb_c": args.ucb_c, "seed": args.seed, "riga": args.riga,
+                  "attributi": args.attributi,
                   "budget": args.budget or 600.0}
         methods = ([] if args.skip_divexplorer else ["DivExplorer"]) + \
                   [KEY[a] for a in ["random", "beam", "mcts"] if a in args.algorithms]

@@ -1,0 +1,7 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+airbnb2_A20,DivExplorer,DivExplorer,5.8130152500016266,5.8130152500016266,0.3470458984375,105919.0,126,126,100.0,100.0,0,"risultato salvato, non rilanciato"
+airbnb2_A20,Random rows,DivExplorer,1.307163708999724,0.24015104200043424,0.106231689453125,,126,126,100.0,100.0,0,"campioni=2380, frequenti=None, importanti_trovati=126, fermato_da=pazienza, evaluation=matrix, output=important, riga=tasso, attributi=uniforme"
+airbnb2_A25,DivExplorer,DivExplorer,26.583901207999588,26.583901207999588,1.5033721923828125,772335.0,287,287,100.0,100.0,0,"risultato salvato, non rilanciato"
+airbnb2_A25,Random rows,DivExplorer,2.3196880420000525,1.2352025829986815,0.1090087890625,,287,287,100.0,100.0,0,"campioni=4179, frequenti=None, importanti_trovati=287, fermato_da=pazienza, evaluation=matrix, output=important, riga=tasso, attributi=uniforme"
+airbnb2_A30,DivExplorer,DivExplorer,122.03858629100068,122.03858629100068,7.1554412841796875,4029063.0,667,667,100.0,100.0,0,"risultato salvato, non rilanciato"
+airbnb2_A30,Random rows,DivExplorer,4.947542207999504,3.853525582999282,0.11505126953125,,667,667,100.0,100.0,0,"campioni=8914, frequenti=None, importanti_trovati=667, fermato_da=pazienza, evaluation=matrix, output=important, riga=tasso, attributi=uniforme"
