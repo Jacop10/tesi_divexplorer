@@ -1,0 +1,3 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+acs_A20,DivExplorer,DivExplorer,39.01845270800004,39.01845270800004,3.7889251708984375,2118717.0,3340,3340,100.0,100.0,0,"risultato salvato, non rilanciato"
+acs_A20,Random rows,DivExplorer,37.8863248330008,34.11408833299993,0.1732330322265625,,3332,3340,99.76047904191617,100.0,0,"campioni=19930, frequenti=None, importanti_trovati=3332, fermato_da=pazienza, evaluation=matrix, output=important, riga=uniforme"
