@@ -1,0 +1,3 @@
+dataset,algoritmo,tempo_s,t_ultimo_s,frequenti,frequenti_su,importanti,importanti_su,recall_%,top10_%,falsi,max_diff_div,note
+airbnb,DivExplorer,4.449060165999981,4.449060165999981,23217.0,23217,38,38,100.0,100.0,0,0.0,
+airbnb,Random rows,1.748502999998891,0.1634271249986341,,23217,38,38,100.0,100.0,0,5.595524044110789e-14,"campioni=2133, frequenti=None, importanti_trovati=38, fermato_da=pazienza, evaluation=matrix, output=important, riga=pesata, attributi=tasso"
