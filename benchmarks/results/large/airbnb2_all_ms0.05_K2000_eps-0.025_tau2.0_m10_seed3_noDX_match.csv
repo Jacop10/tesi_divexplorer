@@ -1,0 +1,8 @@
+dataset,riferimento,trovati_da,sottogruppi,percentuale
+airbnb2_Aall,unione,solo random,1606,21.333687566418703
+airbnb2_Aall,unione,solo beam,195,2.590329436769394
+airbnb2_Aall,unione,solo mcts,0,0.0
+airbnb2_Aall,unione,solo random + beam,1519,20.17800212539851
+airbnb2_Aall,unione,solo random + mcts,961,12.76567481402763
+airbnb2_Aall,unione,solo beam + mcts,1,0.013283740701381509
+airbnb2_Aall,unione,tutti,3246,43.11902231668438

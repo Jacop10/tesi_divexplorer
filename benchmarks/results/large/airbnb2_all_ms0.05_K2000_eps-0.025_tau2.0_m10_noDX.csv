@@ -1,4 +1,4 @@
 dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
-airbnb2_Aall,Random rows,unione,139.32640599999968,138.033192375,0.13824462890625,,7323,7511,97.49700439355611,70.0,,"campioni=223624, frequenti=None, importanti_trovati=7323, fermato_da=pazienza, evaluation=matrix, output=important"
-airbnb2_Aall,Beam search,unione,64.40998962499998,60.2319982920003,5.2890167236328125,222635.0,4961,7511,66.04979363600053,100.0,,"passi=2447, valutazioni=4306562, frequenti=222635, riserva=200526, fermato_da=pazienza"
-airbnb2_Aall,MCTS,unione,69.67189433300018,67.50977691700018,1.520538330078125,430530.0,4209,7511,56.037811210225,30.0,,"iterazioni=44655, valutazioni=1388485, nodi=31722, frequenti=430530, fermato_da=pazienza"
+airbnb2_Aall,Random rows,unione,135.64901895899993,134.43424441699995,0.148681640625,,7323,7511,97.49700439355611,70.0,,"campioni=223624, frequenti=None, importanti_trovati=7323, fermato_da=pazienza, evaluation=matrix, output=important"
+airbnb2_Aall,Beam search,unione,62.63893862500004,58.580568084000106,5.1620330810546875,222635.0,4961,7511,66.04979363600053,100.0,,"passi=2447, valutazioni=4306562, frequenti=222635, riserva=200526, fermato_da=pazienza"
+airbnb2_Aall,MCTS,unione,68.38858687499987,66.26613350000002,1.5185546875,430530.0,4209,7511,56.037811210225,30.0,,"iterazioni=44655, valutazioni=1388485, nodi=31722, frequenti=430530, fermato_da=pazienza"

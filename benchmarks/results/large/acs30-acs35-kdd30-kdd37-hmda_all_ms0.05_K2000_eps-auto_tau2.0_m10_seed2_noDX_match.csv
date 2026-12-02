@@ -1,0 +1,36 @@
+dataset,riferimento,trovati_da,sottogruppi,percentuale
+acs_A30,unione,solo random,111,1.5132924335378324
+acs_A30,unione,solo beam,77,1.0497614178595773
+acs_A30,unione,solo mcts,0,0.0
+acs_A30,unione,solo random + beam,4246,57.886843899113835
+acs_A30,unione,solo random + mcts,69,0.9406952965235174
+acs_A30,unione,solo beam + mcts,2,0.027266530334014997
+acs_A30,unione,tutti,2830,38.58214042263122
+acs_A35,unione,solo random,256,3.4459550410553237
+acs_A35,unione,solo beam,353,4.751648943330192
+acs_A35,unione,solo mcts,0,0.0
+acs_A35,unione,solo random + beam,5090,68.5152779647328
+acs_A35,unione,solo random + mcts,78,1.049939426571544
+acs_A35,unione,solo beam + mcts,0,0.0
+acs_A35,unione,tutti,1652,22.237178624310136
+census_kdd_A30,unione,solo random,0,0.0
+census_kdd_A30,unione,solo beam,2,0.5571030640668524
+census_kdd_A30,unione,solo mcts,0,0.0
+census_kdd_A30,unione,solo random + beam,79,22.00557103064067
+census_kdd_A30,unione,solo random + mcts,0,0.0
+census_kdd_A30,unione,solo beam + mcts,0,0.0
+census_kdd_A30,unione,tutti,278,77.43732590529248
+census_kdd_A37,unione,solo random,0,0.0
+census_kdd_A37,unione,solo beam,5,1.4204545454545454
+census_kdd_A37,unione,solo mcts,0,0.0
+census_kdd_A37,unione,solo random + beam,75,21.306818181818183
+census_kdd_A37,unione,solo random + mcts,0,0.0
+census_kdd_A37,unione,solo beam + mcts,0,0.0
+census_kdd_A37,unione,tutti,272,77.27272727272727
+hmda_NY2022_Aall,unione,solo random,10,3.663003663003663
+hmda_NY2022_Aall,unione,solo beam,2,0.7326007326007326
+hmda_NY2022_Aall,unione,solo mcts,0,0.0
+hmda_NY2022_Aall,unione,solo random + beam,26,9.523809523809524
+hmda_NY2022_Aall,unione,solo random + mcts,5,1.8315018315018314
+hmda_NY2022_Aall,unione,solo beam + mcts,1,0.3663003663003663
+hmda_NY2022_Aall,unione,tutti,229,83.88278388278388
