@@ -15,6 +15,13 @@ Ripeti:
      importante (t >= tau e non ridondante) azzera il contatore.
 Si ferma dopo K campioni di fila senza nuovi sottogruppi importanti.
 
+riga (scelta della riga ai passi 1-2):
+- "pesata" (default, V0): direzione a caso e riga scelta con il peso sopra
+  (prior: si parte da righe che spingono la divergenza in quella direzione);
+- "uniforme" (V1, nessun prior): niente direzione, riga scelta in modo uniforme
+  tra TUTTE le righe del dataset. Un sottogruppo viene colpito con probabilita'
+  proporzionale al suo supporto invece che ai suoi positivi/negativi.
+
 Due scelte per tenere bassi memoria e tempo (come in random_explorer.py):
 - ogni sottogruppo frequente e' salvato come un intero (un bit per item) e le sue
   statistiche in tre array di double: circa 100 byte per sottogruppo;
@@ -68,8 +75,10 @@ def superset_sum(H, m):
 
 def random_rows(df, attributes, outcome, kind, min_support, tau=2.0, eps=0.05,
                 m=10, K=2000, max_samples=None, time_budget=None,
-                evaluation="matrix", output="all", seed=0, verbose=False):
+                evaluation="matrix", output="all", seed=0, verbose=False,
+                riga="pesata"):
     assert evaluation in ("matrix", "zeta")
+    assert riga in ("pesata", "uniforme")
     assert output in ("all", "important")
     t0 = time.perf_counter()
     rng = np.random.default_rng(seed)
@@ -113,9 +122,13 @@ def random_rows(df, attributes, outcome, kind, min_support, tau=2.0, eps=0.05,
         since_new += 1
 
         # 1-4. direzione, riga, attributi -> itemset campionato
-        d = +1 if rng.random() < 0.5 else -1
-        rows, cdf = samplers[d]
-        r = rows[min(int(np.searchsorted(cdf, rng.random(), side="right")), len(rows) - 1)]
+        if riga == "uniforme":                         # V1: nessun prior
+            r = int(rng.integers(n))
+        else:                                          # V0: direzione + riga pesata
+            d = +1 if rng.random() < 0.5 else -1
+            rows, cdf = samplers[d]
+            r = rows[min(int(np.searchsorted(cdf, rng.random(), side="right")),
+                         len(rows) - 1)]
         avail = np.nonzero(row_items[r] >= 0)[0]
         mm = min(m, len(avail))
         if mm == 0:
@@ -199,5 +212,6 @@ def random_rows(df, attributes, outcome, kind, min_support, tau=2.0, eps=0.05,
     info = {"tempo": time.perf_counter() - t0, "campioni": samples,
             "frequenti": n_frequent if output == "all" else None,
             "importanti_trovati": n_important,
-            "fermato_da": stopped_by, "evaluation": evaluation, "output": output}
+            "fermato_da": stopped_by, "evaluation": evaluation, "output": output,
+            "riga": riga}
     return res, ev, info
