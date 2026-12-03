@@ -76,10 +76,12 @@ def add_args(p, loaders):
     p.add_argument("--K-beam", type=int, default=200, help="pazienza della beam search (passi)")
     p.add_argument("--K-mcts", type=int, default=5000, help="pazienza di MCTS (iterazioni)")
     p.add_argument("--m", type=int, default=10, help="attributi per campione")
-    p.add_argument("--riga", default="pesata", choices=["pesata", "uniforme", "tasso"],
+    p.add_argument("--riga", default="pesata",
+                   choices=["pesata", "uniforme", "tasso", "nessuna"],
                    help="random rows: riga pesata con direzione (default, V0), "
                         "uniforme tra tutte le righe (V1) o pesata anche con il tasso "
-                        "dei suoi item (V2a)")
+                        "dei suoi item (V2a); 'nessuna' (V3) = item pescati direttamente, "
+                        "senza riga, con il peso scelto da --attributi")
     p.add_argument("--attributi", default="uniforme",
                    choices=["uniforme", "tasso", "tasso-sqrt"],
                    help="random rows: attributi a caso (default, V0), pesati con il "

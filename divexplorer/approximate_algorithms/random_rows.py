@@ -23,7 +23,14 @@ riga (scelta della riga ai passi 1-2):
   proporzionale al suo supporto invece che ai suoi positivi/negativi;
 - "tasso" (V2a): come "pesata", ma il peso della riga si moltiplica per la media
   dei tassi dei suoi item (prior sul tasso degli item, vedi sotto): le righe con
-  valori piu' "sospetti" vengono scelte piu' spesso.
+  valori piu' "sospetti" vengono scelte piu' spesso;
+- "nessuna" (V3): nessuna riga. Gli m item si pescano direttamente tra tutti gli
+  item frequenti (supporto >= min_support), al massimo uno per attributo, con
+  probabilita' proporzionale al tasso (attributi="tasso"), alla sua radice
+  ("tasso-sqrt") o uniforme ("uniforme"). Con "tasso" e' la proposta originale
+  del prof. De Alfaro ("sample item i with probability proportional to P_i/N_i").
+  Gli item pescati possono non comparire mai insieme: i sottogruppi che ne
+  derivano sono semplicemente non frequenti e vengono scartati.
 
 attributi (scelta degli m attributi al passo 3):
 - "uniforme" (default, V0): m attributi a caso;
@@ -96,7 +103,7 @@ def random_rows(df, attributes, outcome, kind, min_support, tau=2.0, eps=0.05,
                 evaluation="matrix", output="all", seed=0, verbose=False,
                 riga="pesata", attributi="uniforme"):
     assert evaluation in ("matrix", "zeta")
-    assert riga in ("pesata", "uniforme", "tasso")
+    assert riga in ("pesata", "uniforme", "tasso", "nessuna")
     assert attributi in ("uniforme", "tasso", "tasso-sqrt")
     assert output in ("all", "important")
     t0 = time.perf_counter()
@@ -136,6 +143,21 @@ def random_rows(df, attributes, outcome, kind, min_support, tau=2.0, eps=0.05,
             score = (r_items * valid).sum(axis=1) / np.maximum(valid.sum(axis=1), 1)
             weights[d] = weights[d] * score
 
+    # V3: item frequenti candidati e loro pesi nelle due direzioni
+    if riga == "nessuna":
+        supp_i = np.array([mk.sum() for mk in ev.masks]) / n
+        cand = np.flatnonzero(supp_i >= min_support)
+        cand_attr = np.array(ev.item_attr)[cand]
+        cand_w = {}
+        for d in (+1, -1):
+            if attributi == "uniforme":
+                w = np.ones(len(cand))
+            else:
+                w = rate[d][cand]
+                if attributi == "tasso-sqrt":
+                    w = np.sqrt(w)
+            cand_w[d] = np.log(np.maximum(w, 1e-300))
+
     samplers = {}
     for d, w in weights.items():
         rows = np.nonzero(w > 0)[0]
@@ -160,7 +182,22 @@ def random_rows(df, attributes, outcome, kind, min_support, tau=2.0, eps=0.05,
         since_new += 1
 
         # 1-4. direzione, riga, attributi -> itemset campionato
-        if riga == "uniforme":                         # V1: nessun prior sulla riga
+        if riga == "nessuna":                          # V3: item pescati direttamente
+            d = +1 if rng.random() < 0.5 else -1
+            # estrazione pesata senza ripetizioni (Gumbel-top-k), un item per attributo
+            keys = cand_w[d] + rng.gumbel(size=len(cand))
+            items, used = [], set()
+            for j in np.argsort(-keys):
+                a = int(cand_attr[j])
+                if a not in used:
+                    used.add(a)
+                    items.append(int(cand[j]))
+                    if len(items) == m:
+                        break
+            mm = len(items)
+            if mm == 0:
+                continue
+        elif riga == "uniforme":                       # V1: nessun prior sulla riga
             if attributi != "uniforme":                # la direzione serve ai pesi
                 d = +1 if rng.random() < 0.5 else -1
             r = int(rng.integers(n))
@@ -169,18 +206,19 @@ def random_rows(df, attributes, outcome, kind, min_support, tau=2.0, eps=0.05,
             rows, cdf = samplers[d]
             r = rows[min(int(np.searchsorted(cdf, rng.random(), side="right")),
                          len(rows) - 1)]
-        avail = np.nonzero(row_items[r] >= 0)[0]
-        mm = min(m, len(avail))
-        if mm == 0:
-            continue
-        if attributi != "uniforme":                    # V2b / V2 radice: attributi pesati
-            pw = rate[d][row_items[r, avail]]
-            if attributi == "tasso-sqrt":
-                pw = np.sqrt(pw)
-            chosen = rng.choice(avail, size=mm, replace=False, p=pw / pw.sum())
-        else:                                          # V0: attributi uniformi
-            chosen = rng.choice(avail, size=mm, replace=False)
-        items = [int(i) for i in row_items[r, chosen]]
+        if riga != "nessuna":
+            avail = np.nonzero(row_items[r] >= 0)[0]
+            mm = min(m, len(avail))
+            if mm == 0:
+                continue
+            if attributi != "uniforme":                # V2b / V2 radice: attributi pesati
+                pw = rate[d][row_items[r, avail]]
+                if attributi == "tasso-sqrt":
+                    pw = np.sqrt(pw)
+                chosen = rng.choice(avail, size=mm, replace=False, p=pw / pw.sum())
+            else:                                      # V0: attributi uniformi
+                chosen = rng.choice(avail, size=mm, replace=False)
+            items = [int(i) for i in row_items[r, chosen]]
 
         # 5. matrice compatta: codici, istogramma, statistiche di tutti i sottogruppi
         code = np.zeros(n, dtype=np.int64)
