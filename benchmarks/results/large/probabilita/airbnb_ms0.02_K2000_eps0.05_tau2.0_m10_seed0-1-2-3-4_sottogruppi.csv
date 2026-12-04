@@ -1,0 +1,924 @@
+itemset,condizioni,divergenza,p_campione,campioni_attesi,P_trovato_prevista,trovato_in_seed,trovato_frazione
+beds=<=1.0 AND first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND number_of_reviews_l30d=0 AND property_type=Private room in rental unit,6,-0.3724034657729467,6.258563992751602e-05,15978.106178320726,0.5907227798373844,2,0.4
+first_review_year=<=2.0 AND host_is_superhost=f AND host_response_rate=>99.0 AND host_since_year=<=6.0 AND number_of_reviews_l30d=0 AND room_type=Private room,6,-0.32559579554107376,6.857619977192771e-05,14582.318695492355,0.623393288035713,2,0.4
+beds=<=1.0 AND first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0 AND room_type=Private room,6,-0.3528444172265566,7.186748565060809e-05,13914.498203841626,0.6401535225314744,2,0.4
+accommodates=<=2.0 AND first_review_year=<=2.0 AND host_is_superhost=f AND host_response_time=within an hour AND host_since_year=<=6.0 AND number_of_reviews_l30d=0,6,-0.3462954022171756,7.718665514742119e-05,12955.607392107728,0.6655857232781456,4,0.8
+first_review_year=<=2.0 AND host_is_superhost=f AND host_response_rate=<=99.0 AND host_since_year=<=6.0 AND number_of_reviews_l30d=0 AND shared_bathroom=0,6,-0.39872243410921104,8.442271023506103e-05,11845.15395461323,0.6971546117828544,4,0.8
+bedrooms=<=1.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_l30d=0,6,-0.4032656626478017,9.163109587732748e-05,10913.325770312353,0.7254634181503052,3,0.6
+bedrooms=<=1.0 AND first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND instant_bookable=t AND number_of_reviews_l30d=0,6,-0.4172623457547209,9.197183393934452e-05,10872.893984689928,0.7267296657281184,2,0.4
+first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND number_of_reviews_l30d=0 AND room_type=Private room AND shared_bathroom=0,6,-0.3240168841586213,9.701702908123736e-05,10307.468796665053,0.7447660927644727,2,0.4
+bathrooms=<=1.0 AND first_review_year=<=2.0 AND instant_bookable=f AND reviews_per_month=<=0.15 AND room_type=Entire home/apt,5,-0.1309315772148576,0.0001687242647818465,5926.82979708318,0.8998107614874113,4,0.8
+beds=<=1.0 AND first_review_year=<=2.0 AND host_acceptance_rate=<=78.0 AND host_is_superhost=f AND room_type=Private room,5,-0.2718310086168181,0.00018994474095021424,5264.689061657709,0.9230453547458808,5,1.0
+beds=<=1.0 AND host_since_year=<=6.0 AND number_of_reviews_l30d=0 AND room_type=Private room AND shared_bathroom=0,5,-0.2069767964752156,0.00019296014589832074,5182.417308737652,0.925841773837807,4,0.8
+first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND instant_bookable=f AND neighbourhood_group_cleansed=Manhattan,5,-0.23462864383027693,0.00020128657191190272,4968.041288107738,0.9330060215397756,5,1.0
+beds=<=1.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND room_type=Private room AND shared_bathroom=0,5,-0.25928022341325274,0.0002018296063644512,4954.674480186335,0.9334463904467734,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews=(1.0-12.0] AND number_of_reviews_ltm=>1.0,5,-0.2525726702819133,0.00020299831577902188,4926.149244945319,0.9343835059784908,4,0.8
+bathrooms=<=1.0 AND first_review_year=<=2.0 AND instant_bookable=f AND reviews_per_month=<=0.15 AND shared_bathroom=0,5,-0.14414561602775589,0.00020362885732678158,4910.895307904271,0.9348831311411665,5,1.0
+bedrooms=<=1.0 AND first_review_year=<=2.0 AND reviews_per_month=(0.15-0.73] AND room_type=Private room AND shared_bathroom=0,5,-0.21530391219079448,0.00020991461858063632,4763.8416360024075,0.9396436534177564,4,0.8
+host_is_superhost=f AND host_response_time=within an hour AND number_of_reviews_l30d=0 AND room_type=Private room AND shared_bathroom=0,5,-0.239288731925142,0.00021241681929387216,4707.725138358892,0.9414321553871776,5,1.0
+bedrooms=<=1.0 AND first_review_year=<=2.0 AND host_is_superhost=f AND host_response_time=within a few hours AND number_of_reviews_l30d=0,5,-0.24477410266139632,0.00021731647284559125,4601.583979832605,0.9447695167822461,5,1.0
+beds=<=1.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0 AND property_type=Private room in rental unit,5,-0.32721260102763416,0.0002181585445754122,4583.822292847777,0.9453219529073973,5,1.0
+bathrooms=<=1.0 AND first_review_year=<=2.0 AND host_is_superhost=f AND price=<=100.0 AND property_type=Private room in rental unit,5,-0.25506793445007325,0.0002189090695195068,4568.106758641587,0.9458092621830902,5,1.0
+accommodates=<=2.0 AND host_is_superhost=f AND host_response_rate=>99.0 AND instant_bookable=t AND number_of_reviews_l30d=0,5,-0.2749709501139588,0.00022098632733429785,4525.166837526769,0.9471335226668934,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND number_of_reviews_ltm=<=1.0 AND price=<=100.0 AND property_type=Private room in rental unit,5,-0.38117097745877704,0.0002221688184706448,4501.08168591683,0.947871595401401,5,1.0
+host_acceptance_rate=<=78.0 AND host_is_superhost=f AND last_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0 AND property_type=Private room in rental unit,5,-0.2598634689383452,0.00022226920970692634,4499.048704580147,0.9479337376406148,5,1.0
+bedrooms=<=1.0 AND host_is_superhost=f AND host_response_time=within an hour AND host_since_year=<=6.0 AND reviews_per_month=(0.15-0.73],5,-0.30615210953424654,0.00022321806720467468,4479.924105261036,0.948517112517877,5,1.0
+bathrooms=<=1.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_ltm=<=1.0,5,-0.3004564573603359,0.00022342428295452625,4475.789232827172,0.9486429537699141,5,1.0
+first_review_year=<=2.0 AND host_response_rate=<=99.0 AND host_since_year=<=6.0 AND instant_bookable=f AND number_of_reviews_ltm=<=1.0,5,-0.27709967507731914,0.0002261621309462573,4421.606728836619,0.9502823280776171,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND host_response_time=within an hour AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_l30d=0,5,-0.2632329176150563,0.00022710603552451026,4403.229520917227,0.9508342366410341,5,1.0
+accommodates=<=2.0 AND host_is_superhost=f AND host_response_time=within an hour AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0,5,-0.33035887645154194,0.00022723881955427877,4400.6565513826645,0.9509113396133575,4,0.8
+first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND price=<=100.0 AND property_type=Private room in rental unit,5,-0.3828199540572168,0.00022870337160433218,4372.475984875501,0.9517530700894451,5,1.0
+beds=<=1.0 AND host_is_superhost=f AND last_review_year=<=2.0 AND reviews_per_month=<=0.15 AND room_type=Private room,5,-0.27060518396790556,0.00023384417338913517,4276.352006153777,0.954585478859544,5,1.0
+first_review_year=<=2.0 AND host_acceptance_rate=<=78.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0,5,-0.3047996048960284,0.00023639938992159798,4230.129360027751,0.9559254754759909,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews=>12.0,5,-0.22039464684768006,0.0002369505219042492,4220.2903456954455,0.956208812805731,5,1.0
+bedrooms=<=1.0 AND first_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0 AND room_type=Private room AND shared_bathroom=0,5,-0.2452232839114723,0.00023876720645674937,4188.17983775817,0.9571288066701464,4,0.8
+#amenities=<=16.0 AND beds=<=1.0 AND last_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0 AND room_type=Private room,5,-0.3685650788175252,0.00024364095604822493,4104.400246246225,0.9594945187949921,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_response_time=within an hour AND number_of_reviews_ltm=<=1.0 AND room_type=Entire home/apt,5,-0.1843443100913511,0.0002443630274720831,4092.272101655164,0.9598327433675357,4,0.8
+accommodates=<=2.0 AND host_is_superhost=f AND host_response_time=within an hour AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan,5,-0.32720993266350007,0.00024531187347645654,4076.4435321797564,0.9602725197437758,5,1.0
+accommodates=<=2.0 AND host_is_superhost=f AND host_response_time=within an hour AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan,5,-0.29960755507880243,0.0002467820778969537,4052.158116674744,0.9609436080417171,5,1.0
+#amenities=(16.0-32.0] AND host_is_superhost=f AND host_response_time=within an hour AND instant_bookable=t AND number_of_reviews_l30d=0,5,-0.3246630707484144,0.0002506583545313991,3989.493994203706,0.9626544685353453,5,1.0
+accommodates=<=2.0 AND first_review_year=<=2.0 AND host_response_rate=<=99.0 AND host_since_year=<=6.0 AND shared_bathroom=0,5,-0.31958354766134,0.00025217602332586804,3965.4840567763868,0.9633019184793057,5,1.0
+host_is_superhost=f AND host_response_rate=<=99.0 AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0 AND shared_bathroom=0,5,-0.38861005345948296,0.00025232000165461774,3963.2212802884583,0.9633627025132074,5,1.0
+first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND instant_bookable=f AND number_of_reviews_ltm=<=1.0,5,-0.2946420913193126,0.00025263722266479784,3958.2449072708982,0.963496238405893,4,0.8
+first_review_year=<=2.0 AND host_is_superhost=f AND host_response_rate=<=99.0 AND instant_bookable=f AND reviews_per_month=<=0.15,5,-0.2493462487283864,0.00025298364534864716,3952.8246919750836,0.9636414612173951,5,1.0
+beds=<=1.0 AND first_review_year=<=2.0 AND host_is_superhost=f AND number_of_reviews_ltm=<=1.0 AND property_type=Private room in rental unit,5,-0.31784010953424957,0.0002530143017961958,3952.3457484451,0.9636542822552009,4,0.8
+#amenities=<=16.0 AND beds=<=1.0 AND first_review_year=<=2.0 AND host_is_superhost=f AND room_type=Private room,5,-0.4046735616794628,0.00025565306189270895,3911.55103950867,0.9647396064342164,5,1.0
+bedrooms=<=1.0 AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_l30d=0 AND room_type=Private room,5,-0.3016920334886226,0.0002604887047397073,3838.9380491535994,0.9666379735907882,5,1.0
+#amenities=(16.0-32.0] AND host_is_superhost=f AND host_response_time=within an hour AND host_since_year=<=6.0 AND number_of_reviews_l30d=0,5,-0.2963700582521973,0.00026052289237699295,3838.4342768348256,0.9666509917845536,4,0.8
+first_review_year=<=2.0 AND host_is_superhost=f AND instant_bookable=f AND number_of_reviews=<=1.0 AND room_type=Entire home/apt,5,-0.1015129182434249,0.00026118579703245586,3828.692108689725,0.9669023257133222,5,1.0
+host_is_superhost=f AND instant_bookable=f AND last_review_year=<=2.0 AND number_of_reviews=<=1.0 AND room_type=Entire home/apt,5,-0.1015129182434249,0.00026118579703245586,3828.692108689725,0.9669023257133222,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND host_since_year=<=6.0 AND instant_bookable=f AND number_of_reviews_l30d=0,5,-0.2134854428675821,0.00026172883242395683,3820.748332305123,0.9671066744635862,5,1.0
+beds=<=1.0 AND first_review_year=<=2.0 AND host_is_superhost=f AND host_response_time=within an hour AND number_of_reviews_ltm=<=1.0,5,-0.3047664712363751,0.000262196837914704,3813.928527716695,0.9672816859562363,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND last_review_year=<=2.0 AND reviews_per_month=<=0.15 AND shared_bathroom=0,5,-0.21734492616941026,0.0002636328188194444,3793.1544504892436,0.9678123704557018,4,0.8
+host_acceptance_rate=>98.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND instant_bookable=t AND room_type=Private room,5,-0.32973844046950074,0.0002667149756635659,3749.320777778145,0.9689200231323696,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_neighbourhood=other AND host_since_year=<=6.0 AND number_of_reviews=<=1.0,5,-0.3065881865920419,0.00026851897496007397,3724.131600564503,0.9695490176847121,5,1.0
+host_is_superhost=f AND host_neighbourhood=other AND host_since_year=<=6.0 AND last_review_year=<=2.0 AND number_of_reviews=<=1.0,5,-0.3065881865920419,0.00026851897496007397,3724.131600564503,0.9695490176847121,4,0.8
+accommodates=<=2.0 AND first_review_year=<=2.0 AND host_is_superhost=f AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan,5,-0.37121828600483653,0.00027051601227562816,3696.6388480586584,0.9702291855211349,5,1.0
+host_is_superhost=f AND host_response_rate=>99.0 AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_l30d=0,5,-0.2700406682266694,0.0002712624838987528,3686.4662802882995,0.9704791601060876,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND number_of_reviews=(1.0-12.0] AND number_of_reviews_l30d=0 AND number_of_reviews_ltm=>1.0,5,-0.2316414712363768,0.00027131686608260403,3685.727372715355,0.970497281757307,5,1.0
+accommodates=<=2.0 AND host_is_superhost=f AND host_response_rate=<=99.0 AND host_since_year=<=6.0 AND shared_bathroom=0,5,-0.3553782807781909,0.0002721040285136496,3675.065031056079,0.9707582332457584,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_l30d=0,5,-0.2897191723525845,0.0002739199049514605,3650.7022013504393,0.971350672614024,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND instant_bookable=f AND number_of_reviews=<=1.0,5,-0.3061380250272068,0.00027453477000112503,3642.5258629203945,0.9715483019192691,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND instant_bookable=f AND last_review_year=<=2.0 AND number_of_reviews=<=1.0,5,-0.3061380250272068,0.00027453477000112503,3642.5258629203945,0.9715483019192691,5,1.0
+accommodates=<=2.0 AND host_is_superhost=f AND host_response_time=within an hour AND instant_bookable=t AND number_of_reviews_l30d=0,5,-0.32609867441974316,0.00027809990071766947,3595.8301222667915,0.9726653290768914,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0 AND price=<=100.0,5,-0.37274854870338725,0.0002786847250002461,3588.2842161482545,0.9728439621035854,5,1.0
+bedrooms=<=1.0 AND instant_bookable=t AND number_of_reviews_l30d=0 AND room_type=Private room AND shared_bathroom=0,5,-0.2621678163405319,0.00028041701137433543,3566.1174587766927,0.9733656656435994,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND host_is_superhost=f AND instant_bookable=t AND number_of_reviews_l30d=0,5,-0.38707803546017416,0.00028085800646427577,3560.51804464829,0.9734967278647113,5,1.0
+bedrooms=<=1.0 AND host_is_superhost=f AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan AND room_type=Private room,5,-0.35301550708240725,0.00028398415585305034,3521.3232125437917,0.9744059170115931,5,1.0
+beds=<=1.0 AND first_review_year=<=2.0 AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0 AND room_type=Private room,5,-0.290356469207274,0.00028525020780684684,3505.6942033049663,0.9747644168892453,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_neighbourhood=other AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews=<=1.0,5,-0.23862012300226265,0.00028544598652339363,3503.2897543229087,0.9748193645452596,5,1.0
+host_is_superhost=f AND host_neighbourhood=other AND last_review_year=<=2.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews=<=1.0,5,-0.23862012300226265,0.00028544598652339363,3503.2897543229087,0.9748193645452596,4,0.8
+host_is_superhost=f AND host_since_year=<=6.0 AND instant_bookable=t AND room_type=Private room AND shared_bathroom=0,5,-0.3381445337766733,0.00028684522343717434,3486.2006346744097,0.975208305696985,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND host_is_superhost=f AND host_response_time=within an hour AND number_of_reviews_l30d=0,5,-0.31815920173283097,0.0002874140157189727,3479.3014442892672,0.9753645371440433,5,1.0
+first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_l30d=0,5,-0.347587813013825,0.00028816492547369935,3470.2349647728706,0.9755691520284138,4,0.8
+bedrooms=<=1.0 AND host_is_superhost=f AND reviews_per_month=(0.15-0.73] AND room_type=Private room AND shared_bathroom=0,5,-0.22137360790558436,0.0002913299874202693,3432.5337012334794,0.9764114936611445,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND instant_bookable=f AND number_of_reviews=<=1.0 AND room_type=Private room,5,-0.284879071991587,0.0002964010400067807,3373.8073252952254,0.9776959412140271,5,1.0
+host_is_superhost=f AND instant_bookable=f AND last_review_year=<=2.0 AND number_of_reviews=<=1.0 AND room_type=Private room,5,-0.284879071991587,0.0002964010400067807,3373.8073252952254,0.9776959412140271,5,1.0
+bedrooms=<=1.0 AND host_is_superhost=f AND instant_bookable=t AND room_type=Private room AND shared_bathroom=0,5,-0.30602525615698273,0.0002988946224754607,3345.660727242091,0.9782994613825272,5,1.0
+first_review_year=<=2.0 AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_l30d=0 AND room_type=Private room,5,-0.28995752408585584,0.00029937720983738833,3340.267619379466,0.9784141974679116,5,1.0
+host_is_superhost=f AND host_response_time=within an hour AND host_since_year=<=6.0 AND instant_bookable=t AND number_of_reviews_l30d=0,5,-0.33072029135243053,0.00030794502099327576,3247.332906291204,0.9803451605098173,5,1.0
+bedrooms=<=1.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND instant_bookable=f AND property_type=Private room in rental unit,5,-0.19549466552897776,0.0003115588276170041,3209.666718958415,0.9811025996314638,5,1.0
+host_is_superhost=f AND host_response_time=within an hour AND host_since_year=<=6.0 AND number_of_reviews_l30d=0 AND room_type=Private room,5,-0.30009234857807243,0.00031300592100126656,3194.8277425587535,0.9813969619517356,5,1.0
+host_is_superhost=f AND host_response_time=within an hour AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_l30d=0,5,-0.3125066801713672,0.0003146713801042858,3177.9184991929937,0.981729593572571,5,1.0
+host_is_superhost=f AND instant_bookable=t AND last_review_year=<=2.0 AND neighbourhood_group_cleansed=Manhattan AND room_type=Private room,5,-0.3564341608162973,0.00031575465416164804,3167.015867604783,0.9819424792884541,5,1.0
+accommodates=<=2.0 AND first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND reviews_per_month=<=0.15,5,-0.3713506114069087,0.00031675017587829254,3157.062177557363,0.9821357465586326,4,0.8
+first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan AND room_type=Private room,5,-0.33255533534070025,0.0003171127984294891,3153.452036475761,0.9822055859462063,5,1.0
+accommodates=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan,5,-0.3503315967137359,0.00031742548497095324,3150.3456633027035,0.9822655699421027,5,1.0
+accommodates=<=2.0 AND first_review_year=<=2.0 AND host_since_year=<=6.0 AND number_of_reviews=<=1.0 AND number_of_reviews_l30d=0,5,-0.40875866691129836,0.0003191189295982446,3133.627958889659,0.9825866406626413,5,1.0
+accommodates=<=2.0 AND host_since_year=<=6.0 AND last_review_year=<=2.0 AND number_of_reviews=<=1.0 AND number_of_reviews_l30d=0,5,-0.40875866691129836,0.0003191189295982446,3133.627958889659,0.9825866406626413,4,0.8
+first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND host_since_year=<=6.0 AND number_of_reviews_l30d=0,5,-0.35348300265284305,0.000321763137040089,3107.876213537191,0.9830754265487688,5,1.0
+host_is_superhost=f AND host_response_rate=>99.0 AND host_since_year=<=6.0 AND number_of_reviews_l30d=0 AND room_type=Private room,5,-0.2710021095342485,0.00032422750685193657,3084.2540465163715,0.9835175896437294,5,1.0
+accommodates=<=2.0 AND first_review_year=<=2.0 AND host_since_year=<=6.0 AND instant_bookable=t AND number_of_reviews_l30d=0,5,-0.3045371754200463,0.00034240221927382046,2920.54181810164,0.9864165718937125,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND instant_bookable=f AND neighbourhood_group_cleansed=Manhattan,5,-0.18913968717399854,0.0003471568912042654,2880.541983571356,0.9870803473999412,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0 AND shared_bathroom=1,5,-0.290721932969241,0.00035578790426560314,2810.663285656499,0.9881974232197577,5,1.0
+bedrooms=<=1.0 AND host_is_superhost=f AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews=(1.0-12.0] AND room_type=Private room,5,-0.25462113608292203,0.0003622409057968516,2760.5938037290857,0.9889643699428398,5,1.0
+first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND instant_bookable=f AND number_of_reviews_l30d=0,5,-0.2139557212723986,0.000362678171332958,2757.2654740280645,0.9890143581000219,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_l30d=0,5,-0.3768969775694391,0.00036308526427175603,2754.1740147612727,0.9890606775314794,5,1.0
+accommodates=<=2.0 AND host_is_superhost=f AND host_response_time=within an hour AND host_since_year=<=6.0 AND number_of_reviews_l30d=0,5,-0.2946298873120261,0.00036849831669900706,2713.716602447358,0.9896569723468731,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_ltm=<=1.0,5,-0.3242337421873085,0.0003740794543898948,2673.228877621603,0.9902353057998585,5,1.0
+beds=<=1.0 AND first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0,5,-0.2905189858445212,0.00037731773752248986,2650.2862191587146,0.9905548353855768,5,1.0
+bedrooms=<=1.0 AND first_review_year=<=2.0 AND host_since_year=<=6.0 AND instant_bookable=t AND number_of_reviews_l30d=0,5,-0.3045833891551011,0.0003810580589764692,2624.272014312001,0.9909099717614633,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND number_of_reviews=<=1.0 AND number_of_reviews_l30d=0,5,-0.4258417647066626,0.00038515748896746484,2596.3405324944165,0.9912827937756642,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND last_review_year=<=2.0 AND number_of_reviews=<=1.0 AND number_of_reviews_l30d=0,5,-0.4258417647066626,0.00038515748896746484,2596.3405324944165,0.9912827937756642,5,1.0
+beds=<=1.0 AND first_review_year=<=2.0 AND host_is_superhost=f AND number_of_reviews_ltm=<=1.0 AND room_type=Private room,5,-0.2708072819480414,0.00039144449941309856,2554.6405722888485,0.9918230359567373,4,0.8
+accommodates=<=2.0 AND host_is_superhost=f AND instant_bookable=t AND last_review_year=<=2.0 AND neighbourhood_group_cleansed=Manhattan,5,-0.33088141308221175,0.0003939130776719855,2538.6311262118284,0.9920252428798886,5,1.0
+accommodates=<=2.0 AND first_review_year=<=2.0 AND host_is_superhost=f AND instant_bookable=t AND number_of_reviews_l30d=0,5,-0.3521668351031906,0.0004061840468643986,2461.9381477920087,0.9929539382769861,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_l30d=0,5,-0.3504167733396857,0.0004108315975177318,2434.087363391856,0.9932748585488236,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND number_of_reviews_l30d=0,5,-0.29327501456218297,0.00044635141058128316,2240.3872291961634,0.9952686161867768,5,1.0
+#amenities=<=16.0 AND bedrooms=<=1.0 AND host_neighbourhood=other AND instant_bookable=f AND room_type=Private room,5,-0.14678384606119543,0.00044750772520340604,2234.598295583544,0.9953218655142079,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND instant_bookable=t AND number_of_reviews_l30d=0,5,-0.35112021887365685,0.00045979321672175253,2174.890719636601,0.9958500015191329,5,1.0
+bedrooms=<=1.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND instant_bookable=t AND number_of_reviews_l30d=0,5,-0.336694720105986,0.00048272397894422083,2071.5772234624187,0.9966744263661778,5,1.0
+accommodates=<=2.0 AND bathrooms=>1.0 AND instant_bookable=f AND number_of_reviews_ltm=<=1.0,4,-0.09381623167165376,0.0005072216299047316,1971.5247557321716,0.997367863082029,5,1.0
+first_review_year=<=2.0 AND host_since_year=>9.0 AND neighbourhood_group_cleansed=Brooklyn AND room_type=Entire home/apt,4,0.16304957113802132,0.0005248446151103069,1905.3258263683042,0.9977719285514587,5,1.0
+host_acceptance_rate=(78.0-98.0] AND instant_bookable=f AND room_type=Private room AND shared_bathroom=0,4,0.07667805151992457,0.0005250861754889448,1904.4493012386574,0.9977769939297774,5,1.0
+#amenities=(16.0-32.0] AND host_response_rate=>99.0 AND host_since_year=(6.0-9.0] AND room_type=Entire home/apt,4,-0.06612728683920732,0.0005252113256764479,1903.9954987871715,0.9977796135331569,5,1.0
+bathrooms=<=1.0 AND instant_bookable=f AND number_of_reviews=<=1.0 AND property_type=Entire rental unit,4,-0.10891594717262532,0.0005265055416484481,1899.315241524481,0.997806515723434,5,1.0
+accommodates=<=2.0 AND host_response_time=within an hour AND number_of_reviews_l30d=0 AND price=>200.0,4,-0.12010108912608519,0.000552681768912874,1809.3594836084458,0.9982836095721195,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_l30d=0,5,-0.3157302486489737,0.0005558203739692622,1799.1423971358447,0.9983330928102288,5,1.0
+beds=<=1.0 AND host_is_superhost=f AND host_neighbourhood=other AND number_of_reviews=<=1.0,4,-0.16811788900192948,0.0005576949273391537,1793.095025574556,0.99836193950921,5,1.0
+host_is_superhost=f AND host_response_rate=>99.0 AND number_of_reviews=<=1.0 AND room_type=Entire home/apt,4,-0.17107241313956223,0.0005592927960695404,1787.9722517928938,0.9983861199671702,5,1.0
+#amenities=>32.0 AND host_acceptance_rate=>98.0 AND host_is_superhost=f AND neighbourhood_group_cleansed=Manhattan,4,-0.08590398923349785,0.0005611621677327976,1782.0160686173679,0.9984139404618453,5,1.0
+host_response_rate=>99.0 AND host_since_year=(6.0-9.0] AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_ltm=<=1.0,4,-0.14115579277549983,0.0005631520069046068,1775.7194997786655,0.9984430087397614,5,1.0
+host_is_superhost=f AND host_response_rate=<=99.0 AND neighbourhood_group_cleansed=Brooklyn AND price=<=100.0,4,-0.2584918041907365,0.0005796001893722063,1725.3272485696557,0.9986631701094033,5,1.0
+accommodates=>3.0 AND bedrooms=<=1.0 AND host_is_superhost=f AND number_of_reviews_ltm=>1.0,4,-0.13696230285586708,0.0005799835245952356,1724.1869080641377,0.9986678992859839,5,1.0
+beds=<=1.0 AND first_review_year=<=2.0 AND property_type=Private room in rental unit AND shared_bathroom=0,4,-0.19219255071072094,0.0005822455256564803,1717.4885094608544,0.9986954560684644,5,1.0
+beds=<=1.0 AND host_since_year=(6.0-9.0] AND number_of_reviews_ltm=<=1.0 AND property_type=Entire rental unit,4,-0.12571143156814735,0.0005832281241788605,1714.594956146742,0.9987072426581209,5,1.0
+bathrooms=>1.0 AND bedrooms=<=1.0 AND host_is_superhost=f AND instant_bookable=f,4,-0.12027238444833621,0.0005863662565217347,1705.418735948243,0.998744155337722,5,1.0
+host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_l30d=0 AND price=(100.0-200.0],4,-0.19926220127736638,0.0005897542849862883,1695.621423120732,0.9987827895463365,5,1.0
+host_is_superhost=f AND neighbourhood_group_cleansed=Manhattan AND price=(100.0-200.0] AND reviews_per_month=<=0.15,4,-0.23581877620091518,0.0005918023381011471,1689.7533781441166,0.9988055477732136,5,1.0
+bathrooms=<=1.0 AND instant_bookable=f AND number_of_reviews=<=1.0 AND room_type=Entire home/apt,4,-0.10563991441229792,0.0005951298230475931,1680.3056430261083,0.9988415929946305,5,1.0
+accommodates=<=2.0 AND host_is_superhost=f AND host_response_time=within an hour AND price=>200.0,4,-0.21518769672285742,0.0005973925462142668,1673.9412072298103,0.9988654626855427,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND instant_bookable=t AND room_type=Entire home/apt,4,-0.15575320243042423,0.0005998345649384251,1667.1263352465412,0.9988906564342404,5,1.0
+beds=<=1.0 AND host_acceptance_rate=<=78.0 AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0,4,-0.2376706280527685,0.0006006883055507375,1664.7568976445377,0.9988993278592717,5,1.0
+host_is_superhost=f AND host_response_rate=>99.0 AND instant_bookable=f AND number_of_reviews=<=1.0,4,-0.18738232536158694,0.0006060449281216717,1650.0426842929317,0.9989521672045318,5,1.0
+bathrooms=<=1.0 AND host_neighbourhood=other AND instant_bookable=f AND number_of_reviews=<=1.0,4,-0.10235917213456958,0.0006076016062668011,1645.8152672507824,0.9989670283447165,5,1.0
+accommodates=<=2.0 AND bathrooms=>1.0 AND host_is_superhost=f AND instant_bookable=f,4,-0.1293975490035688,0.0006104526174201026,1638.128777670254,0.9989936870159355,5,1.0
+beds=<=1.0 AND instant_bookable=f AND number_of_reviews=<=1.0 AND reviews_per_month=<=0.15,4,-0.2261044904866294,0.0006129386536432204,1631.4846421516115,0.9990163558143893,5,1.0
+host_is_superhost=f AND host_response_rate=<=99.0 AND host_since_year=<=6.0 AND property_type=Entire rental unit,4,-0.2049748045697104,0.0006131957716474073,1630.800547292437,0.9990186702096017,5,1.0
+host_acceptance_rate=<=78.0 AND host_is_superhost=f AND neighbourhood_group_cleansed=Brooklyn AND price=<=100.0,4,-0.21548369766688502,0.0006166018350982386,1621.7921243141896,0.9990488069103165,5,1.0
+host_is_superhost=f AND host_response_rate=<=99.0 AND host_since_year=<=6.0 AND number_of_reviews=>12.0,4,-0.12775786249533194,0.0006203607885436866,1611.9651958459954,0.9990809654446255,5,1.0
+host_acceptance_rate=<=78.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND price=<=100.0,4,-0.29988391030053396,0.0006216202512505696,1608.699198567308,0.9990914891147321,5,1.0
+first_review_year=<=2.0 AND host_acceptance_rate=<=78.0 AND number_of_reviews_ltm=<=1.0 AND price=<=100.0,4,-0.26916309854523846,0.0006279950629535427,1592.3692063706196,0.9991428905020427,5,1.0
+accommodates=<=2.0 AND first_review_year=<=2.0 AND host_acceptance_rate=<=78.0 AND neighbourhood_group_cleansed=Brooklyn,4,-0.12775415035057414,0.0006282951854853851,1591.608567281089,0.9991452356529203,5,1.0
+bedrooms=<=1.0 AND host_acceptance_rate=>98.0 AND host_since_year=<=6.0 AND price=>200.0,4,-0.16243210953424914,0.000628858631182468,1590.1825154560734,0.9991496206611705,5,1.0
+host_acceptance_rate=<=78.0 AND number_of_reviews_ltm=<=1.0 AND price=<=100.0 AND property_type=Private room in rental unit,4,-0.2224295067945219,0.0006302377833669343,1586.70271188388,0.9991602568987794,5,1.0
+bedrooms=<=1.0 AND instant_bookable=t AND number_of_reviews_l30d=0 AND price=>200.0,4,-0.2424997797851436,0.0006336521463916089,1578.1529435268121,0.9991860066168462,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan AND price=(100.0-200.0],4,-0.2992663952485337,0.0006339898565183601,1577.3123019532734,0.999188509141602,5,1.0
+beds=<=1.0 AND host_is_superhost=f AND host_response_time=within an hour AND reviews_per_month=<=0.15,4,-0.26096245436183363,0.0006395629453205769,1563.5677571951205,0.9992286885178026,5,1.0
+host_response_time=within an hour AND host_since_year=(6.0-9.0] AND number_of_reviews_ltm=<=1.0 AND property_type=Entire rental unit,4,-0.1695745517784708,0.0006411708193589691,1559.6467740060002,0.9992398977966204,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0] AND neighbourhood_group_cleansed=Manhattan,4,-0.24474166177305356,0.0006446628333258105,1551.1984688817995,0.9992636719551763,5,1.0
+first_review_year=<=2.0 AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Brooklyn AND price=<=100.0,4,-0.24229993562120722,0.0006461393309895769,1547.6538140287444,0.999273494130249,5,1.0
+#amenities=(16.0-32.0] AND beds=<=1.0 AND instant_bookable=t AND number_of_reviews_l30d=0,4,-0.2342739733335284,0.0006469528247530611,1545.7077575659328,0.9992788484327788,5,1.0
+first_review_year=<=2.0 AND price=<=100.0 AND room_type=Private room AND shared_bathroom=0,4,-0.2001935689040648,0.00064699174221391,1545.6147810761047,0.9992791035685942,5,1.0
+host_acceptance_rate=>98.0 AND host_is_superhost=f AND host_neighbourhood=other AND property_type=Private room in rental unit,4,-0.18268557033731003,0.0006488451357753266,1541.1998100364376,0.9992911478574003,5,1.0
+beds=<=1.0 AND host_is_superhost=f AND host_response_rate=>99.0 AND reviews_per_month=<=0.15,4,-0.23457071418541098,0.0006493343347245492,1540.0386927393959,0.9992942924744825,5,1.0
+first_review_year=<=2.0 AND neighbourhood_group_cleansed=Brooklyn AND number_of_reviews_ltm=<=1.0 AND price=<=100.0,4,-0.29040350618229205,0.0006521549602844917,1533.3778946705652,0.9993121477159506,5,1.0
+bathrooms=<=1.0 AND first_review_year=<=2.0 AND neighbourhood_group_cleansed=Manhattan AND reviews_per_month=<=0.15,4,-0.30120079867282534,0.0006540791592814235,1528.8669357675421,0.9993240629170677,5,1.0
+beds=<=1.0 AND host_is_superhost=f AND property_type=Private room in rental unit AND shared_bathroom=0,4,-0.21850326817952404,0.0006565136941402785,1523.1974731456678,0.999338836753671,5,1.0
+first_review_year=<=2.0 AND host_neighbourhood=other AND price=<=100.0 AND property_type=Private room in rental unit,4,-0.12646235049810528,0.0006570733292004254,1521.9001526311724,0.9993421859988596,5,1.0
+host_response_rate=>99.0 AND host_since_year=(6.0-9.0] AND number_of_reviews_ltm=<=1.0 AND property_type=Entire rental unit,4,-0.11974838282617117,0.0006578304845604409,1520.148462970966,0.9993466897882998,5,1.0
+bathrooms=<=1.0 AND first_review_year=<=2.0 AND host_neighbourhood=other AND reviews_per_month=<=0.15,4,-0.1599626531915801,0.0006669159853331906,1499.4392427112105,0.9993983417121409,5,1.0
+bathrooms=<=1.0 AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0 AND property_type=Private room in rental unit,4,-0.22710110771275538,0.0006688064054469441,1495.2009906838866,0.9994085543826253,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_neighbourhood=other AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_ltm=<=1.0,4,-0.17493896566213518,0.0006692587803617711,1494.1903331614792,0.9994109719376345,5,1.0
+host_is_superhost=f AND instant_bookable=t AND number_of_reviews=(1.0-12.0] AND number_of_reviews_ltm=>1.0,4,-0.26660249121363755,0.0006696984186675592,1493.2094389435968,0.9994133117719697,5,1.0
+bedrooms=<=1.0 AND host_acceptance_rate=>98.0 AND host_is_superhost=f AND price=>200.0,4,-0.20772974928580012,0.0006873807065998448,1454.7978876895434,0.999499976192977,5,1.0
+first_review_year=<=2.0 AND host_response_rate=<=99.0 AND number_of_reviews_ltm=<=1.0 AND room_type=Entire home/apt,4,-0.15603089741303755,0.0006877021465511861,1454.1178983008588,0.9995014248090429,5,1.0
+#amenities=(16.0-32.0] AND host_acceptance_rate=(78.0-98.0] AND host_since_year=<=6.0 AND number_of_reviews_l30d=0,4,-0.2373659932115455,0.0006884754614463846,1452.4845924052959,0.9995048923932762,5,1.0
+host_is_superhost=f AND host_response_time=within an hour AND instant_bookable=f AND number_of_reviews=<=1.0,4,-0.23928638515262346,0.0006917190160250124,1445.6737155305273,0.9995191714029321,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Brooklyn AND price=<=100.0,4,-0.28707919286758443,0.0006980727698704113,1432.5154097983764,0.9995459405283785,5,1.0
+#amenities=(16.0-32.0] AND host_since_year=<=6.0 AND instant_bookable=t AND number_of_reviews=>12.0,4,-0.11757173728382586,0.0007040776458000246,1420.297897490733,0.9995698469040659,5,1.0
+host_acceptance_rate=<=78.0 AND host_is_superhost=f AND price=<=100.0 AND property_type=Private room in rental unit,4,-0.2330224799046201,0.0007083219333303445,1411.7874273612588,0.9995859690822574,5,1.0
+accommodates=<=2.0 AND bathrooms=<=1.0 AND host_since_year=<=6.0 AND reviews_per_month=<=0.15,4,-0.3167064166503524,0.0007105053609088694,1407.4489159670982,0.9995940224833573,5,1.0
+first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0] AND number_of_reviews_l30d=0 AND shared_bathroom=1,4,-0.18648297829580152,0.000711875445932838,1404.7401209204581,0.9995989945229133,5,1.0
+beds=<=1.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND reviews_per_month=<=0.15,4,-0.32637433175647157,0.0007152345421192571,1398.1427645216575,0.9996109247110819,5,1.0
+beds=<=1.0 AND host_acceptance_rate=<=78.0 AND host_is_superhost=f AND host_since_year=<=6.0,4,-0.2495773063846416,0.0007159147834284146,1396.8142901186388,0.9996132964458997,5,1.0
+first_review_year=<=2.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_ltm=>1.0 AND room_type=Private room,4,-0.11130595568809465,0.0007171734886411178,1394.3627529996609,0.999617646429629,5,1.0
+bathrooms=<=1.0 AND instant_bookable=f AND number_of_reviews=<=1.0 AND reviews_per_month=<=0.15,4,-0.24960404882598564,0.0007188976669710895,1391.0185634810455,0.9996235245722804,5,1.0
+#amenities=<=16.0 AND beds=<=1.0 AND last_review_year=<=2.0 AND property_type=Private room in rental unit,4,-0.37023559747487855,0.0007192417741901996,1390.3530577404356,0.9996246866952335,5,1.0
+host_is_superhost=f AND host_response_rate=>99.0 AND neighbourhood_group_cleansed=Manhattan AND reviews_per_month=<=0.15,4,-0.2142688287771506,0.0007194391477504328,1389.9716232107116,0.9996253516240545,5,1.0
+beds=<=1.0 AND first_review_year=<=2.0 AND host_acceptance_rate=<=78.0 AND room_type=Private room,4,-0.18209932779387739,0.0007202820868229907,1388.3449530319224,0.9996281779616274,5,1.0
+host_acceptance_rate=>98.0 AND host_is_superhost=f AND instant_bookable=t AND reviews_per_month=(0.15-0.73],4,-0.2621119565705783,0.0007224214240321356,1384.233588226914,0.9996352543343864,5,1.0
+beds=<=1.0 AND host_is_superhost=f AND number_of_reviews=<=1.0 AND room_type=Private room,4,-0.3659463333609638,0.0007269226203004849,1375.6622397947037,0.9996497003375401,5,1.0
+beds=<=1.0 AND host_since_year=<=6.0 AND number_of_reviews=<=1.0 AND number_of_reviews_l30d=0,4,-0.4043973925531166,0.0007282276996868098,1373.1968729424489,0.9996537793047567,5,1.0
+bathrooms=<=1.0 AND first_review_year=<=2.0 AND host_since_year=<=6.0 AND reviews_per_month=<=0.15,4,-0.3365938840259304,0.0007283176797099009,1373.0272213058372,0.9996540587521319,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0] AND number_of_reviews_l30d=0,4,-0.27754149006522244,0.0007305059893473145,1368.9141698803462,0.9996607849369017,5,1.0
+host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0 AND price=<=100.0 AND property_type=Private room in rental unit,4,-0.2948974406038598,0.0007317831121581558,1366.525112954337,0.9996646489907894,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_response_time=within a few hours AND room_type=Private room,4,-0.2544231375716324,0.0007383429679092652,1354.384132392644,0.9996838046814387,5,1.0
+instant_bookable=t AND last_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0 AND property_type=Entire rental unit,4,-0.13317429068027486,0.0007404851225194654,1350.4660250263335,0.9996898168609144,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND host_response_time=within an hour AND number_of_reviews_ltm=<=1.0,4,-0.24027526224360596,0.000740721329634544,1350.0353776681152,0.9996904726718949,5,1.0
+#amenities=(16.0-32.0] AND host_response_rate=<=99.0 AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan,4,-0.271958392256761,0.0007412828310237847,1349.012762940835,0.9996920260051537,5,1.0
+#amenities=(16.0-32.0] AND instant_bookable=t AND last_review_year=<=2.0 AND reviews_per_month=(0.15-0.73],4,-0.2405165955155555,0.0007426543698770695,1346.5213975183751,0.9996957871039782,5,1.0
+first_review_year=<=2.0 AND host_since_year=<=6.0 AND reviews_per_month=<=0.15 AND shared_bathroom=0,4,-0.20634170061231494,0.0007454809800154433,1341.4158466917345,0.9997033923049023,5,1.0
+host_response_time=within an hour AND host_since_year=<=6.0 AND number_of_reviews_l30d=0 AND property_type=Private room in rental unit,4,-0.22664582022607238,0.0007455718002317927,1341.2524450215358,0.9997036334448877,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0 AND price=(100.0-200.0],4,-0.1994354971563954,0.0007492209610607135,1334.7197315251894,0.9997131600069258,5,1.0
+host_is_superhost=f AND price=<=100.0 AND room_type=Private room AND shared_bathroom=0,4,-0.20783283242581607,0.0007498649529168932,1333.5734602745583,0.9997148087549281,5,1.0
+host_is_superhost=f AND host_response_time=within an hour AND host_since_year=<=6.0 AND property_type=Private room in rental unit,4,-0.3158120080114051,0.000750869107694254,1331.790041370552,0.9997173604718418,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND host_neighbourhood=other AND number_of_reviews_ltm=<=1.0,4,-0.22195812960113592,0.0007516206294999309,1330.458426434252,0.9997192550770514,5,1.0
+accommodates=<=2.0 AND host_is_superhost=f AND neighbourhood_group_cleansed=Manhattan AND price=>200.0,4,-0.16229496667710652,0.0007540050330017751,1326.2510941324788,0.999725181553436,5,1.0
+instant_bookable=t AND last_review_year=<=2.0 AND number_of_reviews=(1.0-12.0] AND room_type=Private room,4,-0.21828303932552107,0.0007587724521761802,1317.9181678670234,0.9997366542456472,5,1.0
+bathrooms=<=1.0 AND host_is_superhost=f AND host_neighbourhood=other AND number_of_reviews=<=1.0,4,-0.2251521095342488,0.000762962666087875,1310.68012164677,0.9997463372908957,5,1.0
+first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0] AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_ltm=<=1.0,4,-0.3124738486646832,0.0007660253359186059,1305.4398504989592,0.9997531862455308,5,1.0
+first_review_year=<=2.0 AND neighbourhood_group_cleansed=Manhattan AND reviews_per_month=<=0.15 AND room_type=Entire home/apt,4,-0.1649008532528411,0.0007663126417893223,1304.9504151008432,0.9997538190662079,5,1.0
+bedrooms=<=1.0 AND host_since_year=<=6.0 AND instant_bookable=f AND number_of_reviews=<=1.0,4,-0.2498321826603913,0.0007697655468272146,1299.09685373911,0.9997612973338784,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_response_time=within a few hours AND number_of_reviews_ltm=<=1.0,4,-0.21212230820974387,0.00077037084732435,1298.076119408201,0.9997625844304586,5,1.0
+host_acceptance_rate=>98.0 AND host_is_superhost=f AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews=(1.0-12.0],4,-0.2560208710869283,0.0007721864251766614,1295.024060765144,0.9997664031066764,5,1.0
+bedrooms=<=1.0 AND host_is_superhost=f AND instant_bookable=t AND neighbourhood_group_cleansed=Brooklyn,4,-0.11257921073493549,0.0007756525171938534,1289.2370975830625,0.9997735217740253,5,1.0
+last_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0 AND property_type=Private room in rental unit AND shared_bathroom=0,4,-0.1624386370484796,0.0007779870343632856,1285.3684648079163,0.9997781924661593,5,1.0
+first_review_year=<=2.0 AND host_neighbourhood=other AND host_since_year=<=6.0 AND reviews_per_month=<=0.15,4,-0.20139311672849303,0.0007780677092142263,1285.235189890998,0.9997783521216451,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_l30d=0,4,-0.2482771095342473,0.0007791465970003092,1283.455518961348,0.9997804761137795,5,1.0
+host_is_superhost=f AND host_since_year=(6.0-9.0] AND instant_bookable=t AND last_review_year=<=2.0,4,-0.1492717676539046,0.0007795561547115915,1282.781226158063,0.9997812770090102,5,1.0
+beds=<=1.0 AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0 AND property_type=Private room in rental unit,4,-0.27070416000743425,0.0007806733241143083,1280.945523704839,0.9997834466710879,5,1.0
+host_response_time=within an hour AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0 AND room_type=Private room,4,-0.23352750385601517,0.0007860594700432471,1272.168376706895,0.9997936059717972,5,1.0
+host_is_superhost=f AND host_response_rate=>99.0 AND host_since_year=<=6.0 AND shared_bathroom=1,4,-0.22003411543395135,0.0007865977511024555,1271.2978121262752,0.9997945944372655,5,1.0
+beds=<=1.0 AND host_is_superhost=f AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan,4,-0.28218638673245966,0.0007867772976389606,1271.0076955714142,0.9997949230807734,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews=>12.0,4,-0.11288136717617281,0.0007891779027052977,1267.1414095250325,0.999799266496501,5,1.0
+bathrooms=<=1.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND number_of_reviews=<=1.0,4,-0.42892230702078393,0.0007902795491874615,1265.3750195461414,0.9998012284940657,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_response_time=within an hour AND property_type=Private room in rental unit,4,-0.26509204947419107,0.0007915370933828664,1263.3646715483744,0.9998034444863675,5,1.0
+first_review_year=<=2.0 AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan AND room_type=Private room,4,-0.29850396138609714,0.000793389612688677,1260.4147873970164,0.9998066635687712,5,1.0
+first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0] AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan,4,-0.23549214044614963,0.0007963145769780662,1255.7851242594345,0.9998116382230211,5,1.0
+host_is_superhost=f AND host_response_time=within a few hours AND host_since_year=<=6.0 AND room_type=Private room,4,-0.2868594266074185,0.0007983923545703312,1252.517004046422,0.9998150933472271,5,1.0
+first_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0 AND price=<=100.0 AND property_type=Private room in rental unit,4,-0.30258999773300754,0.0007994265326991418,1250.8966854323091,0.9998167891624158,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND property_type=Private room in rental unit AND shared_bathroom=0,4,-0.254435263656112,0.0008005052450112376,1249.2110529344025,0.999818541282696,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f,4,-0.308183411016949,0.0008005317367812364,1249.1697131468916,0.9998185840990871,5,1.0
+host_neighbourhood=other AND host_since_year=<=6.0 AND instant_bookable=f AND number_of_reviews=<=1.0,4,-0.13151253356251758,0.0008005855850924044,1249.0856925491346,0.9998186710981045,5,1.0
+host_acceptance_rate=<=78.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND room_type=Private room,4,-0.25159425115773715,0.0008010482532639449,1248.364247628539,0.9998194168664835,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND host_is_superhost=f AND number_of_reviews=<=1.0,4,-0.3203902047723437,0.0008027368540632067,1245.7382452771515,0.9998221125343252,5,1.0
+#amenities=(16.0-32.0] AND host_is_superhost=f AND last_review_year=<=2.0 AND number_of_reviews=<=1.0,4,-0.3203902047723437,0.0008027368540632067,1245.7382452771515,0.9998221125343252,5,1.0
+#amenities=<=16.0 AND first_review_year=<=2.0 AND host_is_superhost=f AND price=<=100.0,4,-0.41867251769751324,0.0008085578822901584,1236.769836647441,0.9998310978312087,5,1.0
+host_is_superhost=f AND host_response_rate=<=99.0 AND room_type=Private room AND shared_bathroom=0,4,-0.2739420255006335,0.0008086538507715531,1236.62306071489,0.9998312420663658,5,1.0
+bathrooms=<=1.0 AND first_review_year=<=2.0 AND number_of_reviews=<=1.0 AND reviews_per_month=<=0.15,4,-0.3537235381056778,0.0008116155704744526,1232.1104182555566,0.99983563280609,5,1.0
+bathrooms=<=1.0 AND last_review_year=<=2.0 AND number_of_reviews=<=1.0 AND reviews_per_month=<=0.15,4,-0.3537235381056778,0.0008116155704744526,1232.1104182555566,0.99983563280609,5,1.0
+host_since_year=<=6.0 AND last_review_year=<=2.0 AND number_of_reviews=<=1.0 AND room_type=Private room,4,-0.3726616880783098,0.0008125014077459382,1230.767098329374,0.9998369235371024,5,1.0
+first_review_year=<=2.0 AND host_since_year=<=6.0 AND number_of_reviews=<=1.0 AND room_type=Private room,4,-0.3726616880783098,0.0008125014077459382,1230.767098329374,0.9998369235371024,5,1.0
+host_is_superhost=f AND host_response_rate=>99.0 AND host_since_year=<=6.0 AND property_type=Private room in rental unit,4,-0.2754702913524296,0.00081264691585565,1230.5467239078644,0.9998371345736887,5,1.0
+#amenities=<=16.0 AND last_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0 AND price=<=100.0,4,-0.36721330116065687,0.0008197511055026618,1219.882465894098,0.9998471100453139,5,1.0
+host_is_superhost=f AND host_response_time=within a few hours AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0,4,-0.2813450919903868,0.0008208545356634149,1218.2426441632556,0.9998486032040308,5,1.0
+bathrooms=<=1.0 AND host_since_year=<=6.0 AND number_of_reviews=<=1.0 AND number_of_reviews_l30d=0,4,-0.40828669215775815,0.0008232776247833603,1214.6570851638812,0.9998518307438078,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_response_rate=<=99.0 AND instant_bookable=t,4,-0.3635907060254766,0.0008242027937594255,1213.2936306108754,0.9998530446874133,5,1.0
+first_review_year=<=2.0 AND host_response_rate=<=99.0 AND instant_bookable=f AND reviews_per_month=<=0.15,4,-0.19917094783879996,0.0008288781475011412,1206.4499504719097,0.9998590277604625,5,1.0
+host_is_superhost=f AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_ltm=>1.0 AND room_type=Private room,4,-0.1752363791971705,0.0008318483441255485,1202.1422018351375,0.999862700612368,5,1.0
+first_review_year=<=2.0 AND host_since_year=<=6.0 AND instant_bookable=t AND reviews_per_month=(0.15-0.73],4,-0.29495878791737695,0.0008329770003778249,1200.5133389594384,0.9998640708573957,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND host_since_year=<=6.0 AND reviews_per_month=(0.15-0.73],4,-0.23216798255011906,0.0008389878399930036,1191.9123881561134,0.9998711396268052,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan,4,-0.2889546985310112,0.0008391009831891881,1191.7516723663934,0.999871269071296,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0,4,-0.35826241694835304,0.0008405812074704558,1189.6530532835488,0.9998729505452755,5,1.0
+bathrooms=<=1.0 AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_ltm=<=1.0,4,-0.20890045390510892,0.0008415784182993315,1188.2433986613014,0.9998740708471585,5,1.0
+bedrooms=<=1.0 AND host_since_year=<=6.0 AND instant_bookable=t AND reviews_per_month=(0.15-0.73],4,-0.29384702478848546,0.0008418680156098458,1187.8346503942237,0.999874394322888,5,1.0
+host_response_rate=>99.0 AND host_since_year=<=6.0 AND number_of_reviews_l30d=0 AND property_type=Private room in rental unit,4,-0.19181428988418237,0.0008425693958117849,1186.8458609709369,0.9998751742903099,5,1.0
+first_review_year=<=2.0 AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan AND room_type=Entire home/apt,4,-0.14309887759508566,0.0008430024803543061,1186.2361301472201,0.9998756534627227,5,1.0
+bathrooms=<=1.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND reviews_per_month=<=0.15,4,-0.3314121416369771,0.0008464157184550167,1181.452539451092,0.9998793656768739,5,1.0
+first_review_year=<=2.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_ltm=<=1.0 AND room_type=Private room,4,-0.2353819945917186,0.0008466815047483453,1181.0816634021369,0.9998796500174842,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_response_time=within an hour AND reviews_per_month=<=0.15,4,-0.30401758765418396,0.0008473012528172888,1180.2177757615555,0.9998803104110078,5,1.0
+first_review_year=<=2.0 AND host_neighbourhood=other AND neighbourhood_group_cleansed=Manhattan AND reviews_per_month=<=0.15,4,-0.15671143156814704,0.0008496502684416646,1176.954845002392,0.999882780531556,5,1.0
+first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND host_response_rate=<=99.0,4,-0.30450751023111167,0.0008499443066820814,1176.5476774633498,0.9998830860927661,5,1.0
+first_review_year=<=2.0 AND reviews_per_month=(0.15-0.73] AND room_type=Private room AND shared_bathroom=0,4,-0.16299732956459678,0.0008524782680996414,1173.0504312200433,0.999885686345516,5,1.0
+bedrooms=<=1.0 AND host_is_superhost=f AND instant_bookable=t AND price=>200.0,4,-0.2536136479957882,0.0008544153500642413,1170.3909578928005,0.9998876347746386,5,1.0
+first_review_year=(2.0-6.0] AND host_is_superhost=f AND host_since_year=<=6.0 AND instant_bookable=t,4,-0.1353400794590609,0.0008579721170788256,1165.5390426960992,0.9998911257603108,5,1.0
+first_review_year=(2.0-6.0] AND host_is_superhost=f AND instant_bookable=t AND last_review_year=<=2.0,4,-0.12573662770170468,0.0008595876055049315,1163.3485564424682,0.9998926751166957,5,1.0
+#amenities=>32.0 AND host_is_superhost=f AND host_response_time=within an hour AND neighbourhood_group_cleansed=Manhattan,4,-0.09897996910389661,0.0008601291399807365,1162.616116019969,0.9998931895011618,5,1.0
+host_is_superhost=f AND host_response_rate=<=99.0 AND host_since_year=<=6.0 AND number_of_reviews_ltm=>1.0,4,-0.1886534015239132,0.0008624504083070046,1159.4869575898354,0.9998953664305045,5,1.0
+host_since_year=<=6.0 AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews=>12.0,4,-0.14154511088014576,0.000865751164730606,1155.0663062765477,0.9998983852915666,5,1.0
+#amenities=(16.0-32.0] AND host_response_time=within an hour AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_ltm=<=1.0,4,-0.19595368640678235,0.0008772833375793527,1139.8825865760243,0.9999082612813769,5,1.0
+first_review_year=<=2.0 AND host_since_year=<=6.0 AND price=<=100.0 AND property_type=Private room in rental unit,4,-0.28400809876708966,0.000882254023681837,1133.4604016049523,0.9999122147433926,5,1.0
+accommodates=>3.0 AND first_review_year=<=2.0 AND host_is_superhost=f AND instant_bookable=t,4,-0.1806279716032133,0.0008872248913635162,1127.109946682365,0.9999159970491428,5,1.0
+host_is_superhost=f AND instant_bookable=t AND last_review_year=<=2.0 AND neighbourhood_group_cleansed=Brooklyn,4,-0.11863160034047215,0.0008894186983009515,1124.3298593905108,0.9999176137710624,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND reviews_per_month=<=0.15 AND shared_bathroom=1,4,-0.28217097745877684,0.0008905595269754288,1122.8895651661371,0.9999184421011329,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Brooklyn AND property_type=Entire rental unit,4,-0.04084149146768734,0.000892888216417762,1119.9610226820632,0.9999201070149646,5,1.0
+#amenities=<=16.0 AND beds=<=1.0 AND first_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0,4,-0.3764711279391584,0.0008971085969553904,1114.6922495156136,0.9999230378319579,5,1.0
+bedrooms=<=1.0 AND host_since_year=<=6.0 AND reviews_per_month=<=0.15 AND room_type=Private room,4,-0.28630927706447373,0.00090039361013309,1110.6253851048398,0.999925244099345,5,1.0
+beds=<=1.0 AND host_is_superhost=f AND instant_bookable=f AND number_of_reviews=<=1.0,4,-0.23148122345829947,0.0009012365508282267,1109.5865997456615,0.9999257999101954,5,1.0
+host_is_superhost=f AND last_review_year=<=2.0 AND number_of_reviews=<=1.0 AND property_type=Entire rental unit,4,-0.1870165163139097,0.0009018137744990723,1108.876386985181,0.9999261781173002,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND number_of_reviews=<=1.0 AND property_type=Entire rental unit,4,-0.1870165163139097,0.0009018137744990723,1108.876386985181,0.9999261781173002,5,1.0
+host_is_superhost=f AND host_response_rate=<=99.0 AND instant_bookable=f AND number_of_reviews_ltm=>1.0,4,-0.06893057744315279,0.0009022037791835379,1108.397041857843,0.9999264325578998,5,1.0
+beds=<=1.0 AND instant_bookable=f AND reviews_per_month=<=0.15 AND shared_bathroom=0,4,-0.055412797751140275,0.0009025187841389406,1108.0101794823725,0.9999266374248246,5,1.0
+beds=<=1.0 AND first_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0 AND property_type=Private room in rental unit,4,-0.24650737269214318,0.0009037003102549744,1106.5615322383314,0.9999274007481664,5,1.0
+accommodates=>3.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND instant_bookable=t,4,-0.1864301994218902,0.0009090016369328183,1100.1080299197604,0.9999307286159788,5,1.0
+accommodates=<=2.0 AND first_review_year=<=2.0 AND instant_bookable=t AND number_of_reviews_ltm=<=1.0,4,-0.31996494375884676,0.0009094338506906004,1099.5851971428444,0.99993099308046,5,1.0
+#amenities=<=16.0 AND beds=<=1.0 AND first_review_year=<=2.0 AND room_type=Private room,4,-0.3458907458978855,0.0009096120381245409,1099.3697951291663,0.9999311018148592,5,1.0
+host_since_year=<=6.0 AND reviews_per_month=(0.15-0.73] AND room_type=Private room AND shared_bathroom=0,4,-0.2222219562122696,0.0009130546255469402,1095.2247237135211,0.9999331691023766,5,1.0
+host_since_year=<=6.0 AND last_review_year=<=2.0 AND reviews_per_month=<=0.15 AND shared_bathroom=0,4,-0.15483419045910463,0.000915635177735641,1092.138030861803,0.999934677769722,5,1.0
+bathrooms=<=1.0 AND host_is_superhost=f AND number_of_reviews=<=1.0 AND reviews_per_month=<=0.15,4,-0.3564953931163384,0.000918395234491809,1088.8558242066083,0.9999362535377804,5,1.0
+#amenities=<=16.0 AND last_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0 AND property_type=Private room in rental unit,4,-0.37302283196771047,0.0009218955250082934,1084.7216120188932,0.9999381971260733,5,1.0
+last_review_year=<=2.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews=(1.0-12.0] AND room_type=Private room,4,-0.17537767344402422,0.0009231291877197436,1083.2719984405844,0.9999388678558823,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan,4,-0.28060665498879445,0.0009231294046814363,1083.2717438408226,0.9999388679731969,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_ltm=<=1.0,4,-0.23017487129449066,0.0009299826255909901,1075.2889059239303,0.9999424630737822,5,1.0
+host_is_superhost=f AND host_response_time=within an hour AND instant_bookable=t AND number_of_reviews_ltm=<=1.0,4,-0.28255690502084985,0.0009321098454547649,1072.8349291409022,0.999943535208563,5,1.0
+accommodates=<=2.0 AND host_response_time=within an hour AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0,4,-0.21308314401700468,0.0009324289521869593,1072.4677710345186,0.9999436943011177,5,1.0
+first_review_year=(2.0-6.0] AND host_is_superhost=f AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan,4,-0.12486485639241707,0.0009331317592509808,1071.6600202341135,0.9999440431042093,5,1.0
+#amenities=<=16.0 AND host_since_year=<=6.0 AND last_review_year=<=2.0 AND neighbourhood_group_cleansed=Manhattan,4,-0.3446566966902127,0.0009338190122204306,1070.8713218658984,0.9999443820895133,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND price=<=100.0 AND property_type=Private room in rental unit,4,-0.3008569843695579,0.0009353471464624745,1069.1217734314425,0.9999451284653406,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_response_rate=<=99.0 AND reviews_per_month=<=0.15,4,-0.30961951811930355,0.0009414787626929623,1062.1588501259935,0.9999480235230868,5,1.0
+#amenities=<=16.0 AND last_review_year=<=2.0 AND reviews_per_month=<=0.15 AND room_type=Private room,4,-0.32574912445962223,0.0009435753930964833,1059.7987265419788,0.9999489778563527,5,1.0
+instant_bookable=f AND last_review_year=<=2.0 AND number_of_reviews=<=1.0 AND room_type=Private room,4,-0.2143607426277736,0.000945897515360431,1057.1969835642853,0.9999500143126699,5,1.0
+first_review_year=<=2.0 AND instant_bookable=f AND number_of_reviews=<=1.0 AND room_type=Private room,4,-0.2143607426277736,0.000945897515360431,1057.1969835642853,0.9999500143126699,5,1.0
+#amenities=(16.0-32.0] AND host_response_time=within an hour AND instant_bookable=t AND number_of_reviews_l30d=0,4,-0.22876180341179886,0.0009485686161419919,1054.21999313786,0.9999511804224976,5,1.0
+host_neighbourhood=other AND last_review_year=<=2.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews=<=1.0,4,-0.18405621912329018,0.0009501354264662598,1052.4815433092483,0.9999518516902842,5,1.0
+first_review_year=<=2.0 AND host_neighbourhood=other AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews=<=1.0,4,-0.18405621912329018,0.0009501354264662598,1052.4815433092483,0.9999518516902842,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND instant_bookable=t AND property_type=Entire rental unit,4,-0.177602604583754,0.000950557720796825,1052.0139683487384,0.9999520310233109,5,1.0
+#amenities=<=16.0 AND bathrooms=<=1.0 AND first_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0,4,-0.35235841325917683,0.0009533759962366675,1048.904109131523,0.9999532107966355,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND instant_bookable=t AND number_of_reviews_l30d=0,4,-0.3088121401621171,0.0009626471752662249,1038.8021963742272,0.9999568902516749,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND property_type=Private room in rental unit AND reviews_per_month=(0.15-0.73],4,-0.24110324391470161,0.0009664688006899163,1034.6945491526963,0.9999583210973272,5,1.0
+host_since_year=<=6.0 AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan AND room_type=Private room,4,-0.29634405999864555,0.0009680179007191223,1033.0387477929064,0.9999588874295376,5,1.0
+first_review_year=<=2.0 AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0 AND property_type=Private room in rental unit,4,-0.2908641095342501,0.0009693335157124579,1031.6366697224971,0.9999593623352283,5,1.0
+host_since_year=<=6.0 AND last_review_year=<=2.0 AND reviews_per_month=<=0.15 AND room_type=Private room,4,-0.2815972922585024,0.0009699132051922446,1031.020089887107,0.9999595698386468,5,1.0
+#amenities=(16.0-32.0] AND instant_bookable=t AND last_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0,4,-0.25969464564982037,0.0009751782974722204,1025.4535017771832,0.999961406504443,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND instant_bookable=t AND reviews_per_month=(0.15-0.73],4,-0.31422854265526734,0.0009796280189194187,1020.7956292461424,0.999962893325853,5,1.0
+accommodates=<=2.0 AND first_review_year=<=2.0 AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan,4,-0.27921109829829316,0.0009841793058154161,1016.075012033987,0.9999643546666214,5,1.0
+#amenities=<=16.0 AND first_review_year=<=2.0 AND host_neighbourhood=other AND instant_bookable=f,4,-0.14679631438600005,0.0009851261097794204,1015.0984631032773,0.999964651339188,5,1.0
+host_response_rate=<=99.0 AND host_since_year=<=6.0 AND instant_bookable=f AND number_of_reviews_ltm=<=1.0,4,-0.22538376976590957,0.0009864825002847133,1013.7027263143394,0.9999650720418201,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0,4,-0.24078847317060958,0.0009864911667126887,1013.6938208299697,0.999965074713618,5,1.0
+bedrooms=<=1.0 AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0 AND property_type=Private room in rental unit,4,-0.24590968529182344,0.0009867414800056257,1013.4366703569599,0.9999651517950177,5,1.0
+#amenities=<=16.0 AND bathrooms=<=1.0 AND host_is_superhost=f AND host_since_year=<=6.0,4,-0.3779537738893115,0.0009881761642803032,1011.9653115983709,0.9999655903110811,5,1.0
+accommodates=<=2.0 AND first_review_year=<=2.0 AND host_since_year=<=6.0 AND reviews_per_month=<=0.15,4,-0.3192571998462359,0.0009941216729338468,1005.9130861203389,0.999967349363757,5,1.0
+bathrooms=<=1.0 AND host_is_superhost=f AND instant_bookable=f AND number_of_reviews=<=1.0,4,-0.22802897949972678,0.0009949869136510617,1005.0383440024783,0.9999675977270206,5,1.0
+first_review_year=<=2.0 AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0 AND price=<=100.0,4,-0.31078732966003386,0.0009950981001712628,1004.9260468167847,0.9999676295049049,5,1.0
+instant_bookable=t AND last_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0 AND room_type=Entire home/apt,4,-0.128835602030839,0.0010031470873249366,996.8627857622267,0.9999698488529288,5,1.0
+host_is_superhost=f AND host_response_time=within an hour AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews=>12.0,4,-0.11823828187893692,0.0010052774480851794,994.7502571601186,0.9999704102812179,5,1.0
+beds=<=1.0 AND first_review_year=<=2.0 AND host_is_superhost=f AND reviews_per_month=<=0.15,4,-0.28899250853674197,0.0010069912826311939,993.0572560539688,0.9999708543222073,5,1.0
+host_is_superhost=f AND host_response_time=within an hour AND host_since_year=<=6.0 AND reviews_per_month=(0.15-0.73],4,-0.2527506317017352,0.0010088946560145502,991.1837613951819,0.9999713396453522,5,1.0
+#amenities=(16.0-32.0] AND bedrooms=<=1.0 AND instant_bookable=t AND number_of_reviews_ltm=<=1.0,4,-0.2200278859317608,0.001010196358669407,989.9065576886089,0.9999716668805305,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=(6.0-9.0] AND neighbourhood_group_cleansed=Manhattan,4,-0.13673303801605385,0.0010104205822673872,989.6868863815072,0.9999717228687199,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_response_rate=<=99.0 AND room_type=Entire home/apt,4,-0.16549057107271015,0.0010168481909347163,983.4309672919525,0.9999732815180904,5,1.0
+host_is_superhost=f AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan AND reviews_per_month=(0.15-0.73],4,-0.289796237648126,0.0010258857262961,974.7674369253983,0.9999753284899594,5,1.0
+host_acceptance_rate=>98.0 AND host_is_superhost=f AND neighbourhood_group_cleansed=Manhattan AND room_type=Private room,4,-0.23237515237029172,0.0010302712656051556,970.6181598810532,0.9999762643900298,5,1.0
+#amenities=(16.0-32.0] AND host_response_time=within an hour AND host_since_year=<=6.0 AND number_of_reviews_l30d=0,4,-0.1874977885465965,0.0010337307022844338,967.3699327978819,0.9999769774815459,5,1.0
+accommodates=<=2.0 AND first_review_year=<=2.0 AND host_since_year=<=6.0 AND number_of_reviews=<=1.0,4,-0.35467454079329386,0.0010388167500281352,962.6336887356852,0.9999779870635633,5,1.0
+accommodates=<=2.0 AND host_since_year=<=6.0 AND last_review_year=<=2.0 AND number_of_reviews=<=1.0,4,-0.35467454079329386,0.0010388167500281352,962.6336887356852,0.9999779870635633,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND price=<=100.0 AND property_type=Private room in rental unit,4,-0.3074882239561809,0.001039007334417696,962.4571135106015,0.999978024019771,5,1.0
+bedrooms=<=1.0 AND host_since_year=<=6.0 AND instant_bookable=t AND number_of_reviews_ltm=<=1.0,4,-0.28100649289234614,0.0010418616378267314,959.8203482047265,0.9999785701167434,5,1.0
+host_acceptance_rate=>98.0 AND host_is_superhost=f AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews=>12.0,4,-0.12150852270110413,0.001050422091687991,951.9982566179996,0.9999801277343116,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND instant_bookable=t AND reviews_per_month=(0.15-0.73],4,-0.32200745544619735,0.001053608642991209,949.1190174379992,0.9999806781164459,5,1.0
+beds=<=1.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND property_type=Private room in rental unit,4,-0.25635570908430516,0.001054828278436985,948.0216073480435,0.999980884707252,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_response_rate=<=99.0 AND host_response_time=within an hour,4,-0.2800639483251821,0.0010679214984392251,936.3984164205956,0.9999829678667252,5,1.0
+host_acceptance_rate=>98.0 AND host_is_superhost=f AND instant_bookable=t AND room_type=Private room,4,-0.2664200833904573,0.00107068115360522,933.984871810603,0.9999833770398711,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND number_of_reviews=<=1.0 AND room_type=Entire home/apt,4,-0.1625790101190443,0.00107129939120925,933.4458772269352,0.9999834673470994,5,1.0
+host_is_superhost=f AND last_review_year=<=2.0 AND number_of_reviews=<=1.0 AND room_type=Entire home/apt,4,-0.1625790101190443,0.00107129939120925,933.4458772269352,0.9999834673470994,5,1.0
+first_review_year=<=2.0 AND host_response_rate=<=99.0 AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0,4,-0.3552344140609973,0.0010734132824645986,931.6076261921793,0.9999837724305156,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND instant_bookable=t AND room_type=Entire home/apt,4,-0.16477366916727565,0.0010762610198429257,929.1426350700171,0.9999841745277909,5,1.0
+bedrooms=<=1.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews=(1.0-12.0] AND room_type=Private room,4,-0.19191387843581964,0.001104429797423429,905.4446034804043,0.9999876520713433,5,1.0
+first_review_year=<=2.0 AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0 AND shared_bathroom=1,4,-0.2358370410410986,0.001107192689712703,903.1851540308511,0.9999879489017329,5,1.0
+#amenities=<=16.0 AND beds=<=1.0 AND last_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0,4,-0.3105393927712434,0.001107685386731079,902.783418449825,0.9999880010787099,5,1.0
+instant_bookable=t AND last_review_year=<=2.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_ltm=<=1.0,4,-0.2574119965398989,0.0011108471770424283,900.2138373907084,0.9999883305724054,5,1.0
+bedrooms=<=1.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND number_of_reviews=<=1.0,4,-0.39230327232494666,0.0011121859635658481,899.1302109171008,0.9999884673437576,5,1.0
+host_is_superhost=f AND host_response_time=within an hour AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0,4,-0.2624052309871434,0.00112148661938457,891.6735899611202,0.9999893742111594,5,1.0
+#amenities=<=16.0 AND first_review_year=<=2.0 AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0,4,-0.3679035888241895,0.0011257379566544231,888.3061942513662,0.9999897646134027,5,1.0
+first_review_year=<=2.0 AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan AND room_type=Private room,4,-0.23647741073906747,0.0011297203113302113,885.1748436943038,0.9999901172771579,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND number_of_reviews=<=1.0 AND room_type=Private room,4,-0.33850398714203767,0.00113348938051292,882.2314678832597,0.9999904398400027,5,1.0
+host_is_superhost=f AND last_review_year=<=2.0 AND number_of_reviews=<=1.0 AND room_type=Private room,4,-0.33850398714203767,0.00113348938051292,882.2314678832597,0.9999904398400027,5,1.0
+first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND neighbourhood_group_cleansed=Manhattan,4,-0.29370728587099393,0.0011334927251577221,882.2288646456491,0.9999904401215097,5,1.0
+#amenities=<=16.0 AND beds=<=1.0 AND first_review_year=<=2.0 AND host_is_superhost=f,4,-0.3469249948181421,0.0011342153188339523,881.6668082283226,0.9999905007455026,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND host_response_time=within an hour AND number_of_reviews_l30d=0,4,-0.1833536905619173,0.0011364990361200956,879.8951589205998,0.9999906898252302,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND neighbourhood_group_cleansed=Manhattan AND reviews_per_month=<=0.15,4,-0.2902957483851383,0.001141384171069791,876.1291993936843,0.9999910817333311,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND host_is_superhost=f AND instant_bookable=t,4,-0.3083339277160686,0.0011523375193656757,867.8013023046125,0.9999919014769398,5,1.0
+bedrooms=<=1.0 AND host_is_superhost=f AND instant_bookable=t AND reviews_per_month=(0.15-0.73],4,-0.2633921095342471,0.0011553710076440695,865.5228436440617,0.9999921148564722,5,1.0
+first_review_year=<=2.0 AND host_since_year=>9.0 AND number_of_reviews=>12.0,3,0.13312247302604607,0.0011592622415617724,862.6175891425461,0.9999923803514852,5,1.0
+host_is_superhost=f AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews=>12.0,4,-0.16308881839500433,0.0011684477150982072,855.8363263314275,0.999992972116108,5,1.0
+#amenities=(16.0-32.0] AND host_since_year=<=6.0 AND instant_bookable=t AND number_of_reviews_l30d=0,4,-0.2549290124213881,0.0011742197481708974,851.6293492403934,0.9999933202049307,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan,4,-0.2169125262009146,0.0011763980968727767,850.0523782368432,0.999993447040295,5,1.0
+host_is_superhost=f AND last_review_year=<=2.0 AND reviews_per_month=<=0.15 AND shared_bathroom=1,4,-0.2284505388536191,0.0011846460209959226,844.1340132635636,0.999993905819491,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND reviews_per_month=<=0.15,4,-0.3112460692657928,0.0011913170342460607,839.40711939275,0.9999942532628676,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND instant_bookable=t AND number_of_reviews=>12.0,4,-0.157061980778888,0.001193236695953236,838.0566935222639,0.9999943495194547,5,1.0
+first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND number_of_reviews_ltm=<=1.0,4,-0.3585892203686196,0.0011956242434236868,836.383174312764,0.99999446698857,5,1.0
+first_review_year=<=2.0 AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_ltm=<=1.0,4,-0.26138523836860283,0.0012011337891005918,832.5467229997745,0.9999947288193326,5,1.0
+#amenities=<=16.0 AND bedrooms=<=1.0 AND number_of_reviews=<=1.0 AND room_type=Private room,4,-0.3474148832568762,0.001205777168414185,829.3406329091309,0.9999949398339544,5,1.0
+accommodates=<=2.0 AND host_since_year=<=6.0 AND last_review_year=<=2.0 AND reviews_per_month=<=0.15,4,-0.2685242025575052,0.0012090147755013073,827.1197509437872,0.9999950819417791,5,1.0
+bathrooms=<=1.0 AND first_review_year=<=2.0 AND host_is_superhost=f AND reviews_per_month=<=0.15,4,-0.2935470408964447,0.001210698354015197,825.9695709369469,0.9999951542532513,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND instant_bookable=t AND room_type=Entire home/apt,4,-0.1763651272857274,0.0012132669321547464,824.2209306933083,0.9999952625316977,5,1.0
+#amenities=(16.0-32.0] AND host_acceptance_rate=<=78.0 AND host_response_time=within a few hours,3,0.058508604751466464,0.0012141844765558582,823.598076987929,0.9999953006210092,5,1.0
+first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0] AND host_since_year=<=6.0 AND number_of_reviews_l30d=0,4,-0.2041058318682527,0.0012168567677025201,821.7894057392183,0.9999954098166702,5,1.0
+first_review_year=<=2.0 AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_l30d=0,4,-0.28690774417244747,0.0012243215964650954,816.7788617690281,0.9999957015792915,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND reviews_per_month=<=0.15 AND room_type=Private room,4,-0.2810303944581767,0.001231186573337107,812.2245820871159,0.9999959534879321,5,1.0
+host_response_rate=>99.0 AND host_since_year=(6.0-9.0] AND property_type=Private room in rental unit,3,0.08868350690411564,0.0012451970175662388,803.0857654594442,0.9999964226923816,5,1.0
+host_is_superhost=f AND host_neighbourhood=other AND last_review_year=<=2.0 AND number_of_reviews=<=1.0,4,-0.18536716329768943,0.0012453029330982439,803.0174613915476,0.9999964260236798,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_neighbourhood=other AND number_of_reviews=<=1.0,4,-0.18536716329768943,0.0012453029330982439,803.0174613915476,0.9999964260236798,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND last_review_year=<=2.0 AND number_of_reviews=<=1.0,4,-0.3740625211565245,0.0012553126156614517,796.614315449286,0.9999967272421907,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND number_of_reviews=<=1.0,4,-0.3740625211565245,0.0012553126156614517,796.614315449286,0.9999967272421907,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_since_year=(6.0-9.0] AND room_type=Private room,3,0.07581563240123934,0.0012570898150610229,795.4881091383729,0.9999967780037838,5,1.0
+host_is_superhost=f AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan AND room_type=Private room,4,-0.2995949666771045,0.0012783587093310998,782.2530504941366,0.9999973277134794,5,1.0
+host_since_year=<=6.0 AND last_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0 AND property_type=Private room in rental unit,4,-0.23074833149410612,0.001288100346519864,776.3370320501493,0.999997547127996,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND number_of_reviews_ltm=<=1.0 AND price=<=100.0,4,-0.29547746838592204,0.0012978533678465127,770.5030666594243,0.9999977487447798,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND host_since_year=<=6.0 AND number_of_reviews_l30d=0,4,-0.286013811661908,0.0013026509694661673,767.6653404785818,0.999997841751018,5,1.0
+host_is_superhost=f AND instant_bookable=t AND room_type=Private room AND shared_bathroom=0,4,-0.24871607820265584,0.0013116509122063779,762.397975477989,0.9999980059802029,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND neighbourhood_group_cleansed=Manhattan AND room_type=Private room,4,-0.2569174853884624,0.0013118134039084217,762.3035387659528,0.9999980088274505,5,1.0
+#amenities=<=16.0 AND first_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0 AND room_type=Private room,4,-0.34608668897350103,0.0013175559981329365,758.981023514041,0.9999981068820653,5,1.0
+first_review_year=<=2.0 AND instant_bookable=f AND reviews_per_month=<=0.15 AND shared_bathroom=0,4,-0.05274402129895339,0.0013380156099736668,747.3754360905258,0.9999984185890964,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND host_is_superhost=f AND host_response_time=within an hour,4,-0.23610120358084075,0.0013411220963401621,745.6442651485179,0.9999984612012625,5,1.0
+host_is_superhost=f AND instant_bookable=t AND last_review_year=<=2.0 AND reviews_per_month=(0.15-0.73],4,-0.26722418160631634,0.0013692766867989172,730.312587398089,0.9999987986467591,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND property_type=Private room in rental unit,4,-0.27167070457557063,0.0013710792259119483,729.3524554242066,0.9999988175363589,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND price=<=100.0,4,-0.2870243755010007,0.0013714266886045588,729.1676677354957,0.9999988211432743,5,1.0
+first_review_year=<=2.0 AND host_response_rate=<=99.0 AND instant_bookable=f AND number_of_reviews_ltm=<=1.0,4,-0.17423673820436925,0.0013842926321027415,722.3906107778665,0.9999989472295109,5,1.0
+bedrooms=<=1.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND property_type=Private room in rental unit,4,-0.25166093033276216,0.0013923349311486559,718.2179931196689,0.9999990190979847,5,1.0
+#amenities=<=16.0 AND bedrooms=<=1.0 AND first_review_year=>6.0 AND room_type=Private room,4,-0.13828507856885608,0.0014146909240146071,706.8681809042797,0.9999991941288979,5,1.0
+bedrooms=<=1.0 AND number_of_reviews_ltm=<=1.0 AND property_type=Private room in rental unit AND shared_bathroom=0,4,-0.1990559284875726,0.0014213242900156116,703.569204455808,0.9999992397813251,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND last_review_year=<=2.0 AND reviews_per_month=<=0.15,4,-0.2694980554801951,0.0014404726232071607,694.2165952265971,0.9999993575652523,5,1.0
+#amenities=<=16.0 AND host_since_year=<=6.0 AND last_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0,4,-0.3413408350244449,0.0014420361329358692,693.4638995238495,0.9999993663352843,5,1.0
+host_neighbourhood=other AND host_since_year=(6.0-9.0] AND price=>200.0,3,0.08297845426397021,0.0014455568281412689,691.7749482639321,0.9999993856476685,5,1.0
+beds=<=1.0 AND instant_bookable=t AND neighbourhood_group_cleansed=Brooklyn,3,-0.06473544286757882,0.0014640255562473905,683.0481856909746,0.9999994777183792,5,1.0
+#amenities=<=16.0 AND first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0,4,-0.3554384297887552,0.0015091358062372707,662.6308883978445,0.9999996486981051,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND host_since_year=<=6.0 AND number_of_reviews_l30d=0,4,-0.21304731379712738,0.001523101411118845,656.5551004679437,0.9999996892845561,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan,4,-0.3095015180874787,0.0015392730110042043,649.6573335925713,0.999999730459796,5,1.0
+first_review_year=(2.0-6.0] AND host_response_time=within an hour AND reviews_per_month=<=0.15,3,-0.05934624872838867,0.0015491111049713712,645.5314901499469,0.9999997527910323,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND host_is_superhost=f AND neighbourhood_group_cleansed=Manhattan,4,-0.2406211212595437,0.0015523867050318664,644.1693920455681,0.9999997598078354,5,1.0
+host_is_superhost=f AND host_response_time=within an hour AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan,4,-0.24867599363761705,0.0015532423053699943,643.8145526571865,0.9999997616076148,5,1.0
+number_of_reviews_ltm=<=1.0 AND price=<=100.0 AND reviews_per_month=>0.73,3,-0.06630051942824622,0.001553486279378112,643.7134420011213,0.9999997621183455,5,1.0
+host_response_rate=<=99.0 AND instant_bookable=t AND number_of_reviews=>12.0,3,-0.11300521687887866,0.0015618612803359583,640.2617265631291,0.9999997790024662,5,1.0
+bedrooms=<=1.0 AND host_is_superhost=f AND number_of_reviews=<=1.0 AND room_type=Private room,4,-0.30339171833620515,0.001565422651610032,638.805116925773,0.9999997858140037,5,1.0
+host_is_superhost=f AND last_review_year=<=2.0 AND reviews_per_month=<=0.15 AND room_type=Private room,4,-0.21524095454905634,0.0015796674705271063,633.044624047565,0.9999998110233053,5,1.0
+host_response_rate=>99.0 AND host_since_year=(6.0-9.0] AND reviews_per_month=<=0.15,3,-0.13114827811662266,0.0015837287865822429,631.421243632279,0.9999998176510516,5,1.0
+host_neighbourhood=other AND price=<=100.0 AND reviews_per_month=<=0.15,3,-0.09408132913497358,0.0015843462994808296,631.1751416515995,0.9999998186382202,5,1.0
+bathrooms=>1.0 AND beds=<=1.0 AND host_since_year=<=6.0,3,-0.150320648860089,0.0015852878332241879,630.8002742733358,0.9999998201330987,5,1.0
+host_is_superhost=f AND reviews_per_month=(0.15-0.73] AND room_type=Private room AND shared_bathroom=0,4,-0.15414769452321142,0.0015939282795192516,627.3808005348975,0.9999998332889403,5,1.0
+#amenities=<=16.0 AND accommodates=<=2.0 AND bedrooms=<=1.0 AND number_of_reviews=<=1.0,4,-0.26676373436912293,0.0016112695602769225,620.6286177392527,0.9999998568602866,5,1.0
+bathrooms=>1.0 AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0,3,-0.1686770137488054,0.0016201908388683386,617.2112420401501,0.9999998676569637,5,1.0
+beds=<=1.0 AND number_of_reviews=<=1.0 AND room_type=Entire home/apt,3,-0.15162269776954318,0.0016390566061104637,610.1070556513807,0.9999998878817061,5,1.0
+host_is_superhost=f AND instant_bookable=f AND last_review_year=<=2.0 AND number_of_reviews=<=1.0,4,-0.18594434882284983,0.0016501580431677006,606.0025608700881,0.9999998983063294,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND instant_bookable=f AND number_of_reviews=<=1.0,4,-0.18594434882284983,0.0016501580431677006,606.0025608700881,0.9999998983063294,5,1.0
+host_is_superhost=f AND last_review_year=<=2.0 AND neighbourhood_group_cleansed=Manhattan AND reviews_per_month=<=0.15,4,-0.196905031070143,0.0016503073718609949,605.9477264967521,0.9999998984397358,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_response_rate=<=99.0 AND number_of_reviews_ltm=<=1.0,4,-0.2827400492327383,0.001650651976504544,605.8212235129184,0.999999898746929,5,1.0
+bedrooms=>1.0 AND first_review_year=<=2.0 AND number_of_reviews=<=1.0,3,-0.12630374101217612,0.0016605636648685121,602.205155488081,0.9999999071957857,5,1.0
+bedrooms=>1.0 AND last_review_year=<=2.0 AND number_of_reviews=<=1.0,3,-0.12630374101217612,0.0016605636648685121,602.205155488081,0.9999999071957857,5,1.0
+bedrooms=<=1.0 AND host_is_superhost=f AND property_type=Private room in rental unit AND shared_bathroom=0,4,-0.21651624594789087,0.0016626725849965092,601.4413234594227,0.9999999089004316,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND number_of_reviews_ltm=<=1.0 AND shared_bathroom=1,4,-0.22098464997192657,0.001662851134529132,601.3767433746672,0.9999999090433078,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan,4,-0.2917543922383743,0.0016666956403580784,599.9895696524152,0.9999999120659266,5,1.0
+#amenities=<=16.0 AND bedrooms=<=1.0 AND last_review_year=>2.0 AND room_type=Private room,4,-0.13960016148230014,0.0016675055737354109,599.6981453920307,0.9999999126897876,5,1.0
+host_response_rate=<=99.0 AND host_since_year=<=6.0 AND price=>200.0,3,-0.11320169631110844,0.0016681736641674348,599.4579710015311,0.9999999132010601,5,1.0
+first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND number_of_reviews_l30d=0,4,-0.28370141678771255,0.001669659241914919,598.924603833,0.9999999143272301,5,1.0
+host_response_time=within an hour AND number_of_reviews=(1.0-12.0] AND property_type=Private room in rental unit,3,-0.10427798366012109,0.0016739535090145414,597.3881560119918,0.9999999175010894,5,1.0
+#amenities=>32.0 AND instant_bookable=t AND neighbourhood_group_cleansed=Brooklyn,3,0.04783882702164455,0.0016753456792717844,596.8917414313361,0.9999999185045805,5,1.0
+host_response_time=within an hour AND host_since_year=(6.0-9.0] AND reviews_per_month=<=0.15,3,-0.18985460473578364,0.0016838813864891626,593.8660573266192,0.9999999243958564,5,1.0
+host_response_rate=<=99.0 AND property_type=Entire rental unit AND reviews_per_month=<=0.15,3,-0.11417608213698749,0.0016924295266118163,590.8665526546115,0.9999999298689375,5,1.0
+host_acceptance_rate=<=78.0 AND host_is_superhost=f AND neighbourhood_group_cleansed=Queens,3,-0.12563195598338606,0.0017015778650334111,587.6898263367834,0.9999999352881728,5,1.0
+#amenities=<=16.0 AND host_neighbourhood=other AND price=<=100.0,3,-0.19717501029760598,0.001703268380053196,587.1065368857304,0.9999999362427529,5,1.0
+first_review_year=(2.0-6.0] AND host_acceptance_rate=(78.0-98.0] AND neighbourhood_group_cleansed=Manhattan,3,-0.05197172978740561,0.0017232414874708264,580.3017204905412,0.9999999465096853,5,1.0
+host_response_time=within an hour AND number_of_reviews_l30d=0 AND property_type=other,3,-0.1283779159858609,0.0017290707904778122,578.3453202188787,0.9999999491817644,5,1.0
+accommodates=<=2.0 AND host_acceptance_rate=>98.0 AND price=>200.0,3,-0.08239348884460185,0.0017344079713018806,576.5656157872594,0.999999951511046,5,1.0
+host_acceptance_rate=(78.0-98.0] AND number_of_reviews=(1.0-12.0] AND reviews_per_month=<=0.15,3,-0.14057905450578456,0.0017347983677963401,576.4358663020122,0.9999999516771743,5,1.0
+beds=<=1.0 AND first_review_year=(2.0-6.0] AND reviews_per_month=<=0.15,3,-0.06374561803501866,0.0017407845950322151,574.4536129592151,0.9999999541544178,5,1.0
+first_review_year=<=2.0 AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0 AND room_type=Private room,4,-0.23496063869003603,0.0017409235637389142,574.4077573700816,0.9999999542103923,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_response_time=within an hour AND number_of_reviews_ltm=<=1.0,4,-0.2539480720432614,0.001744214808797748,573.3238790062102,0.9999999555162656,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews=>12.0,4,-0.13763174754329732,0.0017497904141478737,571.4970158223135,0.9999999576440904,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_response_rate=<=99.0 AND instant_bookable=f,4,-0.1789466024825348,0.00175884588183554,568.5546472988271,0.9999999608852284,5,1.0
+bathrooms=>1.0 AND number_of_reviews_ltm=<=1.0 AND price=<=100.0,3,-0.20749643187857014,0.0017702624955546935,564.8879770718186,0.999999964620425,5,1.0
+price=<=100.0 AND property_type=Private room in rental unit AND shared_bathroom=0,3,-0.21439704507752477,0.0017816261427803983,561.2849834137504,0.9999999679840539,5,1.0
+host_response_time=within an hour AND host_since_year=(6.0-9.0] AND neighbourhood_group_cleansed=Brooklyn,3,0.09867448006112411,0.0017832569425031053,560.7716847558319,0.9999999684397858,5,1.0
+first_review_year=<=2.0 AND instant_bookable=t AND price=<=100.0,3,-0.22610799188719,0.0017839264197440727,560.5612366811984,0.9999999686249901,5,1.0
+first_review_year=(2.0-6.0] AND host_acceptance_rate=(78.0-98.0] AND number_of_reviews_ltm=<=1.0,3,-0.09362813693150507,0.0017899951089610723,558.6607443751107,0.9999999702550306,5,1.0
+accommodates=<=2.0 AND bathrooms=>1.0 AND host_since_year=<=6.0,3,-0.19170746981544085,0.001792838387154978,557.7747593785525,0.9999999709893261,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND host_since_year=>9.0,3,-0.07920805359019223,0.0017950297172863302,557.0938410489207,0.9999999715428602,5,1.0
+first_review_year=(2.0-6.0] AND host_response_rate=<=99.0 AND host_since_year=<=6.0,3,-0.09914539812484513,0.001795167089967035,557.0512102126177,0.999999971577207,5,1.0
+bathrooms=>1.0 AND host_is_superhost=f AND shared_bathroom=1,3,-0.1877180146309092,0.001807076959381255,553.3798628822101,0.9999999744026938,5,1.0
+bathrooms=>1.0 AND host_since_year=<=6.0 AND room_type=Private room,3,-0.15612570689398186,0.001824283212947013,548.1605010137455,0.9999999779961207,5,1.0
+host_response_time=within a few hours AND number_of_reviews_ltm=<=1.0 AND shared_bathroom=1,3,-0.12142419433990082,0.0018341218226992726,545.2200544281745,0.999999979819394,5,1.0
+first_review_year=<=2.0 AND price=<=100.0 AND reviews_per_month=<=0.15,3,-0.2555079147776933,0.001846492600011704,541.5672935779226,0.9999999818990805,5,1.0
+first_review_year=<=2.0 AND number_of_reviews_l30d=0 AND property_type=other,3,-0.16448417060295029,0.0018469849167062323,541.4229379757586,0.999999981977257,5,1.0
+bathrooms=>1.0 AND bedrooms=<=1.0 AND host_since_year=<=6.0,3,-0.1941794132885155,0.001849300970035272,540.744863168988,0.9999999823405255,5,1.0
+first_review_year=<=2.0 AND neighbourhood_group_cleansed=Manhattan AND price=<=100.0,3,-0.17758232299894505,0.0018589131408831502,537.9487497328199,0.9999999837715654,5,1.0
+bedrooms=<=1.0 AND first_review_year=<=2.0 AND property_type=other,3,-0.14436037115214617,0.0018606969360501144,537.4330341634243,0.9999999840240859,5,1.0
+host_response_time=within an hour AND property_type=Private room in rental unit AND reviews_per_month=(0.15-0.73],3,-0.10518360559724016,0.0018713047838279445,534.3864925917617,0.9999999854466657,5,1.0
+host_since_year=<=6.0 AND neighbourhood_group_cleansed=Queens AND price=<=100.0,3,-0.08713143006600266,0.0018774767822703283,532.6297557676082,0.9999999862153341,5,1.0
+host_is_superhost=f AND host_response_time=within an hour AND host_since_year=<=6.0 AND number_of_reviews_l30d=0,4,-0.23922497876001447,0.0018810195422917086,531.6265873461723,0.9999999866380749,5,1.0
+host_response_time=within an hour AND number_of_reviews=<=1.0 AND room_type=Entire home/apt,3,-0.15011261506347484,0.0018880420026040953,529.6492337674389,0.9999999874381018,5,1.0
+bathrooms=>1.0 AND beds=<=1.0 AND first_review_year=<=2.0,3,-0.11813561778012716,0.0018887224499788435,529.4584177845726,0.9999999875130285,5,1.0
+#amenities=<=16.0 AND host_response_rate=<=99.0 AND price=<=100.0,3,-0.32554317098675956,0.0019211022239068627,520.5345075111844,0.9999999906066638,5,1.0
+beds=<=1.0 AND instant_bookable=t AND price=>200.0,3,-0.18194066279339172,0.0019217617312177536,520.3558712589904,0.9999999906609736,5,1.0
+neighbourhood_group_cleansed=Manhattan AND price=(100.0-200.0] AND reviews_per_month=<=0.15,3,-0.18253920630844078,0.0019280043196751554,518.6710370900453,0.999999991159744,5,1.0
+host_response_rate=>99.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews=<=1.0,3,-0.21237527818842228,0.0019288926164412225,518.4321778601573,0.9999999912285187,5,1.0
+bathrooms=>1.0 AND number_of_reviews_ltm=<=1.0 AND room_type=Private room,3,-0.14255022865650524,0.0019418326967925205,514.9774239829103,0.999999992171799,5,1.0
+#amenities=<=16.0 AND first_review_year=<=2.0 AND property_type=Entire rental unit,3,-0.12801442837483012,0.0019422088490024803,514.8776870796365,0.999999992197646,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_response_rate=>99.0 AND instant_bookable=t,3,-0.14822659447878106,0.0019488351129848995,513.127043605227,0.9999999926392272,5,1.0
+host_response_rate=<=99.0 AND neighbourhood_group_cleansed=Brooklyn AND price=<=100.0,3,-0.20778789228185168,0.0019510242157300534,512.5513009718386,0.9999999927795488,5,1.0
+bathrooms=<=1.0 AND number_of_reviews=<=1.0 AND room_type=Private room,3,-0.2845671003934811,0.001957122116069292,510.95432001372103,0.999999993156481,5,1.0
+#amenities=>32.0 AND host_acceptance_rate=(78.0-98.0] AND number_of_reviews_ltm=<=1.0,3,-0.058172799189418534,0.001962840661697097,509.46570422857826,0.9999999934920669,5,1.0
+accommodates=<=2.0 AND bathrooms=>1.0 AND first_review_year=<=2.0,3,-0.135416815416602,0.0019724293458752854,506.9890093103639,0.9999999940182507,5,1.0
+bathrooms=>1.0 AND bedrooms=<=1.0 AND number_of_reviews_ltm=<=1.0,3,-0.15308314401700596,0.0019745734595392112,506.43848937043913,0.999999994129964,5,1.0
+host_is_superhost=f AND price=<=100.0 AND room_type=Entire home/apt,3,-0.07601697439911614,0.0019795158320515833,505.1740348869013,0.999999994379591,5,1.0
+#amenities=<=16.0 AND host_response_time=within an hour AND host_since_year=<=6.0,3,-0.30488745925069516,0.001981720205261719,504.6121028311025,0.9999999944874783,5,1.0
+accommodates=>3.0 AND host_response_rate=<=99.0 AND host_since_year=<=6.0,3,-0.13759378916099774,0.0019839030915373415,504.05687871835136,0.9999999945922731,5,1.0
+accommodates=<=2.0 AND host_acceptance_rate=>98.0 AND host_response_rate=<=99.0,3,-0.1797417242746171,0.0019840415848822054,504.0216937082854,0.9999999945988541,5,1.0
+host_is_superhost=f AND instant_bookable=t AND price=<=100.0,3,-0.22713516038170756,0.0019876218164618957,503.11381758732614,0.999999994766233,5,1.0
+first_review_year=<=2.0 AND host_response_rate=<=99.0 AND property_type=Private room in rental unit,3,-0.2352049264356575,0.0019940560152784483,501.4904257142249,0.9999999950541085,5,1.0
+host_since_year=<=6.0 AND instant_bookable=t AND property_type=Private room in rental unit,3,-0.2286287450482689,0.002004102092882106,498.9765758698933,0.9999999954722536,5,1.0
+#amenities=<=16.0 AND host_response_rate=>99.0 AND host_since_year=<=6.0,3,-0.289218043600183,0.002007038306847878,498.2465937934857,0.9999999955876533,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_since_year=<=6.0 AND price=<=100.0,3,-0.19495424043226528,0.002014939929269939,496.2927110002351,0.9999999958838067,5,1.0
+host_acceptance_rate=(78.0-98.0] AND neighbourhood_group_cleansed=Manhattan AND reviews_per_month=<=0.15,3,-0.2856001382080837,0.0020213357005521913,494.72237576708244,0.9999999961089026,5,1.0
+accommodates=<=2.0 AND bathrooms=>1.0 AND number_of_reviews_ltm=<=1.0,3,-0.1571704581581015,0.0020242489870304333,494.0103744189082,0.9999999962073127,5,1.0
+host_response_rate=<=99.0 AND instant_bookable=t AND number_of_reviews_ltm=>1.0,3,-0.15160568639878402,0.0020268644029328097,493.3729155995986,0.9999999962935391,5,1.0
+host_is_superhost=f AND host_response_time=within a few hours AND reviews_per_month=<=0.15,3,-0.17474115063013773,0.0020288544922643778,492.8889695208813,0.9999999963578338,5,1.0
+instant_bookable=f AND number_of_reviews=<=1.0 AND price=<=100.0,3,-0.2219572213553347,0.0020371341161540164,490.8856967591011,0.9999999966135725,5,1.0
+first_review_year=<=2.0 AND host_acceptance_rate=<=78.0 AND property_type=Private room in rental unit,3,-0.2076645887355788,0.0020397324260088834,490.26038280750697,0.9999999966900657,5,1.0
+#amenities=<=16.0 AND bathrooms=<=1.0 AND property_type=Private room in rental unit,3,-0.2607760111159694,0.0020559618061583495,486.3903585196175,0.9999999971302618,5,1.0
+host_acceptance_rate=<=78.0 AND host_since_year=<=6.0 AND price=<=100.0,3,-0.23569351080813483,0.002056120794528245,486.3527486620451,0.999999997134271,5,1.0
+accommodates=<=2.0 AND instant_bookable=t AND price=>200.0,3,-0.21537154527092994,0.002061268930061579,485.13805521248776,0.9999999972611068,5,1.0
+host_acceptance_rate=(78.0-98.0] AND number_of_reviews_ltm=<=1.0 AND reviews_per_month=(0.15-0.73],3,-0.11673893588155426,0.0020851885231666463,479.57294455148934,0.999999997780637,5,1.0
+#amenities=<=16.0 AND host_since_year=<=6.0 AND price=<=100.0,3,-0.3883288012635697,0.002088322940471778,478.853141255101,0.9999999978409729,5,1.0
+last_review_year=<=2.0 AND neighbourhood_group_cleansed=Brooklyn AND number_of_reviews=<=1.0,3,-0.13823025945450418,0.0020895423214731695,478.5736999550121,0.9999999978639995,5,1.0
+first_review_year=<=2.0 AND neighbourhood_group_cleansed=Brooklyn AND number_of_reviews=<=1.0,3,-0.13823025945450418,0.0020895423214731695,478.5736999550121,0.9999999978639995,5,1.0
+host_since_year=<=6.0 AND instant_bookable=t AND neighbourhood_group_cleansed=Brooklyn,3,-0.08750330001044038,0.0020916647436287385,478.0880889473441,0.9999999979034951,5,1.0
+beds=<=1.0 AND first_review_year=<=2.0 AND host_is_superhost=f AND number_of_reviews_ltm=<=1.0,4,-0.2106979131546538,0.0020988236438106806,476.4573731332534,0.9999999980314062,5,1.0
+bedrooms=<=1.0 AND host_is_superhost=f AND host_neighbourhood=Bedford-Stuyvesant,3,-0.1605718175634454,0.0021155500516702092,472.6903053938659,0.9999999983006711,5,1.0
+host_acceptance_rate=<=78.0 AND reviews_per_month=<=0.15 AND room_type=Private room,3,-0.14321763215515304,0.002148364828322145,465.47029015597485,0.9999999987266321,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_since_year=<=6.0 AND shared_bathroom=1,3,-0.14488425239138802,0.0021610339926896407,462.74144848383054,0.9999999988608845,5,1.0
+#amenities=<=16.0 AND price=<=100.0 AND property_type=Private room in rental unit,3,-0.3492235381056785,0.0021639991383350385,462.107392875115,0.9999999988902039,5,1.0
+bedrooms=<=1.0 AND instant_bookable=t AND property_type=Private room in rental unit,3,-0.18692921796798334,0.002165314306117483,461.8267182620014,0.9999999989029655,5,1.0
+last_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0 AND property_type=other,3,-0.17240905397869444,0.002165604457835585,461.76484185826376,0.9999999989057613,5,1.0
+host_is_superhost=f AND host_since_year=>9.0 AND price=<=100.0,3,-0.03607537092513802,0.002179100424815328,458.90496308115166,0.9999999990282212,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND property_type=other,3,-0.2183724485173002,0.002181748362367689,458.3480007358752,0.9999999990505891,5,1.0
+host_response_rate=<=99.0 AND reviews_per_month=<=0.15 AND room_type=Entire home/apt,3,-0.11266555039446402,0.002189202543676206,456.78733696369443,0.999999999110831,5,1.0
+host_is_superhost=f AND host_response_time=within a few hours AND shared_bathroom=1,3,-0.14603223093030415,0.0021921491582479577,456.1733384963799,0.9999999991335766,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan,4,-0.2595748340302775,0.0021923837081924778,456.1245352550331,0.9999999991353619,5,1.0
+host_response_rate=<=99.0 AND host_since_year=<=6.0 AND reviews_per_month=<=0.15,3,-0.32993389321546385,0.0021948012109545903,455.62212878726615,0.9999999991535503,5,1.0
+#amenities=<=16.0 AND host_is_superhost=f AND number_of_reviews_ltm=>1.0,3,-0.19156720387386983,0.002201926742200879,454.1477156503743,0.9999999992049652,5,1.0
+#amenities=<=16.0 AND host_acceptance_rate=<=78.0 AND room_type=Private room,3,-0.30198006652349374,0.0022106148351879644,452.3628377419135,0.999999999263449,5,1.0
+#amenities=<=16.0 AND host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f,3,-0.27685622938443544,0.0022111203187716163,452.25942320296167,0.999999999266716,5,1.0
+host_response_time=within an hour AND host_since_year=(6.0-9.0] AND room_type=Private room,3,0.062788777165256,0.002213393573279406,451.79493248386956,0.9999999992812304,5,1.0
+bathrooms=>1.0 AND host_is_superhost=f AND price=<=100.0,3,-0.2466285174490146,0.002218075867532366,450.84120639773744,0.9999999993102271,5,1.0
+host_acceptance_rate=<=78.0 AND host_is_superhost=f AND number_of_reviews=<=1.0,3,-0.25980557488078304,0.002228172046217302,448.79837788902734,0.9999999993688331,5,1.0
+beds=<=1.0 AND host_response_time=within an hour AND reviews_per_month=<=0.15,3,-0.19293442245941694,0.002236227515930754,447.1816900901444,0.9999999994120012,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_response_rate=<=99.0 AND host_since_year=<=6.0,3,-0.26738544286757726,0.0022420388731139796,446.022596660465,0.9999999994412985,5,1.0
+first_review_year=<=2.0 AND instant_bookable=t AND neighbourhood_group_cleansed=Brooklyn,3,-0.06229870639288837,0.0022458168479408654,445.2722851896296,0.9999999994595571,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_since_year=(6.0-9.0] AND property_type=Entire rental unit,3,-0.12334088504444995,0.0022553402335867617,443.39208120703734,0.9999999995029791,5,1.0
+#amenities=<=16.0 AND host_since_year=(6.0-9.0] AND last_review_year=<=2.0,3,-0.13449505825219887,0.0022595707248490105,442.5619384260797,0.9999999995211317,5,1.0
+accommodates=<=2.0 AND host_response_rate=<=99.0 AND instant_bookable=t,3,-0.30114526021917687,0.0022596580123258373,442.54484286793144,0.9999999995214992,5,1.0
+host_is_superhost=f AND number_of_reviews=<=1.0 AND price=<=100.0,3,-0.37421514190222194,0.0022734968119941705,439.8510676260249,0.9999999995763339,5,1.0
+host_response_rate=<=99.0 AND number_of_reviews_ltm=<=1.0 AND property_type=Private room in rental unit,3,-0.20899826338040217,0.002274441707235532,439.66833567058046,0.9999999995798401,5,1.0
+#amenities=<=16.0 AND host_response_time=within an hour AND number_of_reviews_ltm=<=1.0,3,-0.2605835816154647,0.0022923204418940895,436.2391844194889,0.9999999996409759,5,1.0
+beds=<=1.0 AND host_since_year=<=6.0 AND number_of_reviews=<=1.0,3,-0.3476686658256396,0.0022932214011277584,436.0677950712569,0.9999999996438096,5,1.0
+host_response_rate=<=99.0 AND host_since_year=<=6.0 AND property_type=Entire rental unit,3,-0.11426322064535555,0.0022967679878171275,435.39443483379904,0.9999999996547487,5,1.0
+beds=<=1.0 AND host_since_year=<=6.0 AND reviews_per_month=<=0.15,3,-0.27061376837618756,0.002297974910276321,435.165760743556,0.9999999996583944,5,1.0
+#amenities=<=16.0 AND beds=<=1.0 AND reviews_per_month=<=0.15,3,-0.26756155835314566,0.002301759824467853,434.4501930088172,0.999999999669579,5,1.0
+host_response_time=within an hour AND instant_bookable=f AND number_of_reviews=<=1.0,3,-0.1330468463763541,0.0023140834208434154,432.1365388096205,0.9999999997035205,5,1.0
+#amenities=(16.0-32.0] AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews=<=1.0,3,-0.25146789900793287,0.002330024768201617,429.1799871174031,0.9999999997423078,5,1.0
+#amenities=<=16.0 AND host_is_superhost=f AND reviews_per_month=>0.73,3,-0.1703122518830007,0.0023382181843413924,427.6760854469493,0.9999999997602252,5,1.0
+host_response_rate=<=99.0 AND host_since_year=<=6.0 AND price=<=100.0,3,-0.2621917695909035,0.0023464314279283936,426.17908543906407,0.9999999997769358,5,1.0
+beds=<=1.0 AND instant_bookable=t AND number_of_reviews_ltm=<=1.0,3,-0.22000843137332993,0.0023495421985912923,425.61482853960524,0.9999999997829564,5,1.0
+beds=<=1.0 AND number_of_reviews=<=1.0 AND room_type=Private room,3,-0.28652935504323107,0.0023584853656190372,424.0009349125334,0.999999999799375,5,1.0
+bathrooms=>1.0 AND beds=<=1.0 AND host_is_superhost=f,3,-0.16771789900793266,0.002359028986705948,423.9032269782998,0.9999999998003322,5,1.0
+first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0] AND instant_bookable=t,3,-0.2905132652324838,0.0023624279114363104,423.29333951698,0.9999999998062131,5,1.0
+#amenities=<=16.0 AND first_review_year=<=2.0 AND room_type=Entire home/apt,3,-0.12210799188719079,0.002363041495216953,423.18342780865515,0.9999999998072562,5,1.0
+instant_bookable=t AND number_of_reviews=(1.0-12.0] AND number_of_reviews_ltm=>1.0,3,-0.17318782381996112,0.002374526832465743,421.1365339517286,0.9999999998257767,5,1.0
+#amenities=<=16.0 AND host_response_rate=<=99.0 AND host_since_year=<=6.0,3,-0.3728472093527584,0.002382700006671252,419.691944936471,0.9999999998378619,5,1.0
+host_response_rate=<=99.0 AND neighbourhood_group_cleansed=Manhattan AND room_type=Private room,3,-0.20123319061532463,0.002391841840728141,418.08784467771204,0.9999999998503893,5,1.0
+host_acceptance_rate=>98.0 AND number_of_reviews=(1.0-12.0] AND room_type=Private room,3,-0.12124585953424383,0.0023957532652495853,417.40525391533663,0.9999999998554493,5,1.0
+last_review_year=<=2.0 AND property_type=Private room in rental unit AND reviews_per_month=<=0.15,3,-0.17250000345000593,0.0024057059025681623,415.67840812647563,0.9999999998675658,5,1.0
+#amenities=<=16.0 AND first_review_year=<=2.0 AND host_acceptance_rate=<=78.0,3,-0.299778500631227,0.0024159904587747368,413.9089193701317,0.9999999998790206,5,1.0
+bedrooms=<=1.0 AND number_of_reviews_ltm=<=1.0 AND property_type=other,3,-0.15682413525772176,0.002416605972298572,413.803496086225,0.9999999998796738,5,1.0
+host_response_rate=>99.0 AND neighbourhood_group_cleansed=Manhattan AND reviews_per_month=<=0.15,3,-0.14180624487259408,0.0024197062119425067,413.2733118857491,0.9999999998829109,5,1.0
+#amenities=(16.0-32.0] AND last_review_year=<=2.0 AND number_of_reviews=<=1.0,3,-0.2596348681549383,0.0024345065310475847,410.76086149158664,0.999999999897204,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND number_of_reviews=<=1.0,3,-0.2596348681549383,0.0024345065310475847,410.76086149158664,0.999999999897204,5,1.0
+#amenities=<=16.0 AND bedrooms=<=1.0 AND instant_bookable=t,3,-0.22196794430189293,0.0024345782555822582,410.74876016291296,0.9999999998972688,5,1.0
+#amenities=<=16.0 AND instant_bookable=t AND last_review_year=<=2.0,3,-0.28810059976515756,0.002437040529363242,410.33375848750586,0.99999999989947,5,1.0
+host_response_time=within a few hours AND host_since_year=<=6.0 AND room_type=Private room,3,-0.2062143250122439,0.0024420102993448385,409.49868240452867,0.9999999999037701,5,1.0
+host_acceptance_rate=<=78.0 AND price=<=100.0 AND property_type=Private room in rental unit,3,-0.16090968529182526,0.0024426920476320396,409.38439250637674,0.9999999999043455,5,1.0
+host_response_rate=<=99.0 AND instant_bookable=f AND number_of_reviews=<=1.0,3,-0.21865860304074225,0.002460962729501413,406.3450405047777,0.9999999999185473,5,1.0
+bathrooms=>1.0 AND host_is_superhost=f AND host_since_year=<=6.0,3,-0.19091787530001447,0.00246748640423791,405.2707233898023,0.99999999992309,5,1.0
+first_review_year=(2.0-6.0] AND host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f,3,-0.10020678754153511,0.0024698478633807816,404.8832378813722,0.9999999999246711,5,1.0
+first_review_year=<=2.0 AND host_response_time=within a few hours AND room_type=Private room,3,-0.13188439299881516,0.0024726268324292916,404.42819227094043,0.9999999999264902,5,1.0
+host_acceptance_rate=<=78.0 AND host_since_year=<=6.0 AND room_type=Private room,3,-0.19112632156863452,0.002475505344561783,403.9579240645999,0.9999999999283282,5,1.0
+first_review_year=<=2.0 AND reviews_per_month=<=0.15 AND shared_bathroom=1,3,-0.23122234364796057,0.0024776165337644495,403.6137095358403,0.999999999929647,5,1.0
+first_review_year=<=2.0 AND neighbourhood_group_cleansed=Manhattan AND property_type=Private room in rental unit,3,-0.17113179023091085,0.0024789738256971693,403.3927222764311,0.9999999999304823,5,1.0
+#amenities=<=16.0 AND beds=<=1.0 AND property_type=Private room in rental unit,3,-0.30606802545016354,0.0024967714682887295,400.5172330351057,0.9999999999405569,5,1.0
+property_type=Private room in rental unit AND reviews_per_month=(0.15-0.73] AND shared_bathroom=0,3,-0.14898912141879794,0.0025104753843257816,398.3309321587162,0.9999999999473079,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_response_rate=<=99.0 AND number_of_reviews_ltm=<=1.0,3,-0.23489453377667058,0.0025156114591174394,397.5176676730648,0.9999999999496356,5,1.0
+first_review_year=<=2.0 AND host_acceptance_rate=<=78.0 AND price=<=100.0,3,-0.1831521095342481,0.0025230870816202126,396.3398676504836,0.9999999999528413,5,1.0
+#amenities=(16.0-32.0] AND host_acceptance_rate=(78.0-98.0] AND host_since_year=<=6.0,3,-0.16569404501811924,0.002525270732359235,395.99714485493985,0.9999999999537387,5,1.0
+#amenities=<=16.0 AND bathrooms=<=1.0 AND reviews_per_month=<=0.15,3,-0.27440866930101215,0.0025289373761326335,395.42299838568783,0.999999999955207,5,1.0
+#amenities=<=16.0 AND first_review_year=<=2.0 AND property_type=Private room in rental unit,3,-0.3897072696765953,0.002542809960574363,393.26572394506536,0.9999999999603532,5,1.0
+beds=<=1.0 AND host_acceptance_rate=<=78.0 AND host_since_year=<=6.0,3,-0.15368220212684047,0.0025496181927492528,392.21558853159115,0.9999999999626581,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND instant_bookable=t,3,-0.32244441722655637,0.0025499376668596885,392.16644900638875,0.9999999999627629,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND number_of_reviews=<=1.0,3,-0.4013266061785439,0.002550654454364706,392.0562419926344,0.999999999962997,5,1.0
+bathrooms=<=1.0 AND host_neighbourhood=other AND number_of_reviews=<=1.0,3,-0.16280198963017245,0.0025770155947415665,388.0457697037274,0.999999999970656,5,1.0
+host_acceptance_rate=>98.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews=(1.0-12.0],3,-0.1460239721498331,0.0025770806195583246,388.03597854512833,0.9999999999706727,5,1.0
+#amenities=<=16.0 AND host_since_year=<=6.0 AND number_of_reviews=<=1.0,3,-0.36288795859085266,0.002596534698072644,385.12868737794264,0.9999999999752862,5,1.0
+first_review_year=(2.0-6.0] AND host_since_year=<=6.0 AND instant_bookable=t,3,-0.07760801184089416,0.0026054211822688932,383.8151032184226,0.9999999999771448,5,1.0
+host_response_time=within a few hours AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0,3,-0.20951322064535827,0.002615456440548619,382.342441073207,0.9999999999790763,5,1.0
+host_is_superhost=f AND host_neighbourhood=Bedford-Stuyvesant AND room_type=Private room,3,-0.1437106680928082,0.002618948057363197,381.8326969824738,0.9999999999797092,5,1.0
+bathrooms=<=1.0 AND host_since_year=<=6.0 AND number_of_reviews=<=1.0,3,-0.35587589092272776,0.0026193006680795316,381.7812945976908,0.9999999999797721,5,1.0
+#amenities=<=16.0 AND first_review_year=<=2.0 AND price=<=100.0,3,-0.36502014472486355,0.002622183998188003,381.36149129543384,0.9999999999802787,5,1.0
+#amenities=<=16.0 AND host_is_superhost=f AND host_response_rate=>99.0,3,-0.25346292034506135,0.0026283555525267272,380.46602904948156,0.9999999999813209,5,1.0
+host_acceptance_rate=>98.0 AND instant_bookable=t AND number_of_reviews_ltm=<=1.0,3,-0.17319051831339394,0.0026294912078636034,380.30170894257344,0.9999999999815067,5,1.0
+host_response_time=within a few hours AND number_of_reviews_ltm=<=1.0 AND room_type=Private room,3,-0.14344292586078033,0.002632607049102496,379.8516000862789,0.9999999999820067,5,1.0
+accommodates=<=2.0 AND bathrooms=>1.0 AND host_is_superhost=f,3,-0.19274967050985925,0.0026415063565572465,378.5718696143248,0.999999999983362,5,1.0
+neighbourhood_group_cleansed=Queens AND reviews_per_month=<=0.15 AND shared_bathroom=1,3,-0.12412549356466673,0.0026497433092289423,377.395046726618,0.999999999984525,5,1.0
+instant_bookable=t AND number_of_reviews_l30d=0 AND price=>200.0,3,-0.16897391492698333,0.0026521698569229677,377.0497569715215,0.9999999999848519,5,1.0
+bedrooms=>1.0 AND host_is_superhost=f AND instant_bookable=t,3,-0.094973046173366,0.002654401683444297,376.73273274240114,0.9999999999851464,5,1.0
+bathrooms=>1.0 AND bedrooms=<=1.0 AND host_is_superhost=f,3,-0.1895603220946347,0.0026594059820176956,376.0238213953698,0.9999999999857863,5,1.0
+bathrooms=>1.0 AND host_is_superhost=f AND room_type=Private room,3,-0.17675353302179353,0.002659721466577102,375.97921908978634,0.9999999999858258,5,1.0
+host_response_rate=<=99.0 AND room_type=Private room AND shared_bathroom=0,3,-0.20507305815085086,0.0026847739115791252,372.47084221398063,0.9999999999886295,5,1.0
+#amenities=<=16.0 AND property_type=Entire rental unit AND reviews_per_month=(0.15-0.73],3,-0.08985110618976933,0.002693970718685253,371.19928329734523,0.9999999999895135,5,1.0
+instant_bookable=t AND last_review_year=<=2.0 AND property_type=Private room in rental unit,3,-0.17399174447557808,0.0027018065222640247,370.12272779696787,0.999999999990212,5,1.0
+host_acceptance_rate=<=78.0 AND number_of_reviews_ltm=<=1.0 AND property_type=Private room in rental unit,3,-0.15932485892597636,0.002709130429753014,369.1221319643765,0.999999999990823,5,1.0
+beds=<=1.0 AND host_neighbourhood=other AND reviews_per_month=<=0.15,3,-0.07030236860160421,0.002716652381405036,368.10009511883374,0.9999999999914106,5,1.0
+first_review_year=<=2.0 AND host_response_time=within an hour AND reviews_per_month=<=0.15,3,-0.20401835157246495,0.0027207534852359706,367.5452426787097,0.9999999999917151,5,1.0
+bedrooms=<=1.0 AND host_acceptance_rate=>98.0 AND price=>200.0,3,-0.0754818864498672,0.0027217600281210716,367.4093195829376,0.9999999999917882,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_since_year=(6.0-9.0] AND room_type=Entire home/apt,3,-0.07394267000622712,0.0027265964345578016,366.7576130173366,0.9999999999921304,5,1.0
+#amenities=<=16.0 AND beds=<=1.0 AND host_since_year=<=6.0,3,-0.32949993562120383,0.002749796899885501,363.66322183345216,0.9999999999935835,5,1.0
+first_review_year=(2.0-6.0] AND host_is_superhost=f AND price=<=100.0,3,-0.05370269319183496,0.002756733681807043,362.7481343589557,0.9999999999939634,5,1.0
+first_review_year=<=2.0 AND host_response_rate=<=99.0 AND instant_bookable=t,3,-0.28623094770852475,0.0027569303175904794,362.7222616471448,0.9999999999939739,5,1.0
+host_acceptance_rate=>98.0 AND instant_bookable=t AND number_of_reviews=(1.0-12.0],3,-0.16515210953424564,0.0027594195787800447,362.3950513687758,0.9999999999941045,5,1.0
+#amenities=<=16.0 AND host_since_year=<=6.0 AND property_type=Private room in rental unit,3,-0.33103658606854314,0.0027675949707374973,361.32454733198335,0.9999999999945135,5,1.0
+host_since_year=<=6.0 AND property_type=Private room in rental unit AND reviews_per_month=(0.15-0.73],3,-0.178091631334528,0.002775982254662482,360.2328503074618,0.999999999994904,5,1.0
+bathrooms=<=1.0 AND host_since_year=<=6.0 AND reviews_per_month=<=0.15,3,-0.2585843675987647,0.002779342033959507,359.79738649704075,0.9999999999950525,5,1.0
+#amenities=<=16.0 AND instant_bookable=t AND room_type=Private room,3,-0.2247513809367998,0.002795032813568506,357.77755278775015,0.9999999999956906,5,1.0
+last_review_year=<=2.0 AND number_of_reviews=<=1.0 AND property_type=Entire rental unit,3,-0.12930915341415616,0.002795672866751398,357.6956416799977,0.9999999999957148,5,1.0
+first_review_year=<=2.0 AND number_of_reviews=<=1.0 AND property_type=Entire rental unit,3,-0.12930915341415616,0.002795672866751398,357.6956416799977,0.9999999999957148,5,1.0
+#amenities=>32.0 AND host_is_superhost=f AND host_response_rate=<=99.0,3,-0.05376030781832508,0.002798414008463942,357.3452666315457,0.9999999999958167,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0,3,-0.2532383629035184,0.00280208435462552,356.87719334689456,0.9999999999959497,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_neighbourhood=other AND number_of_reviews_ltm=<=1.0,3,-0.10721474452344903,0.00281689645357537,355.00062443926237,0.9999999999964448,5,1.0
+first_review_year=<=2.0 AND host_response_rate=<=99.0 AND reviews_per_month=<=0.15,3,-0.2494320008385955,0.0028320098578904387,353.10611550798023,0.9999999999968875,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0],3,-0.18169277390996363,0.002837411589467401,352.4338885877695,0.999999999997032,5,1.0
+#amenities=>32.0 AND host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f,3,-0.08151043475332642,0.0028615722641852246,349.45823752758866,0.9999999999976005,5,1.0
+bathrooms=<=1.0 AND number_of_reviews=<=1.0 AND reviews_per_month=<=0.15,3,-0.3030741874563265,0.0028844962644460287,346.68098285509524,0.9999999999980389,5,1.0
+host_response_time=within an hour AND neighbourhood_group_cleansed=Brooklyn AND number_of_reviews_ltm=<=1.0,3,-0.042436753729004906,0.0028946380415273707,345.4663366036414,0.9999999999982062,5,1.0
+host_is_superhost=f AND host_response_rate=>99.0 AND number_of_reviews=<=1.0,3,-0.23984071117937233,0.0028947328642180015,345.4550201716611,0.9999999999982077,5,1.0
+host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan AND property_type=Private room in rental unit,3,-0.17946196868917852,0.002901848283092175,344.6079541189562,0.9999999999983166,5,1.0
+#amenities=<=16.0 AND first_review_year=<=2.0 AND shared_bathroom=1,3,-0.2873643666343968,0.0029210155748340245,342.34668538418225,0.9999999999985778,5,1.0
+host_response_rate=<=99.0 AND host_since_year=<=6.0 AND room_type=Entire home/apt,3,-0.12846224869925926,0.0029298247636740746,341.3173417054386,0.9999999999986839,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan,3,-0.18111801862515797,0.0029380687321045804,340.35963456977595,0.9999999999987761,5,1.0
+instant_bookable=t AND neighbourhood_group_cleansed=Manhattan AND reviews_per_month=(0.15-0.73],3,-0.21038615208743838,0.002938733583556609,340.2826324901993,0.9999999999987832,5,1.0
+#amenities=<=16.0 AND last_review_year=<=2.0 AND number_of_reviews=<=1.0,3,-0.3639988470152806,0.0029437925472462524,339.6978502902462,0.9999999999988362,5,1.0
+#amenities=<=16.0 AND first_review_year=<=2.0 AND number_of_reviews=<=1.0,3,-0.3639988470152806,0.0029437925472462524,339.6978502902462,0.9999999999988362,5,1.0
+first_review_year=<=2.0 AND host_acceptance_rate=<=78.0 AND room_type=Private room,3,-0.13179397988494124,0.002947861264177748,339.228990235038,0.9999999999988771,5,1.0
+beds=<=1.0 AND instant_bookable=f AND number_of_reviews=<=1.0,3,-0.16239490788815836,0.0029667526293987705,337.0688847093584,0.9999999999990491,5,1.0
+host_acceptance_rate=<=78.0 AND host_is_superhost=f AND property_type=Private room in rental unit,3,-0.169742817498852,0.0029886627365730166,334.59780782981926,0.999999999999216,5,1.0
+bedrooms=<=1.0 AND number_of_reviews=<=1.0 AND property_type=Private room in rental unit,3,-0.295400043418546,0.003001796912279798,333.13379593042566,0.9999999999993016,5,1.0
+#amenities=<=16.0 AND reviews_per_month=(0.15-0.73] AND room_type=Entire home/apt,3,-0.08933339608395574,0.0030251461444066904,330.5625421928586,0.9999999999994312,5,1.0
+#amenities=<=16.0 AND first_review_year=<=2.0 AND reviews_per_month=<=0.15,3,-0.3217270330816495,0.0030414638889039855,328.78904255554306,0.9999999999995073,5,1.0
+host_since_year=<=6.0 AND reviews_per_month=<=0.15 AND room_type=Entire home/apt,3,-0.07929780489848515,0.0030563271087507985,327.1901090484802,0.9999999999995677,5,1.0
+bedrooms=<=1.0 AND instant_bookable=t AND price=>200.0,3,-0.17340434389373272,0.003060276569139475,326.7678516655088,0.9999999999995826,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND reviews_per_month=<=0.15,3,-0.3186030899264045,0.003082300332576486,324.43301823352914,0.999999999999656,5,1.0
+first_review_year=<=2.0 AND instant_bookable=t AND reviews_per_month=(0.15-0.73],3,-0.22784346755894092,0.003097067539058892,322.88608090990186,0.999999999999698,5,1.0
+host_acceptance_rate=<=78.0 AND host_is_superhost=f AND shared_bathroom=1,3,-0.12810711975919897,0.003124969057677763,320.00316852517034,0.9999999999997637,5,1.0
+beds=(1.0-2.0] AND host_is_superhost=f AND neighbourhood_group_cleansed=Manhattan,3,-0.14349635649402348,0.0031412724571842294,318.3423321695499,0.9999999999997954,5,1.0
+#amenities=<=16.0 AND host_is_superhost=f AND host_response_time=within an hour,3,-0.28261811695081374,0.0031443783970441282,318.02788142166656,0.9999999999998008,5,1.0
+host_response_time=within an hour AND instant_bookable=t AND number_of_reviews_ltm=<=1.0,3,-0.2196421317071966,0.0031516324854560665,317.2958790768689,0.9999999999998131,5,1.0
+#amenities=<=16.0 AND last_review_year=<=2.0 AND property_type=Entire rental unit,3,-0.1255474583714573,0.0031655828324786348,315.8975938775247,0.9999999999998348,5,1.0
+beds=<=1.0 AND first_review_year=<=2.0 AND reviews_per_month=<=0.15,3,-0.23017890481827763,0.0031743411717526458,315.02599937859577,0.999999999999847,5,1.0
+#amenities=<=16.0 AND last_review_year=<=2.0 AND property_type=Private room in rental unit,3,-0.31901482824218963,0.003176951982977347,314.7671117971475,0.9999999999998505,5,1.0
+host_is_superhost=f AND host_response_time=within an hour AND host_since_year=>9.0,3,-0.03140753959506437,0.0031772775036974397,314.7348630506107,0.999999999999851,5,1.0
+bathrooms=<=1.0 AND instant_bookable=t AND number_of_reviews_ltm=<=1.0,3,-0.19495398648941098,0.0031868379963964364,313.79066056409664,0.9999999999998629,5,1.0
+host_is_superhost=f AND host_response_rate=<=99.0 AND instant_bookable=t,3,-0.3015080417376348,0.0031976725125149644,312.72745913980464,0.9999999999998754,5,1.0
+#amenities=<=16.0 AND bathrooms=<=1.0 AND host_since_year=<=6.0,3,-0.31972087410301153,0.003221877650699984,310.3780181667483,0.9999999999998994,5,1.0
+host_is_superhost=f AND host_response_time=within a few hours AND room_type=Private room,3,-0.16970434834022008,0.0032281173944473896,309.77807737725925,0.9999999999999047,5,1.0
+#amenities=<=16.0 AND first_review_year=<=2.0 AND host_response_rate=<=99.0,3,-0.3205279057125905,0.003244432017919098,308.22035859496185,0.9999999999999176,5,1.0
+host_since_year=<=6.0 AND instant_bookable=t AND reviews_per_month=(0.15-0.73],3,-0.2430241882550357,0.003252754965637688,307.43170345263144,0.9999999999999233,5,1.0
+host_neighbourhood=other AND host_since_year=<=6.0 AND number_of_reviews=<=1.0,3,-0.2041940257019137,0.0032540281955155907,307.3114121684963,0.9999999999999242,5,1.0
+host_response_rate=<=99.0 AND host_since_year=<=6.0 AND number_of_reviews_ltm=>1.0,3,-0.10503706528646095,0.0032621866644519833,306.54285081138687,0.9999999999999293,5,1.0
+bathrooms=<=1.0 AND instant_bookable=f AND number_of_reviews=<=1.0,3,-0.16335435672526,0.003283009970972222,304.59852660875794,0.9999999999999412,5,1.0
+neighbourhood_group_cleansed=Manhattan AND number_of_reviews_ltm=<=1.0 AND price=(100.0-200.0],3,-0.13776749414963163,0.0032890327616385846,304.0407537630618,0.9999999999999443,5,1.0
+first_review_year=<=2.0 AND neighbourhood_group_cleansed=Manhattan AND reviews_per_month=<=0.15,3,-0.23039414023082472,0.0032965575769809945,303.3467417595677,0.9999999999999478,5,1.0
+host_acceptance_rate=(78.0-98.0] AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_ltm=<=1.0,3,-0.23713071915991435,0.0033086347729749306,302.239463892492,0.9999999999999531,5,1.0
+host_since_year=<=6.0 AND price=<=100.0 AND property_type=Private room in rental unit,3,-0.20422814418294877,0.003344962880849093,298.95697967989344,0.9999999999999659,5,1.0
+bedrooms=<=1.0 AND host_since_year=<=6.0 AND number_of_reviews=<=1.0,3,-0.32937047181712753,0.0033457661835277486,298.885201519255,0.9999999999999662,5,1.0
+host_response_time=within a few hours AND price=>200.0,2,0.11092094982647982,0.003361533757176598,297.4832538465759,0.9999999999999705,5,1.0
+last_review_year=<=2.0 AND number_of_reviews=<=1.0 AND room_type=Entire home/apt,3,-0.10825070108354495,0.0033617383901953547,297.46514568669005,0.9999999999999705,5,1.0
+first_review_year=<=2.0 AND number_of_reviews=<=1.0 AND room_type=Entire home/apt,3,-0.10825070108354495,0.0033617383901953547,297.46514568669005,0.9999999999999705,5,1.0
+host_acceptance_rate=<=78.0 AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0,3,-0.17090210953425,0.003376339333087277,296.178760884681,0.999999999999974,5,1.0
+#amenities=(16.0-32.0] AND host_is_superhost=f AND price=>200.0,3,-0.12281646939584157,0.003377450651002066,296.08130608904884,0.9999999999999745,5,1.0
+host_is_superhost=f AND host_response_time=within an hour AND property_type=Private room in rental unit,3,-0.18486774934467487,0.00339309617005436,294.7160793217303,0.9999999999999776,5,1.0
+host_is_superhost=f AND host_response_time=within a few hours AND host_since_year=<=6.0,3,-0.2162291950675117,0.00341259514717472,293.0321227315516,0.9999999999999811,5,1.0
+first_review_year=<=2.0 AND number_of_reviews=<=1.0 AND room_type=Private room,3,-0.26817536534820263,0.003421211427782871,292.294124788439,0.9999999999999826,5,1.0
+last_review_year=<=2.0 AND number_of_reviews=<=1.0 AND room_type=Private room,3,-0.26817536534820263,0.003421211427782871,292.294124788439,0.9999999999999826,5,1.0
+last_review_year=<=2.0 AND reviews_per_month=<=0.15 AND shared_bathroom=1,3,-0.17766327024853368,0.0034226001206862384,292.17552876130264,0.9999999999999828,5,1.0
+#amenities=<=16.0 AND first_review_year=(2.0-6.0] AND host_since_year=<=6.0,3,-0.12097573682210161,0.003425056292662154,291.96600422083617,0.9999999999999831,5,1.0
+host_since_year=>9.0 AND number_of_reviews_l30d=1,2,0.1096265164199508,0.0034373409937485033,290.9225479283846,0.9999999999999849,5,1.0
+host_acceptance_rate=>98.0 AND host_identity_verified=f,2,0.0661150137534241,0.00345830729344606,289.15880375787583,0.9999999999999876,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND host_response_rate=<=99.0,3,-0.2306923637715368,0.0034841288699040108,287.015789983552,0.99999999999999,5,1.0
+first_review_year=<=2.0 AND reviews_per_month=<=0.15 AND room_type=Private room,3,-0.22542591905805764,0.003494870383852127,286.13364450379896,0.9999999999999909,5,1.0
+host_response_rate=>99.0 AND property_type=Entire home,2,0.09264131769580164,0.0035019036344558427,285.5589714579308,0.9999999999999915,5,1.0
+host_is_superhost=f AND host_response_time=within an hour AND number_of_reviews=<=1.0,3,-0.30145947346167645,0.003526712894364571,283.5501584486582,0.9999999999999931,5,1.0
+first_review_year=<=2.0 AND host_since_year=<=6.0 AND reviews_per_month=<=0.15,3,-0.25643210953424855,0.003539540591927817,282.5225404337991,0.999999999999994,5,1.0
+#amenities=>32.0 AND host_is_superhost=f AND instant_bookable=t,3,-0.08266326029249615,0.003546482417831333,281.9695354958218,0.9999999999999943,5,1.0
+host_is_superhost=f AND host_response_rate=>99.0 AND reviews_per_month=<=0.15,3,-0.13180176939819077,0.00356416636555398,280.57051703998377,0.999999999999995,5,1.0
+host_since_year=<=6.0 AND instant_bookable=f AND number_of_reviews=<=1.0,3,-0.183949436928458,0.0036072786269553962,277.21728854752115,0.9999999999999967,5,1.0
+first_review_year=>6.0 AND price=>200.0,2,0.08443714796969815,0.003629820869466957,275.4956886197117,0.9999999999999971,5,1.0
+first_review_year=<=2.0 AND reviews_per_month=<=0.15 AND room_type=Entire home/apt,3,-0.08120498100188733,0.0036351850297613314,275.0891610228861,0.9999999999999973,5,1.0
+#amenities=<=16.0 AND beds=<=1.0 AND first_review_year=<=2.0,3,-0.29077896047205964,0.003655891828468935,273.53106900287963,0.9999999999999979,5,1.0
+first_review_year=<=2.0 AND host_response_rate=>99.0 AND price=<=100.0,3,-0.06284920496993163,0.0036760424100694593,272.0316820232509,0.9999999999999982,5,1.0
+beds=<=1.0 AND host_is_superhost=f AND number_of_reviews=<=1.0,3,-0.29436798562330946,0.003693605761982008,270.7381524831158,0.9999999999999984,5,1.0
+host_is_superhost=f AND host_response_rate=>99.0 AND property_type=Private room in rental unit,3,-0.12919448932235067,0.0036956706531905944,270.5868822852672,0.9999999999999984,5,1.0
+#amenities=<=16.0 AND last_review_year=<=2.0 AND room_type=Entire home/apt,3,-0.11893615622685516,0.003729753607710526,268.1142255436655,0.9999999999999989,5,1.0
+first_review_year=<=2.0 AND price=<=100.0 AND property_type=Private room in rental unit,3,-0.19278123739199593,0.003739116997589771,267.44282156578635,0.9999999999999989,5,1.0
+#amenities=<=16.0 AND bedrooms=<=1.0 AND shared_bathroom=1,3,-0.21555781128863405,0.0037585559165660078,266.0596309323094,0.9999999999999991,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND instant_bookable=t,3,-0.2301378915247705,0.003776318924020197,264.8081425642459,0.9999999999999993,5,1.0
+instant_bookable=t AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews=>12.0,3,-0.08661189974404238,0.003790798646915142,263.7966542522049,0.9999999999999993,5,1.0
+host_is_superhost=f AND host_since_year=(6.0-9.0] AND instant_bookable=t,3,-0.09458872925255779,0.003824102790275034,261.4992469718835,0.9999999999999994,5,1.0
+bathrooms=<=1.0 AND first_review_year=<=2.0 AND reviews_per_month=<=0.15,3,-0.2328128238199625,0.00385517805548943,259.3913914238252,0.9999999999999997,5,1.0
+instant_bookable=t AND neighbourhood_group_cleansed=Manhattan AND room_type=Private room,3,-0.2221326290147667,0.0038600433700263057,259.06444672749495,0.9999999999999997,5,1.0
+host_neighbourhood=other AND last_review_year=<=2.0 AND number_of_reviews=<=1.0,3,-0.13153692402950323,0.003876874183162615,257.9397609401489,0.9999999999999997,5,1.0
+first_review_year=<=2.0 AND host_neighbourhood=other AND number_of_reviews=<=1.0,3,-0.13153692402950323,0.003876874183162615,257.9397609401489,0.9999999999999997,5,1.0
+#amenities=<=16.0 AND last_review_year=<=2.0 AND reviews_per_month=<=0.15,3,-0.26117433175647253,0.0039010036332302904,256.3442882958644,0.9999999999999997,5,1.0
+host_is_superhost=f AND host_response_time=within an hour AND reviews_per_month=<=0.15,3,-0.2078080810137486,0.003915475828579293,255.39680074154464,0.9999999999999998,5,1.0
+host_acceptance_rate=<=78.0 AND host_is_superhost=f AND host_since_year=<=6.0,3,-0.19093744984838334,0.003929022076829918,254.51625886684693,0.9999999999999998,5,1.0
+host_response_rate=<=99.0 AND number_of_reviews_l30d=1,2,-0.04386689826664103,0.00394047802196719,253.77631709281144,0.9999999999999998,5,1.0
+first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0] AND number_of_reviews_ltm=<=1.0,3,-0.23787602458503354,0.003955491412555089,252.81308836265177,0.9999999999999998,5,1.0
+host_acceptance_rate=<=78.0 AND number_of_reviews_ltm=<=1.0 AND room_type=Private room,3,-0.12073275469553924,0.003981540606671459,251.15906097363484,0.9999999999999998,5,1.0
+host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0 AND price=<=100.0,3,-0.23772060268493078,0.0039920023361288935,250.50085541024896,1.0,5,1.0
+first_review_year=<=2.0 AND instant_bookable=t AND number_of_reviews_ltm=<=1.0,3,-0.26244076932806326,0.004022789388101313,248.5837322127328,1.0,5,1.0
+bedrooms=<=1.0 AND reviews_per_month=<=0.15 AND shared_bathroom=1,3,-0.15538534568585227,0.004033741349179955,247.90880560631294,1.0,5,1.0
+host_response_rate=<=99.0 AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0,3,-0.28753352289339684,0.004036034462441046,247.76795374417762,1.0,5,1.0
+first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0] AND neighbourhood_group_cleansed=Manhattan,3,-0.1707258800260547,0.0040873463345213745,244.6575156976756,1.0,5,1.0
+host_acceptance_rate=(78.0-98.0] AND instant_bookable=f AND neighbourhood_group_cleansed=Manhattan,3,-0.06196731267972666,0.004107510586668903,243.4564632031727,1.0,5,1.0
+host_since_year=<=6.0 AND instant_bookable=t AND number_of_reviews_ltm=<=1.0,3,-0.22717481335261613,0.004136609921247578,241.7438479909669,1.0,5,1.0
+neighbourhood_group_cleansed=Bronx AND room_type=Private room,2,0.03126607228393041,0.004143067960677353,241.36702788638527,1.0,5,1.0
+host_is_superhost=f AND instant_bookable=t AND neighbourhood_group_cleansed=Brooklyn,3,-0.05665974312203392,0.004169227963896934,239.8525599126296,1.0,5,1.0
+bathrooms=<=1.0 AND host_is_superhost=f AND number_of_reviews=<=1.0,3,-0.28364912063587155,0.00418132198018492,239.15881262886498,1.0,5,1.0
+beds=<=1.0 AND host_is_superhost=f AND instant_bookable=t,3,-0.21906241637925117,0.004182288747614253,239.1035292745965,1.0,5,1.0
+first_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0 AND property_type=Private room in rental unit,3,-0.18558568887004245,0.004187286886377409,238.81812427357715,1.0,5,1.0
+beds=<=1.0 AND host_neighbourhood=Bedford-Stuyvesant,2,-0.11269823499550569,0.004191443179444889,238.58130891623804,1.0,5,1.0
+host_is_superhost=f AND host_response_time=within an hour AND neighbourhood_group_cleansed=Brooklyn,3,-0.06720155650887527,0.004207177449492583,237.68904734945454,1.0,5,1.0
+bedrooms=<=1.0 AND number_of_reviews=<=1.0 AND room_type=Private room,3,-0.2517478542150995,0.004214015738419883,237.30333773622,1.0,5,1.0
+host_is_superhost=f AND host_response_rate=<=99.0 AND property_type=Entire rental unit,3,-0.10974525008569458,0.004227894555479091,236.52434725555338,1.0,5,1.0
+first_review_year=<=2.0 AND neighbourhood_group_cleansed=Manhattan AND room_type=Private room,3,-0.16536913791488494,0.004258099338673122,234.84656426818185,1.0,5,1.0
+neighbourhood_group_cleansed=Brooklyn AND number_of_reviews_l30d=>1,2,0.11808178068054431,0.0042701543040036555,234.18357483297726,1.0,5,1.0
+first_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0 AND price=<=100.0,3,-0.21804219408459513,0.004295839149989682,232.78338994661888,1.0,5,1.0
+host_is_superhost=f AND host_response_rate=<=99.0 AND host_response_time=within an hour,3,-0.22077967311095037,0.004319727473315816,231.4960853843869,1.0,5,1.0
+bedrooms=<=1.0 AND host_since_year=<=6.0 AND reviews_per_month=<=0.15,3,-0.18988500550425602,0.004345819746399217,230.10618441516414,1.0,5,1.0
+host_since_year=<=6.0 AND last_review_year=<=2.0 AND reviews_per_month=<=0.15,3,-0.21168852161240181,0.004356723413379332,229.530292634377,1.0,5,1.0
+host_acceptance_rate=(78.0-98.0] AND instant_bookable=f AND number_of_reviews_ltm=<=1.0,3,-0.11722156382198712,0.00443274491710558,225.59385182329947,1.0,5,1.0
+host_acceptance_rate=<=78.0 AND host_is_superhost=f AND room_type=Private room,3,-0.1325841553139302,0.004497916770216991,222.32514541431976,1.0,5,1.0
+#amenities=<=16.0 AND first_review_year=<=2.0 AND host_since_year=<=6.0,3,-0.30231057947960505,0.004535490097665209,220.48333883801942,1.0,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND host_since_year=<=6.0,3,-0.22527710953424673,0.004552702044444617,219.649779457946,1.0,5,1.0
+reviews_per_month=(0.15-0.73] AND room_type=Private room AND shared_bathroom=0,3,-0.09659150347364331,0.0045627459472945935,219.1662677587679,1.0,5,1.0
+first_review_year=<=2.0 AND host_since_year=<=6.0 AND property_type=Private room in rental unit,3,-0.17576726332269743,0.004594909532882264,217.63214114309815,1.0,5,1.0
+#amenities=(16.0-32.0] AND host_since_year=<=6.0 AND reviews_per_month=(0.15-0.73],3,-0.15489348884458742,0.004610289535623842,216.90611669244865,1.0,5,1.0
+last_review_year=<=2.0 AND reviews_per_month=<=0.15 AND room_type=Private room,3,-0.16141746579960348,0.004634829688648319,215.7576582477695,1.0,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_since_year=<=6.0 AND number_of_reviews_l30d=0,3,-0.15214718342587563,0.004640301965616163,215.5032166893076,1.0,5,1.0
+number_of_reviews=<=1.0 AND price=(100.0-200.0],2,-0.20614070269014206,0.004648356992669227,215.12977630097419,1.0,5,1.0
+host_neighbourhood=Bedford-Stuyvesant AND room_type=Entire home/apt,2,0.09390254334610315,0.004658106450376072,214.67950778996584,1.0,5,1.0
+beds=(1.0-2.0] AND reviews_per_month=<=0.15,2,-0.08557011596511455,0.004699289358068037,212.79813261193138,1.0,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0,3,-0.15245835483146397,0.004809316776699258,207.92974271208695,1.0,5,1.0
+bedrooms=<=1.0 AND property_type=Private room in rental unit AND shared_bathroom=0,3,-0.12821366029364256,0.004825855909302625,207.21712765446162,1.0,5,1.0
+first_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0 AND shared_bathroom=1,3,-0.1597390489520274,0.00482883818855458,207.0891508376119,1.0,5,1.0
+#amenities=<=16.0 AND first_review_year=<=2.0 AND room_type=Private room,3,-0.29125140031439223,0.004834985079050289,206.82587094900092,1.0,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND neighbourhood_group_cleansed=Manhattan,3,-0.22260130364777186,0.004893557922641259,204.3502939595855,1.0,5,1.0
+#amenities=<=16.0 AND number_of_reviews=<=1.0 AND property_type=Private room in rental unit,3,-0.2302803146624539,0.004902628838826952,203.97220203177142,1.0,5,1.0
+host_is_superhost=f AND instant_bookable=t AND reviews_per_month=(0.15-0.73],3,-0.2106678046015107,0.004909710633862774,203.67799134696415,1.0,5,1.0
+#amenities=<=16.0 AND bedrooms=<=1.0 AND host_since_year=<=6.0,3,-0.2975351633736123,0.004957707107349039,201.70614728684833,1.0,5,1.0
+number_of_reviews=(1.0-12.0] AND property_type=other,2,-0.10721203462787976,0.004960760082177884,201.58201231956733,1.0,5,1.0
+last_review_year=<=2.0 AND neighbourhood_group_cleansed=Manhattan AND reviews_per_month=<=0.15,3,-0.14647430855999488,0.004961844162257062,201.5379700165989,1.0,5,1.0
+bedrooms=<=1.0 AND property_type=Private room in rental unit AND reviews_per_month=<=0.15,3,-0.17091350623647994,0.004965576077441124,201.38650267449393,1.0,5,1.0
+host_is_superhost=f AND neighbourhood_group_cleansed=Manhattan AND price=(100.0-200.0],3,-0.15333556277165972,0.005006624486506908,199.73537114577852,1.0,5,1.0
+first_review_year=<=2.0 AND instant_bookable=f AND number_of_reviews=<=1.0,3,-0.12319132522052367,0.005033598409241718,198.6650341759473,1.0,5,1.0
+instant_bookable=f AND last_review_year=<=2.0 AND number_of_reviews=<=1.0,3,-0.12319132522052367,0.005033598409241718,198.6650341759473,1.0,5,1.0
+host_response_rate=>99.0 AND host_response_time=within a day,2,0.08684338088288523,0.005048269060955267,198.08769856073664,1.0,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f AND number_of_reviews_ltm=<=1.0,3,-0.2753187762009146,0.005080562328922247,196.82860582327163,1.0,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND neighbourhood_group_cleansed=Manhattan,3,-0.165295152447122,0.0050880472475765045,196.5390554256963,1.0,5,1.0
+#amenities=(16.0-32.0] AND host_since_year=<=6.0 AND number_of_reviews=>12.0,3,-0.04520432885539094,0.005105939943160937,195.85032552907967,1.0,5,1.0
+first_review_year=<=2.0 AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan,3,-0.22576835603284806,0.005106810844493753,195.81692575870835,1.0,5,1.0
+first_review_year=<=2.0 AND host_response_rate=<=99.0 AND number_of_reviews_ltm=<=1.0,3,-0.23267504531406225,0.005180835681570002,193.01905357804355,1.0,5,1.0
+beds=<=1.0 AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0,3,-0.17982001766584066,0.00521390017271901,191.79500314032816,1.0,5,1.0
+host_acceptance_rate=<=78.0 AND price=>200.0,2,0.08245293248255603,0.005236239254425014,190.97675858774502,1.0,5,1.0
+host_neighbourhood=Bedford-Stuyvesant AND property_type=Private room in rental unit,2,-0.1255703604848195,0.005308298799741554,188.38427106791488,1.0,5,1.0
+number_of_reviews=<=1.0 AND reviews_per_month=(0.15-0.73],2,-0.21415380158162645,0.005314013967723371,188.18166570014114,1.0,5,1.0
+property_type=other AND shared_bathroom=1,2,-0.08965037943043708,0.005319876091814954,187.97430292381776,1.0,5,1.0
+host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews=>12.0,3,-0.06533682291004439,0.005340837872375597,187.23653926517738,1.0,5,1.0
+host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0 AND property_type=Private room in rental unit,3,-0.16844314168314423,0.005374224917448923,186.07334366546897,1.0,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND price=<=100.0,3,-0.22957316216582768,0.005391804202501611,185.4666754286134,1.0,5,1.0
+number_of_reviews_l30d=0 AND property_type=Private room in townhouse,2,-0.0641553775081034,0.005401116371521488,185.14690875255133,1.0,5,1.0
+#amenities=(16.0-32.0] AND host_response_time=within an hour AND neighbourhood_group_cleansed=Manhattan,3,-0.1352347086531891,0.005431827317875981,184.10010876248404,1.0,5,1.0
+first_review_year=<=2.0 AND neighbourhood_group_cleansed=Brooklyn AND number_of_reviews_ltm=<=1.0,3,-0.04221128466873658,0.005438431905073307,183.87653232674256,1.0,5,1.0
+instant_bookable=t AND property_type=other,2,-0.19177279918941714,0.005459067161088125,183.18147963592293,1.0,5,1.0
+#amenities=<=16.0 AND bedrooms=<=1.0 AND property_type=Private room in rental unit,3,-0.2666811902096713,0.005463081781457796,183.04686622010536,1.0,5,1.0
+host_since_year=<=6.0 AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan,3,-0.21287606441148643,0.005486168446419737,182.2765760414444,1.0,5,1.0
+instant_bookable=t AND number_of_reviews_l30d=>1,2,-0.029883816851322464,0.005494316564722046,182.00625832534084,1.0,5,1.0
+#amenities=<=16.0 AND host_since_year=<=6.0 AND last_review_year=<=2.0,3,-0.2909411780484916,0.005514049836916743,181.35490784014453,1.0,5,1.0
+first_review_year=>6.0 AND host_response_rate=<=99.0,2,-0.04107850547333136,0.0056024109985079226,178.49458032734972,1.0,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND property_type=Private room in rental unit,3,-0.20194231469639323,0.005665635595831008,176.50270355118468,1.0,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0 AND host_since_year=<=6.0,3,-0.15433424410501217,0.0056904478447813624,175.7330929440092,1.0,5,1.0
+bathrooms=>1.0 AND property_type=Private room in rental unit,2,-0.16490537513657078,0.005695121916020172,175.58886618160642,1.0,5,1.0
+host_acceptance_rate=>98.0 AND host_is_superhost=f AND neighbourhood_group_cleansed=Manhattan,3,-0.17536082653854645,0.005717656169630391,174.89684065151533,1.0,5,1.0
+instant_bookable=t AND last_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0,3,-0.19575711648835092,0.005719104223173868,174.8525574945793,1.0,5,1.0
+neighbourhood_group_cleansed=Manhattan AND property_type=other,2,-0.10250150712460648,0.005755152325492733,173.7573470593385,1.0,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND price=<=100.0,3,-0.22077250613481691,0.0057988547980588724,172.44784269037797,1.0,5,1.0
+#amenities=<=16.0 AND price=(100.0-200.0],2,-0.16799234622063786,0.005812027143455918,172.05700787649542,1.0,5,1.0
+#amenities=<=16.0 AND host_acceptance_rate=>98.0,2,-0.2016787654308585,0.005815776343246877,171.94608956397937,1.0,5,1.0
+first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f,3,-0.22833309673717483,0.005820001642769017,171.82125734318936,1.0,5,1.0
+#amenities=(16.0-32.0] AND bathrooms=>1.0,2,-0.07133437554409827,0.005889473965772926,169.79445122120705,1.0,5,1.0
+#amenities=>32.0 AND host_is_superhost=f AND host_response_time=within an hour,3,-0.046811362203291296,0.005924576221280394,168.78844370473544,1.0,5,1.0
+#amenities=<=16.0 AND host_response_time=within a few hours,2,-0.2603198947691485,0.005950734690548557,168.04647694817947,1.0,5,1.0
+first_review_year=<=2.0 AND host_response_time=within an hour AND number_of_reviews_ltm=<=1.0,3,-0.1551946401030957,0.005990641622800977,166.92702768162607,1.0,5,1.0
+#amenities=(16.0-32.0] AND property_type=other,2,-0.10005831444044766,0.006015129690087565,166.2474545890369,1.0,5,1.0
+host_is_superhost=f AND instant_bookable=t AND number_of_reviews=>12.0,3,-0.10275973561050922,0.006022373286471429,166.04749530328604,1.0,5,1.0
+first_review_year=<=2.0 AND property_type=other,2,-0.09416004604218209,0.006038848467023966,165.59448468704744,1.0,5,1.0
+first_review_year=<=2.0 AND host_acceptance_rate=(78.0-98.0] AND number_of_reviews_l30d=0,3,-0.13405550379012343,0.006046594330249432,165.38235333521183,1.0,5,1.0
+host_is_superhost=f AND host_response_rate=<=99.0 AND host_since_year=<=6.0,3,-0.2640190160090681,0.006164727496902163,162.2131717099434,1.0,5,1.0
+instant_bookable=f AND number_of_reviews_l30d=>1,2,0.12576143043312538,0.00617232644490528,162.0134658991365,1.0,5,1.0
+host_response_time=within a few hours AND reviews_per_month=<=0.15,2,-0.11050458995200163,0.006246889752778801,160.0796619718109,1.0,5,1.0
+bathrooms=>1.0 AND shared_bathroom=1,2,-0.08130234427602989,0.006254751898305425,159.87844382299576,1.0,5,1.0
+first_review_year=<=2.0 AND instant_bookable=t AND number_of_reviews_l30d=0,3,-0.20321962990677367,0.006400290406729266,156.24291031366326,1.0,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND number_of_reviews=<=1.0,3,-0.25674384707981357,0.006421995274776678,155.71484518645565,1.0,5,1.0
+host_is_superhost=f AND last_review_year=<=2.0 AND number_of_reviews=<=1.0,3,-0.25674384707981357,0.006421995274776678,155.71484518645565,1.0,5,1.0
+first_review_year=<=2.0 AND neighbourhood_group_cleansed=Manhattan AND number_of_reviews_ltm=<=1.0,3,-0.16374127431980234,0.006457209870221705,154.86564942106574,1.0,5,1.0
+host_acceptance_rate=<=78.0 AND number_of_reviews=<=1.0,2,-0.20186443830137168,0.006567502397369003,152.26488541528488,1.0,5,1.0
+host_is_superhost=f AND host_response_time=within an hour AND instant_bookable=t,3,-0.22301403637608352,0.0065755114598461395,152.07942471191419,1.0,5,1.0
+#amenities=<=16.0 AND host_acceptance_rate=(78.0-98.0],2,-0.21173605114008698,0.006579525122421428,151.9866527437128,1.0,5,1.0
+bedrooms=<=1.0 AND host_neighbourhood=Bedford-Stuyvesant,2,-0.06573392771606912,0.006606416139718144,151.3680002668836,1.0,5,1.0
+last_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0 AND property_type=Private room in rental unit,3,-0.1105656024613424,0.006638993843333299,150.6252338227687,1.0,5,1.0
+host_since_year=<=6.0 AND property_type=other,2,-0.12260334490485647,0.00670234848398121,149.20143325731667,1.0,5,1.0
+host_since_year=>9.0 AND price=>200.0,2,0.11295788271981877,0.006851669360790116,145.94983314908276,1.0,5,1.0
+beds=<=1.0 AND first_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0,3,-0.15269140005962,0.006877275945315061,145.40640915844304,1.0,5,1.0
+instant_bookable=t AND number_of_reviews=<=1.0,2,-0.32938663722154526,0.00688613836803066,145.21927189882857,1.0,5,1.0
+number_of_reviews=<=1.0 AND price=<=100.0,2,-0.2877380792729012,0.006941141581724727,144.0685207506632,1.0,5,1.0
+host_neighbourhood=Bedford-Stuyvesant AND room_type=Private room,2,-0.07620542552904652,0.007087040990076093,141.10261269834464,1.0,5,1.0
+bedrooms=<=1.0 AND reviews_per_month=<=0.15 AND room_type=Private room,3,-0.15876926304574468,0.007095883314691825,140.92678186090353,1.0,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND neighbourhood_group_cleansed=Brooklyn,3,-0.0627491112979186,0.007220931764938076,138.48628301067674,1.0,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND instant_bookable=t,3,-0.24737834920366897,0.007297461814651912,137.03394761068714,1.0,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND host_response_rate=<=99.0,3,-0.23006226009276975,0.007342541311495235,136.19262835258874,1.0,5,1.0
+first_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0 AND room_type=Private room,3,-0.1595720273987249,0.007357212059932949,135.9210515958831,1.0,5,1.0
+host_is_superhost=f AND host_response_rate=>99.0 AND neighbourhood_group_cleansed=Manhattan,3,-0.13755944150981136,0.007393145899745272,135.2604173596053,1.0,5,1.0
+bathrooms=>1.0 AND price=<=100.0,2,-0.13778031466245544,0.007422417550054615,134.7269933625119,1.0,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND instant_bookable=t,3,-0.23780538104378124,0.007544901508272479,132.53983486776693,1.0,5,1.0
+accommodates=>3.0 AND number_of_reviews=<=1.0,2,-0.05731585222430713,0.007654052218403032,130.64974884749915,1.0,5,1.0
+host_response_rate=<=99.0 AND price=>200.0,2,-0.045098870847466443,0.007683220130337435,130.15376144846726,1.0,5,1.0
+host_acceptance_rate=(78.0-98.0] AND number_of_reviews=<=1.0,2,-0.2922968292213417,0.007690366580865974,130.03281306356075,1.0,5,1.0
+host_is_superhost=f AND instant_bookable=t AND neighbourhood_group_cleansed=Manhattan,3,-0.22207765854335015,0.007720991283411258,129.51704817340294,1.0,5,1.0
+#amenities=<=16.0 AND bedrooms=<=1.0 AND room_type=Private room,3,-0.22597817119800556,0.007829069120147589,127.72910606020407,1.0,5,1.0
+bedrooms=<=1.0 AND number_of_reviews_ltm=<=1.0 AND property_type=Private room in rental unit,3,-0.1288589209853841,0.007989025952892264,125.17170502343535,1.0,5,1.0
+host_is_superhost=f AND host_response_time=within an hour AND neighbourhood_group_cleansed=Manhattan,3,-0.18976627023433057,0.00815667804322048,122.59892994442289,1.0,5,1.0
+price=(100.0-200.0] AND reviews_per_month=<=0.15,2,-0.11881586074901396,0.008196164703147775,122.00828512095973,1.0,5,1.0
+neighbourhood_group_cleansed=Brooklyn AND price=>200.0,2,0.10461135958533063,0.00827822403385205,120.79885684546721,1.0,5,1.0
+bedrooms=>1.0 AND instant_bookable=t,2,-0.03182189437989802,0.008300164655211599,120.47953764051042,1.0,5,1.0
+bathrooms=>1.0 AND room_type=Entire home/apt,2,0.07478674916140449,0.008379663744459804,119.33653073623006,1.0,5,1.0
+host_response_rate=<=99.0 AND number_of_reviews=<=1.0,2,-0.2849607219744401,0.008413002642170238,118.86362604802864,1.0,5,1.0
+accommodates=>3.0 AND bathrooms=>1.0,2,0.06162696823588121,0.008455593399204545,118.26491090431033,1.0,5,1.0
+host_acceptance_rate=(78.0-98.0] AND instant_bookable=t,2,-0.21625489326015845,0.008532128506126425,117.20404812022676,1.0,5,1.0
+first_review_year=<=2.0 AND host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0,3,-0.18247035071840045,0.008613389272075368,116.09831721434009,1.0,5,1.0
+number_of_reviews_ltm=<=1.0 AND property_type=other,2,-0.10497413400588052,0.008625091592383234,115.94079776301668,1.0,5,1.0
+host_is_superhost=f AND last_review_year=<=2.0 AND property_type=Private room in rental unit,3,-0.13183768489891623,0.008696799614508973,114.98482710026896,1.0,5,1.0
+#amenities=<=16.0 AND host_response_rate=>99.0,2,-0.1651521095342492,0.008789476044192075,113.77242454182257,1.0,5,1.0
+price=<=100.0 AND reviews_per_month=<=0.15,2,-0.15665072193017693,0.008945548220392273,111.78744727130304,1.0,5,1.0
+host_acceptance_rate=(78.0-98.0] AND reviews_per_month=<=0.15,2,-0.23132455958682385,0.008991266681755893,111.21903458042146,1.0,5,1.0
+host_is_superhost=f AND host_response_time=within an hour AND instant_bookable=f,3,-0.07801505052706936,0.009035435948778738,110.67534601196124,1.0,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND number_of_reviews=>12.0,3,-0.07754675309470382,0.009120908538477569,109.63820060045428,1.0,5,1.0
+accommodates=<=2.0 AND bathrooms=>1.0,2,-0.0769219508040937,0.00922976185655025,108.3451572794711,1.0,5,1.0
+bathrooms=>1.0 AND bedrooms=<=1.0,2,-0.0796700378211046,0.009232012867252986,108.31873984351942,1.0,5,1.0
+host_acceptance_rate=<=78.0 AND property_type=Private room in rental unit,2,-0.10067886538709292,0.009437523924725839,105.959996284624,1.0,5,1.0
+host_response_rate=<=99.0 AND host_since_year=>9.0,2,-0.02934638664268796,0.009540422674539988,104.81715895760532,1.0,5,1.0
+#amenities=<=16.0 AND host_response_time=within an hour,2,-0.20706598513233487,0.009617474348728394,103.97740235535105,1.0,5,1.0
+#amenities=<=16.0 AND host_acceptance_rate=<=78.0,2,-0.22824020246745302,0.009701317010332378,103.07878805887397,1.0,5,1.0
+bedrooms=<=1.0 AND host_is_superhost=f AND property_type=Private room in rental unit,3,-0.1483747657842498,0.009754912866151818,102.51244821159398,1.0,5,1.0
+#amenities=(16.0-32.0] AND number_of_reviews=<=1.0,2,-0.17848544286758194,0.009762363489037145,102.4342108468888,1.0,5,1.0
+host_response_rate=<=99.0 AND instant_bookable=t,2,-0.233803052930468,0.009986849391959356,100.13167924662238,1.0,5,1.0
+host_is_superhost=f AND instant_bookable=t AND last_review_year=<=2.0,3,-0.20853218333499246,0.010029767806686261,99.70320542548934,1.0,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND neighbourhood_group_cleansed=Manhattan,3,-0.1886127049808337,0.01013622062660556,98.6561004182564,1.0,5,1.0
+#amenities=<=16.0 AND instant_bookable=t,2,-0.1693557931745513,0.010151667880458463,98.50598066993092,1.0,5,1.0
+#amenities=<=16.0 AND price=<=100.0,2,-0.25978089046916786,0.010229241198409872,97.75896184317652,1.0,5,1.0
+first_review_year=(2.0-6.0] AND host_response_rate=<=99.0,2,-0.04691477435035463,0.010338362965391286,96.72711273028438,1.0,5,1.0
+host_response_rate=<=99.0 AND host_since_year=(6.0-9.0],2,-0.047273115652539666,0.010350612744337202,96.61263779258846,1.0,5,1.0
+host_response_time=within an hour AND number_of_reviews=<=1.0,2,-0.2153980806962501,0.010659227209626965,93.81543148802027,1.0,5,1.0
+#amenities=(16.0-32.0] AND price=>200.0,2,-0.06742245074159925,0.010999183500401785,90.91583934057209,1.0,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan,3,-0.19747708145487586,0.011102203910976584,90.0722062050504,1.0,5,1.0
+host_is_superhost=f AND property_type=other,2,-0.10794357094639917,0.011141236191803886,89.75664663995327,1.0,5,1.0
+beds=<=1.0 AND number_of_reviews=<=1.0,2,-0.23200142460274176,0.011157385914621877,89.62672866674701,1.0,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f AND room_type=Entire home/apt,3,-0.07257085785549577,0.011676493380328303,85.64215020964483,1.0,5,1.0
+host_acceptance_rate=<=78.0 AND reviews_per_month=<=0.15,2,-0.08084030261970643,0.011873074645882435,84.22418201057958,1.0,5,1.0
+first_review_year=(2.0-6.0] AND instant_bookable=t,2,-0.023903843237440547,0.012026251002985558,83.15143262449342,1.0,5,1.0
+#amenities=<=16.0 AND host_response_rate=<=99.0,2,-0.25977194424499306,0.012087502914429074,82.73007312422499,1.0,5,1.0
+host_response_time=within an hour AND reviews_per_month=<=0.15,2,-0.13087213632594175,0.012340636095270106,81.03310009953846,1.0,5,1.0
+bathrooms=<=1.0 AND number_of_reviews=<=1.0,2,-0.2240890337015058,0.012645129578482848,79.08183097637969,1.0,5,1.0
+host_since_year=<=6.0 AND number_of_reviews=<=1.0,2,-0.25518457706671605,0.012850367275861564,77.81878747375757,1.0,5,1.0
+property_type=Entire condo,1,0.11174250929983298,0.012917529353983447,77.41418444631788,1.0,5,1.0
+host_response_rate=<=99.0 AND reviews_per_month=<=0.15,2,-0.1705696112042583,0.013319648760202337,75.07705480852403,1.0,5,1.0
+instant_bookable=t AND reviews_per_month=(0.15-0.73],2,-0.1483679064312815,0.01348664490483515,74.14742562410656,1.0,5,1.0
+property_type=Room in hotel,1,-0.2059695008385951,0.013651666511059236,73.25113012319034,1.0,5,1.0
+number_of_reviews=<=1.0 AND property_type=Private room in rental unit,2,-0.17654099842313808,0.013656078539938466,73.2274640245666,1.0,5,1.0
+host_response_rate=<=99.0 AND number_of_reviews=>12.0,2,-0.02594171473165563,0.013711966235983503,72.92900104842434,1.0,5,1.0
+#amenities=(16.0-32.0] AND host_acceptance_rate=(78.0-98.0],2,-0.09737433175646792,0.01377837814638536,72.57748258726238,1.0,5,1.0
+#amenities=<=16.0 AND beds=<=1.0,2,-0.20784394121741734,0.014372521568301763,69.57721338233891,1.0,5,1.0
+host_response_time=a few days or more,1,-0.08962152276770219,0.015321126362834286,65.26935267799776,1.0,5,1.0
+beds=<=1.0 AND reviews_per_month=<=0.15,2,-0.13490845997488954,0.01560025433111711,64.10151903775991,1.0,5,1.0
+host_response_rate=<=99.0 AND number_of_reviews_ltm=>1.0,2,-0.04537652605130038,0.01565697618845082,63.86929302080934,1.0,5,1.0
+#amenities=<=16.0 AND bathrooms=<=1.0,2,-0.19572276170816139,0.01619362555254803,61.752693784045924,1.0,5,1.0
+#amenities=<=16.0 AND reviews_per_month=(0.15-0.73],2,-0.1402199828374151,0.016271644786702323,61.45660215107633,1.0,5,1.0
+host_acceptance_rate=(78.0-98.0] AND number_of_reviews_ltm=<=1.0,2,-0.1687938207641979,0.01637461707709163,61.070130390958404,1.0,5,1.0
+host_acceptance_rate=(78.0-98.0] AND neighbourhood_group_cleansed=Manhattan,2,-0.11584322377967382,0.0167814268933558,59.58968843084051,1.0,5,1.0
+number_of_reviews=<=1.0 AND room_type=Entire home/apt,2,-0.048572183883691444,0.01679417988239025,59.544437835190905,1.0,5,1.0
+instant_bookable=f AND price=>200.0,2,0.08146074263415937,0.017922125811697647,55.79695235412905,1.0,5,1.0
+first_review_year=<=2.0 AND property_type=Private room in rental unit,2,-0.09962817096153831,0.018138972879313854,55.12991317939647,1.0,5,1.0
+host_since_year=<=6.0 AND price=<=100.0,2,-0.14048720653601787,0.018158120480673962,55.07177910094381,1.0,5,1.0
+first_review_year=<=2.0 AND reviews_per_month=<=0.15,2,-0.14860977082456994,0.01819666468345131,54.95512597478566,1.0,5,1.0
+first_review_year=<=2.0 AND number_of_reviews=<=1.0,2,-0.19462157900371846,0.018435314970015902,54.243716563912734,1.0,5,1.0
+last_review_year=<=2.0 AND number_of_reviews=<=1.0,2,-0.19462157900371846,0.018435314970015902,54.243716563912734,1.0,5,1.0
+#amenities=<=16.0 AND first_review_year=<=2.0,2,-0.2325188124722244,0.018445130580756572,54.2148506686789,1.0,5,1.0
+#amenities=<=16.0 AND host_since_year=<=6.0,2,-0.23814622718130884,0.018804841397350003,53.177794955554425,1.0,5,1.0
+host_since_year=<=6.0 AND reviews_per_month=<=0.15,2,-0.1393988344250756,0.018822110926727417,53.129003643262934,1.0,5,1.0
+bathrooms=<=1.0 AND reviews_per_month=<=0.15,2,-0.12853322251907784,0.01907651771817432,52.42046870259207,1.0,5,1.0
+host_since_year=<=6.0 AND property_type=Private room in rental unit,2,-0.11577387119228266,0.019140279899607333,52.24583993782218,1.0,5,1.0
+host_response_rate=<=99.0 AND host_since_year=<=6.0,2,-0.19219325608995952,0.01924464106626956,51.96251759419502,1.0,5,1.0
+instant_bookable=t AND number_of_reviews=>12.0,2,-0.026414735796873146,0.019647439848136723,50.89721651927264,1.0,5,1.0
+first_review_year=<=2.0 AND price=<=100.0,2,-0.11430096449608573,0.020143918263221337,49.6427749027256,1.0,5,1.0
+bedrooms=<=1.0 AND number_of_reviews=<=1.0,2,-0.16223184056210638,0.020445031288582584,48.911639502280664,1.0,5,1.0
+number_of_reviews_ltm=<=1.0 AND price=<=100.0,2,-0.12125311213358003,0.021357996266066652,46.82087156222557,1.0,5,1.0
+instant_bookable=t AND neighbourhood_group_cleansed=Manhattan,2,-0.1551315503237305,0.022341661588026484,44.75942830214239,1.0,5,1.0
+host_neighbourhood=Williamsburg,1,0.07762566824352657,0.02259964937341695,44.24847410138404,1.0,5,1.0
+host_acceptance_rate=(78.0-98.0] AND host_is_superhost=f,2,-0.17127605526216438,0.0236345279957888,42.31097825089547,1.0,5,1.0
+first_review_year=<=2.0 AND instant_bookable=t,2,-0.14904783726777904,0.02368072343330032,42.22843963431368,1.0,5,1.0
+#amenities=(16.0-32.0] AND first_review_year=<=2.0,2,-0.09259248575191936,0.023706995236366456,42.18164259239413,1.0,5,1.0
+host_since_year=<=6.0 AND instant_bookable=t,2,-0.15177501252476855,0.024046450024830378,41.58618003769369,1.0,5,1.0
+#amenities=(16.0-32.0] AND host_response_time=within an hour,2,-0.06893662333977613,0.024374693082298192,41.026157606318215,1.0,5,1.0
+#amenities=<=16.0 AND last_review_year=<=2.0,2,-0.1976334308083354,0.024754868341289173,40.396094465672384,1.0,5,1.0
+host_response_time=within an hour AND number_of_reviews_ltm=<=1.0,2,-0.09413164169799693,0.026629782573144117,37.5519400976443,1.0,5,1.0
+last_review_year=<=2.0 AND reviews_per_month=<=0.15,2,-0.0943027252589097,0.02684969288796142,37.244373862032866,1.0,5,1.0
+host_is_superhost=f AND price=<=100.0,2,-0.13369275877297238,0.02789487152091988,35.84888352147619,1.0,5,1.0
+number_of_reviews_l30d=>1,1,0.0633816148059152,0.029493617048082503,33.90564129078275,1.0,5,1.0
+host_since_year=<=6.0 AND number_of_reviews_ltm=>1.0,2,-0.012588513043024996,0.030870778555949746,32.39309297585789,1.0,5,1.0
+host_since_year=<=6.0 AND neighbourhood_group_cleansed=Manhattan,2,-0.12290817986638469,0.031930723659979496,31.31779945386437,1.0,5,1.0
+first_review_year=<=2.0 AND neighbourhood_group_cleansed=Manhattan,2,-0.1028309050173224,0.03208739459958829,31.164886164139702,1.0,5,1.0
+host_is_superhost=f AND host_response_rate=<=99.0,2,-0.16258371643996306,0.03225541433203513,31.002547036167794,1.0,5,1.0
+beds=<=1.0 AND number_of_reviews_ltm=<=1.0,2,-0.08368651320397635,0.03303418674411455,30.271670004958196,1.0,5,1.0
+#amenities=<=16.0 AND room_type=Entire home/apt,2,-0.030080503058530716,0.0333545928624908,29.980878619104917,1.0,5,1.0
+host_is_superhost=f AND instant_bookable=t,2,-0.1565617140540274,0.034305346023258444,29.149975613772177,1.0,5,1.0
+first_review_year=<=2.0 AND number_of_reviews_ltm=<=1.0,2,-0.10172126419116978,0.03999238298638523,25.00476154022715,1.0,5,1.0
+host_is_superhost=f AND host_response_time=within an hour,2,-0.1327279260194807,0.04157739943460972,24.051528320638145,1.0,5,1.0
+host_since_year=<=6.0 AND number_of_reviews_ltm=<=1.0,2,-0.11608759340521502,0.04230120805784235,23.6399867973654,1.0,5,1.0
+beds=<=1.0 AND host_is_superhost=f,2,-0.09845126919811786,0.045567723030649016,21.94535810638149,1.0,5,1.0
+first_review_year=<=2.0 AND host_is_superhost=f,2,-0.12511484060163358,0.05772728898087044,17.32282976828131,1.0,5,1.0
+host_is_superhost=f AND host_since_year=<=6.0,2,-0.14078706849127354,0.058888859175278155,16.98114064365854,1.0,5,1.0
+number_of_reviews=<=1.0,1,-0.10837579374477535,0.0793715718479505,12.598969337732997,1.0,5,1.0
+host_is_superhost=t,1,0.13724745949759942,0.08163593328548577,12.249507781125498,1.0,5,1.0
+price=<=100.0,1,-0.054690921453021346,0.09379013873956196,10.662101724540753,1.0,5,1.0
+host_response_rate=<=99.0,1,-0.10564787736980374,0.09665714729073194,10.345846406910107,1.0,5,1.0
+instant_bookable=t,1,-0.090993163682902,0.09713759822173415,10.294674959095849,1.0,5,1.0
+#amenities=>32.0,1,0.07229727514219952,0.1499993152309987,6.6666971009834395,1.0,5,1.0
+host_since_year=>9.0,1,0.05377115779247532,0.15208502538936441,6.575269310307337,1.0,5,1.0
+#amenities=<=16.0,1,-0.08393950655695193,0.1552260515638832,6.4422175912169655,1.0,5,1.0
+host_since_year=<=6.0,1,-0.06305885110728404,0.1703372976781527,5.870704852260076,1.0,5,1.0

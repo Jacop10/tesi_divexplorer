@@ -1,0 +1,2 @@
+dataset,attributi,min_support,eps,m,K,T_min,campioni_medi,recall_prevista_pct,recall_vera_pct,p_min,campioni_piu_difficile_95,campioni_tutti_95
+airbnb,24,0.02,0.05,10,2000,923,14606.6,99.3686796752002,99.21993499458289,6.258563992751602e-05,47866.128348667815,66230

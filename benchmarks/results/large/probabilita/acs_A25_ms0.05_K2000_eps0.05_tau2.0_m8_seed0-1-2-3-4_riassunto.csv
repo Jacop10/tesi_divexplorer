@@ -1,0 +1,2 @@
+dataset,attributi,min_support,eps,m,K,T_min,campioni_medi,recall_prevista_pct,recall_vera_pct,p_min,campioni_piu_difficile_95,campioni_tutti_95
+acs_A25,25,0.05,0.05,8,2000,2673,42324.2,97.54884559667326,97.65806210250655,1.2550361299512393e-06,2386968.950185029,3716768
