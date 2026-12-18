@@ -1,0 +1,5 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+acs_A30,DivExplorer,DivExplorer,134.21385391700096,134.21385391700096,10.086318969726562,9323197.0,2798,2798,100.0,100.0,0,"risultato salvato, non rilanciato"
+acs_A30,Random rows,DivExplorer,39.90346387499994,35.91507762499896,0.2846832275390625,,2784,2798,99.49964260185847,90.0,0,"campioni=19765, frequenti=None, importanti_trovati=2784, fermato_da=pazienza, evaluation=matrix, output=important, riga=tasso, attributi=uniforme"
+census_kdd_A30,DivExplorer,DivExplorer,88.88081474999854,88.88081474999854,10.26593017578125,7938228.0,124,124,100.0,100.0,0,"risultato salvato, non rilanciato"
+census_kdd_A30,Random rows,DivExplorer,10.901130124999327,2.6664467499995226,0.5458984375,,124,124,100.0,100.0,0,"campioni=2432, frequenti=None, importanti_trovati=124, fermato_da=pazienza, evaluation=matrix, output=important, riga=tasso, attributi=uniforme"

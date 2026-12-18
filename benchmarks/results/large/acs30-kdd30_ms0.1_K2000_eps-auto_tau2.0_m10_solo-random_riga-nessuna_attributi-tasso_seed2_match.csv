@@ -1,0 +1,5 @@
+dataset,riferimento,trovati_da,sottogruppi,percentuale
+acs_A30,DivExplorer,nessuno,66,2.3588277340957826
+acs_A30,DivExplorer,solo random,2732,97.64117226590422
+census_kdd_A30,DivExplorer,nessuno,0,0.0
+census_kdd_A30,DivExplorer,solo random,124,100.0

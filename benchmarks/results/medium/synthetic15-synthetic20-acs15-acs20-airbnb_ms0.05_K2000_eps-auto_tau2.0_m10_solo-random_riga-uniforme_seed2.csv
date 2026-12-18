@@ -1,0 +1,11 @@
+dataset,algoritmo,tempo_s,t_ultimo_s,frequenti,frequenti_su,importanti,importanti_su,recall_%,top10_%,falsi,max_diff_div,note
+synthetic_A15,DivExplorer,8.73342191599977,8.73342191599977,12323.0,12323,113,113,100.0,100.0,0,0.0,
+synthetic_A15,Random rows,2.7698713750000934,0.5855636669998603,,12323,113,113,100.0,100.0,0,0.0,"campioni=2474, frequenti=None, importanti_trovati=113, fermato_da=pazienza, evaluation=matrix, output=important, riga=uniforme"
+synthetic_A20,DivExplorer,57.336497834000056,57.336497834000056,45489.0,45489,115,115,100.0,100.0,0,0.0,
+synthetic_A20,Random rows,3.2458966249996593,1.1010402919996523,,45489,115,115,100.0,100.0,0,0.0,"campioni=2955, frequenti=None, importanti_trovati=115, fermato_da=pazienza, evaluation=matrix, output=important, riga=uniforme"
+acs_A15,DivExplorer,2.5657370419999097,2.5657370419999097,21023.0,21023,258,258,100.0,100.0,0,0.0,
+acs_A15,Random rows,4.460060166999938,0.8090105000001131,,21023,258,258,100.0,100.0,0,0.0,"campioni=2378, frequenti=None, importanti_trovati=258, fermato_da=pazienza, evaluation=matrix, output=important, riga=uniforme"
+acs_A20,DivExplorer,8.98396641699992,8.98396641699992,299205.0,299205,975,975,100.0,100.0,0,0.0,
+acs_A20,Random rows,13.954383042000245,10.22517925000011,,299205,975,975,100.0,100.0,0,0.0,"campioni=7384, frequenti=None, importanti_trovati=975, fermato_da=pazienza, evaluation=matrix, output=important, riga=uniforme"
+airbnb,DivExplorer,14.317827416,14.317827416,191986.0,191986,20420,20420,100.0,100.0,0,0.0,
+airbnb,Random rows,48.543443500000194,46.99357066700031,,191986,20283,20420,99.32908912830558,100.0,0,7.37188088351104e-14,"campioni=63130, frequenti=None, importanti_trovati=20283, fermato_da=pazienza, evaluation=matrix, output=important, riga=uniforme"

@@ -1,0 +1,3 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+airbnb2_A20,DivExplorer,DivExplorer,23.734996249997494,23.734996249997494,1.6171112060546875,868150.0,737,737,100.0,100.0,0,"risultato salvato, non rilanciato"
+airbnb2_A20,Random rows,DivExplorer,5.45787349999955,4.365713790999507,0.0951995849609375,,735,737,99.72862957937585,90.0,0,"campioni=9933, frequenti=None, importanti_trovati=735, fermato_da=pazienza, evaluation=matrix, output=important, riga=uniforme"

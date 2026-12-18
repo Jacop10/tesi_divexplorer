@@ -1,0 +1,9 @@
+dataset,algoritmo,tempo_s,t_ultimo_s,frequenti,frequenti_su,importanti,importanti_su,recall_%,top10_%,falsi,max_diff_div,note
+compas_fpr,DivExplorer,0.04508754200014664,0.04508754200014664,315.0,315,10,10,100.0,100.0,0,0.0,
+compas_fpr,Random rows,0.3251845409999987,0.0074440829998820846,,315,10,10,100.0,100.0,0,0.0,"campioni=2021, frequenti=None, importanti_trovati=10, fermato_da=pazienza, evaluation=matrix, output=important, riga=uniforme"
+compas_fnr,DivExplorer,0.04566833300032158,0.04566833300032158,315.0,315,36,36,100.0,100.0,0,0.0,
+compas_fnr,Random rows,0.3275751669998499,0.007630209000126342,,315,36,36,100.0,100.0,0,0.0,"campioni=2025, frequenti=None, importanti_trovati=36, fermato_da=pazienza, evaluation=matrix, output=important, riga=uniforme"
+census,DivExplorer,0.5175504170001659,0.5175504170001659,44.0,44,33,33,100.0,100.0,0,0.0,
+census,Random rows,4.072283541000161,0.2698443750000479,,44,33,33,100.0,100.0,0,0.0,"campioni=2095, frequenti=None, importanti_trovati=33, fermato_da=pazienza, evaluation=matrix, output=important, riga=uniforme"
+synthetic_small,DivExplorer,0.544566666999799,0.544566666999799,2084.0,2084,94,94,100.0,100.0,0,0.0,
+synthetic_small,Random rows,1.2823210000001382,0.055383625000104075,,2084,94,94,100.0,100.0,0,0.0,"campioni=2060, frequenti=None, importanti_trovati=94, fermato_da=pazienza, evaluation=matrix, output=important, riga=uniforme"

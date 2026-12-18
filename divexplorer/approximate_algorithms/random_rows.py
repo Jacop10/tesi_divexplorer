@@ -15,6 +15,38 @@ Ripeti:
      importante (t >= tau e non ridondante) azzera il contatore.
 Si ferma dopo K campioni di fila senza nuovi sottogruppi importanti.
 
+riga (scelta della riga ai passi 1-2):
+- "pesata" (default, V0): direzione a caso e riga scelta con il peso sopra
+  (prior: si parte da righe che spingono la divergenza in quella direzione);
+- "uniforme" (V1, nessun prior): niente direzione, riga scelta in modo uniforme
+  tra TUTTE le righe del dataset. Un sottogruppo viene colpito con probabilita'
+  proporzionale al suo supporto invece che ai suoi positivi/negativi;
+- "tasso" (V2a): come "pesata", ma il peso della riga si moltiplica per la media
+  dei tassi dei suoi item (prior sul tasso degli item, vedi sotto): le righe con
+  valori piu' "sospetti" vengono scelte piu' spesso;
+- "nessuna" (V3): nessuna riga. Gli m item si pescano direttamente tra tutti gli
+  item frequenti (supporto >= min_support), al massimo uno per attributo, con
+  probabilita' proporzionale al tasso (attributi="tasso"), alla sua radice
+  ("tasso-sqrt") o uniforme ("uniforme"). Con "tasso" e' la proposta originale
+  del prof. De Alfaro ("sample item i with probability proportional to P_i/N_i").
+  Gli item pescati possono non comparire mai insieme: i sottogruppi che ne
+  derivano sono semplicemente non frequenti e vengono scartati.
+
+attributi (scelta degli m attributi al passo 3):
+- "uniforme" (default, V0): m attributi a caso;
+- "tasso" (V2b): attributi scelti senza ripetizioni con probabilita' proporzionale
+  al tasso del valore che la riga ha su quell'attributo;
+- "tasso-sqrt" (V2 radice): come "tasso" ma con probabilita' proporzionale alla
+  radice del tasso, cioe' una preferenza piu' morbida per i valori "sospetti".
+
+Prior sul tasso degli item (proposto dal prof. De Alfaro, 30/11): per ogni item i,
+  direzione +: (P_i + 1) / (N_i + 2), direzione -: (N_i - P_i + 1) / (N_i + 2),
+con N_i = righe che hanno l'item e contano per l'outcome (booleano: outcome 0 o 1)
+e P_i = quelle con outcome 1 (per l'FPR, P_i / N_i e' l'FPR dell'item). Per gli
+outcome numerici: media del voto dell'item riscalato tra 0 e 1 (direzione +) e
+1 meno questa (direzione -). Lo smoothing +1/+2 evita che un item con pochi casi
+abbia tasso 0 o 1.
+
 Due scelte per tenere bassi memoria e tempo (come in random_explorer.py):
 - ogni sottogruppo frequente e' salvato come un intero (un bit per item) e le sue
   statistiche in tre array di double: circa 100 byte per sottogruppo;
@@ -68,8 +100,11 @@ def superset_sum(H, m):
 
 def random_rows(df, attributes, outcome, kind, min_support, tau=2.0, eps=0.05,
                 m=10, K=2000, max_samples=None, time_budget=None,
-                evaluation="matrix", output="all", seed=0, verbose=False):
+                evaluation="matrix", output="all", seed=0, verbose=False,
+                riga="pesata", attributi="uniforme"):
     assert evaluation in ("matrix", "zeta")
+    assert riga in ("pesata", "uniforme", "tasso", "nessuna")
+    assert attributi in ("uniforme", "tasso", "tasso-sqrt")
     assert output in ("all", "important")
     t0 = time.perf_counter()
     rng = np.random.default_rng(seed)
@@ -89,6 +124,40 @@ def random_rows(df, attributes, outcome, kind, min_support, tau=2.0, eps=0.05,
         weights = {+1: (y == 1).astype(float), -1: (y == 0).astype(float)}
     else:
         weights = {+1: y - y.min(), -1: y.max() - y}
+    # prior sul tasso degli item: rate[d][i] per ogni item i e direzione d
+    rate = None
+    if riga == "tasso" or attributi != "uniforme":
+        if kind == "bool":
+            pos, cnt = (y == 1).astype(float), ((y == 0) | (y == 1)).astype(float)
+            P = np.array([pos[mk].sum() for mk in ev.masks])
+            N = np.array([cnt[mk].sum() for mk in ev.masks])
+            rate = {+1: (P + 1) / (N + 2), -1: (N - P + 1) / (N + 2)}
+        else:
+            yn = (y - y.min()) / max(y.max() - y.min(), 1e-12)
+            mean = np.array([yn[mk].mean() if mk.any() else 0.5 for mk in ev.masks])
+            rate = {+1: mean, -1: 1 - mean}
+    if riga == "tasso":
+        valid = row_items >= 0
+        for d in (+1, -1):
+            r_items = rate[d][np.where(valid, row_items, 0)]
+            score = (r_items * valid).sum(axis=1) / np.maximum(valid.sum(axis=1), 1)
+            weights[d] = weights[d] * score
+
+    # V3: item frequenti candidati e loro pesi nelle due direzioni
+    if riga == "nessuna":
+        supp_i = np.array([mk.sum() for mk in ev.masks]) / n
+        cand = np.flatnonzero(supp_i >= min_support)
+        cand_attr = np.array(ev.item_attr)[cand]
+        cand_w = {}
+        for d in (+1, -1):
+            if attributi == "uniforme":
+                w = np.ones(len(cand))
+            else:
+                w = rate[d][cand]
+                if attributi == "tasso-sqrt":
+                    w = np.sqrt(w)
+            cand_w[d] = np.log(np.maximum(w, 1e-300))
+
     samplers = {}
     for d, w in weights.items():
         rows = np.nonzero(w > 0)[0]
@@ -113,14 +182,43 @@ def random_rows(df, attributes, outcome, kind, min_support, tau=2.0, eps=0.05,
         since_new += 1
 
         # 1-4. direzione, riga, attributi -> itemset campionato
-        d = +1 if rng.random() < 0.5 else -1
-        rows, cdf = samplers[d]
-        r = rows[min(int(np.searchsorted(cdf, rng.random(), side="right")), len(rows) - 1)]
-        avail = np.nonzero(row_items[r] >= 0)[0]
-        mm = min(m, len(avail))
-        if mm == 0:
-            continue
-        items = [int(i) for i in row_items[r, rng.choice(avail, size=mm, replace=False)]]
+        if riga == "nessuna":                          # V3: item pescati direttamente
+            d = +1 if rng.random() < 0.5 else -1
+            # estrazione pesata senza ripetizioni (Gumbel-top-k), un item per attributo
+            keys = cand_w[d] + rng.gumbel(size=len(cand))
+            items, used = [], set()
+            for j in np.argsort(-keys):
+                a = int(cand_attr[j])
+                if a not in used:
+                    used.add(a)
+                    items.append(int(cand[j]))
+                    if len(items) == m:
+                        break
+            mm = len(items)
+            if mm == 0:
+                continue
+        elif riga == "uniforme":                       # V1: nessun prior sulla riga
+            if attributi != "uniforme":                # la direzione serve ai pesi
+                d = +1 if rng.random() < 0.5 else -1
+            r = int(rng.integers(n))
+        else:                                          # V0 / V2a: riga pesata
+            d = +1 if rng.random() < 0.5 else -1
+            rows, cdf = samplers[d]
+            r = rows[min(int(np.searchsorted(cdf, rng.random(), side="right")),
+                         len(rows) - 1)]
+        if riga != "nessuna":
+            avail = np.nonzero(row_items[r] >= 0)[0]
+            mm = min(m, len(avail))
+            if mm == 0:
+                continue
+            if attributi != "uniforme":                # V2b / V2 radice: attributi pesati
+                pw = rate[d][row_items[r, avail]]
+                if attributi == "tasso-sqrt":
+                    pw = np.sqrt(pw)
+                chosen = rng.choice(avail, size=mm, replace=False, p=pw / pw.sum())
+            else:                                      # V0: attributi uniformi
+                chosen = rng.choice(avail, size=mm, replace=False)
+            items = [int(i) for i in row_items[r, chosen]]
 
         # 5. matrice compatta: codici, istogramma, statistiche di tutti i sottogruppi
         code = np.zeros(n, dtype=np.int64)
@@ -199,5 +297,6 @@ def random_rows(df, attributes, outcome, kind, min_support, tau=2.0, eps=0.05,
     info = {"tempo": time.perf_counter() - t0, "campioni": samples,
             "frequenti": n_frequent if output == "all" else None,
             "importanti_trovati": n_important,
-            "fermato_da": stopped_by, "evaluation": evaluation, "output": output}
+            "fermato_da": stopped_by, "evaluation": evaluation, "output": output,
+            "riga": riga, "attributi": attributi}
     return res, ev, info
