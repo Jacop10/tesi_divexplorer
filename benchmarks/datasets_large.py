@@ -28,6 +28,8 @@ from datasets_census_kdd import census_kdd
 from datasets_diabetes import diabetes
 from datasets_hmda import hmda
 from datasets_medium import acs, synthetic_medium
+from datasets_census1990 import census1990
+from datasets_nyc_sqf import nyc_sqf
 
 LOADERS = {
     "synthetic25": lambda: synthetic_medium(25),
@@ -57,4 +59,15 @@ LOADERS = {
     "hmda35": lambda: hmda(35),
     "hmda40": lambda: hmda(40),
     "hmda_all": lambda: hmda(None),
+    "census90_20": lambda: census1990(20),
+    "census90_30": lambda: census1990(30),
+    "census90_40": lambda: census1990(40),
+    "census90_50": lambda: census1990(50),
+    "census90_all": lambda: census1990(None),
+    "nyc_20": lambda: nyc_sqf(20),
+    "nyc_30": lambda: nyc_sqf(30),
+    "nyc_40": lambda: nyc_sqf(40),
+    "nyc_50": lambda: nyc_sqf(50),
+    "nyc_60": lambda: nyc_sqf(60),
+    "nyc_all": lambda: nyc_sqf(None),
 }

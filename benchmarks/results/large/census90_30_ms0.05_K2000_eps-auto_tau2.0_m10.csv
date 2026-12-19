@@ -1,0 +1,5 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+census1990_A30,DivExplorer,DivExplorer,194.21555491599975,194.21555491599975,6.03350830078125,12605680.0,1662,1662,100.0,100.0,0,
+census1990_A30,Random rows,DivExplorer,35.677649666000434,31.78404537500046,0.24072265625,,1650,1662,99.27797833935018,100.0,0,"campioni=16996, frequenti=None, importanti_trovati=1650, fermato_da=pazienza, evaluation=matrix, output=important, riga=pesata, attributi=uniforme"
+census1990_A30,Beam search,DivExplorer,34.85385570800008,28.908026250000148,2.013946533203125,45715.0,1594,1662,95.90854392298435,100.0,0,"passi=1044, valutazioni=1280892, frequenti=45715, riserva=36292, fermato_da=pazienza"
+census1990_A30,MCTS,DivExplorer,5.902348000000529,4.238268375000189,0.40960693359375,16713.0,804,1662,48.375451263537904,100.0,0,"iterazioni=13351, valutazioni=366842, nodi=7317, frequenti=16713, fermato_da=pazienza"

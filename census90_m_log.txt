@@ -1,0 +1,86 @@
+Dataset Census 1990 dalla cache: /Users/jacoposantolupo/Desktop/Polito/tesi/codice_tesi/divexplorer/benchmarks/data_cache/census1990_n100000_rf_seed0.pkl
+  Census 1990: 40 attributi: ['iYearsch', 'dIndustry', 'dOccup', 'dTravtime', 'dAge', 'dHour89', 'dDepart', 'dHours', 'iFertil', 'iClass', 'iRPOB', 'iRelat1', 'dAncstry1', 'iRspouse', 'iMarital', 'iRagechld', 'iYearwrk', 'dWeek89', 'iMeans', 'iRiders', 'iRlabor', 'iWorklwk', 'dAncstry2', 'iRvetserv', 'iLooking', 'iTmpabsnt', 'iSex', 'iMobility', 'iMilitary', 'iWork89', 'dYrsserv', 'iImmigr', 'iEnglish', 'dPOB', 'iSchool', 'iDisabl1', 'iCitizen', 'iLang1', 'iDisabl2', 'iWWII']
+
+=== census1990_A40: 100000 righe, 40 attributi, outcome fp (bool), min_support=0.05, tau=2.0, eps=0.05
+DivExplorer : timeout (600 s)
+Random rows : 163.4 s, 0.42 GB, nan frequenti, 1808 importanti
+Beam search : 83.8 s, 4.45 GB, 116401 frequenti, 1756 importanti
+MCTS        : 12.4 s, 0.71 GB, 41964 frequenti, 867 importanti
+(riferimento: unione dei metodi, 1823 sottogruppi importanti)
+
+Match (sull'unione):
+  solo random                       29  (1.6%)
+  solo beam                         14  (0.8%)
+  solo mcts                          0  (0.0%)
+  solo random + beam               913  (50.1%)
+  solo random + mcts                38  (2.1%)
+  solo beam + mcts                   1  (0.1%)
+  tutti                            828  (45.4%)
+Dataset Census 1990 dalla cache: /Users/jacoposantolupo/Desktop/Polito/tesi/codice_tesi/divexplorer/benchmarks/data_cache/census1990_n100000_rf_seed0.pkl
+  Census 1990: 50 attributi: ['iYearsch', 'dIndustry', 'dOccup', 'dTravtime', 'dAge', 'dHour89', 'dDepart', 'dHours', 'iFertil', 'iClass', 'iRPOB', 'iRelat1', 'dAncstry1', 'iRspouse', 'iMarital', 'iRagechld', 'iYearwrk', 'dWeek89', 'iMeans', 'iRiders', 'iRlabor', 'iWorklwk', 'dAncstry2', 'iRvetserv', 'iLooking', 'iTmpabsnt', 'iSex', 'iMobility', 'iMilitary', 'iWork89', 'dYrsserv', 'iImmigr', 'iEnglish', 'dPOB', 'iSchool', 'iDisabl1', 'iCitizen', 'iLang1', 'iDisabl2', 'iWWII', 'iPerscare', 'iMobillim', 'iVietnam', 'dHispanic', 'iAvail', 'iRemplpar', 'iKorean', 'iFeb55', 'iRrelchld', 'iRownchld']
+
+=== census1990_A50: 100000 righe, 50 attributi, outcome fp (bool), min_support=0.05, tau=2.0, eps=0.05
+DivExplorer : timeout (600 s)
+Random rows : 358.9 s, 0.46 GB, nan frequenti, 1822 importanti
+Beam search : 157.9 s, 7.87 GB, 229227 frequenti, 1794 importanti
+MCTS        : 11.1 s, 0.55 GB, 46671 frequenti, 855 importanti
+(riferimento: unione dei metodi, 1863 sottogruppi importanti)
+
+Match (sull'unione):
+  solo random                       35  (1.9%)
+  solo beam                         41  (2.2%)
+  solo mcts                          0  (0.0%)
+  solo random + beam               932  (50.0%)
+  solo random + mcts                34  (1.8%)
+  solo beam + mcts                   0  (0.0%)
+  tutti                            821  (44.1%)
+Dataset Census 1990 dalla cache: /Users/jacoposantolupo/Desktop/Polito/tesi/codice_tesi/divexplorer/benchmarks/data_cache/census1990_n100000_rf_seed0.pkl
+  Census 1990: 56 attributi: ['iYearsch', 'dIndustry', 'dOccup', 'dTravtime', 'dAge', 'dHour89', 'dDepart', 'dHours', 'iFertil', 'iClass', 'iRPOB', 'iRelat1', 'dAncstry1', 'iRspouse', 'iMarital', 'iRagechld', 'iYearwrk', 'dWeek89', 'iMeans', 'iRiders', 'iRlabor', 'iWorklwk', 'dAncstry2', 'iRvetserv', 'iLooking', 'iTmpabsnt', 'iSex', 'iMobility', 'iMilitary', 'iWork89', 'dYrsserv', 'iImmigr', 'iEnglish', 'dPOB', 'iSchool', 'iDisabl1', 'iCitizen', 'iLang1', 'iDisabl2', 'iWWII', 'iPerscare', 'iMobillim', 'iVietnam', 'dHispanic', 'iAvail', 'iRemplpar', 'iKorean', 'iFeb55', 'iRrelchld', 'iRownchld', 'iSept80', 'iRelat2', 'iSubfam1', 'iSubfam2', 'iMay75880', 'iOthrserv']
+
+=== census1990_Aall: 100000 righe, 56 attributi, outcome fp (bool), min_support=0.05, tau=2.0, eps=0.05
+DivExplorer : timeout (600 s)
+Random rows : timeout (600 s)
+Beam search : 225.4 s, 10.30 GB, 333874 frequenti, 1842 importanti
+MCTS        : 25.6 s, 0.89 GB, 86755 frequenti, 947 importanti
+(riferimento: unione dei metodi, 1875 sottogruppi importanti)
+
+Match (sull'unione):
+  solo beam                        928  (49.5%)
+  solo mcts                         33  (1.8%)
+  tutti                            914  (48.7%)
+
+        dataset   algoritmo riferimento  tempo_s  t_ultimo_s  mem_GB  frequenti  importanti  importanti_su  recall_%  top10_%  falsi
+ census1990_A40 DivExplorer      unione      NaN         NaN     NaN        NaN         NaN            NaN       NaN      NaN    NaN
+ census1990_A40 Random rows      unione  163.393     146.740   0.417        NaN      1808.0         1823.0    99.177    100.0    NaN
+ census1990_A40 Beam search      unione   83.754      75.459   4.450   116401.0      1756.0         1823.0    96.325    100.0    NaN
+ census1990_A40        MCTS      unione   12.446       9.879   0.710    41964.0       867.0         1823.0    47.559    100.0    NaN
+ census1990_A50 DivExplorer      unione      NaN         NaN     NaN        NaN         NaN            NaN       NaN      NaN    NaN
+ census1990_A50 Random rows      unione  358.923     341.312   0.461        NaN      1822.0         1863.0    97.799    100.0    NaN
+ census1990_A50 Beam search      unione  157.861     146.152   7.874   229227.0      1794.0         1863.0    96.296    100.0    NaN
+ census1990_A50        MCTS      unione   11.098       7.649   0.552    46671.0       855.0         1863.0    45.894    100.0    NaN
+census1990_Aall DivExplorer      unione      NaN         NaN     NaN        NaN         NaN            NaN       NaN      NaN    NaN
+census1990_Aall Random rows      unione      NaN         NaN     NaN        NaN         NaN            NaN       NaN      NaN    NaN
+census1990_Aall Beam search      unione  225.419     207.710  10.297   333874.0      1842.0         1875.0    98.240    100.0    NaN
+census1990_Aall        MCTS      unione   25.624      22.691   0.893    86755.0       947.0         1875.0    50.507    100.0    NaN
+
+Note:
+  census1990_A40 / DivExplorer: timeout (600 s)
+  census1990_A40 / Random rows: campioni=19528, frequenti=None, importanti_trovati=1808, fermato_da=pazienza, evaluation=matrix, output=important, riga=pesata, attributi=uniforme
+  census1990_A40 / Beam search: passi=1623, valutazioni=2512211, frequenti=116401, riserva=101350, fermato_da=pazienza
+  census1990_A40 / MCTS: iterazioni=21430, valutazioni=733443, nodi=14434, frequenti=41964, fermato_da=pazienza
+  census1990_A50 / DivExplorer: timeout (600 s)
+  census1990_A50 / Random rows: campioni=40706, frequenti=None, importanti_trovati=1822, fermato_da=pazienza, evaluation=matrix, output=important, riga=pesata, attributi=uniforme
+  census1990_A50 / Beam search: passi=2161, valutazioni=3834098, frequenti=229227, riserva=208514, fermato_da=pazienza
+  census1990_A50 / MCTS: iterazioni=15827, valutazioni=561775, nodi=11324, frequenti=46671, fermato_da=pazienza
+  census1990_Aall / DivExplorer: timeout (600 s)
+  census1990_Aall / Random rows: timeout (600 s)
+  census1990_Aall / Beam search: passi=2588, valutazioni=4867390, frequenti=333874, riserva=308871, fermato_da=pazienza
+  census1990_Aall / MCTS: iterazioni=31848, valutazioni=883130, nodi=22305, frequenti=86755, fermato_da=pazienza
+
+Salvato in /Users/jacoposantolupo/Desktop/Polito/tesi/codice_tesi/divexplorer/benchmarks/results/large/census90_40-census90_50-census90_all_ms0.05_K2000_eps-auto_tau2.0_m12.csv
+Match salvato in /Users/jacoposantolupo/Desktop/Polito/tesi/codice_tesi/divexplorer/benchmarks/results/large/census90_40-census90_50-census90_all_ms0.05_K2000_eps-auto_tau2.0_m12_match.csv
+Sottogruppi salvati in /Users/jacoposantolupo/Desktop/Polito/tesi/codice_tesi/divexplorer/benchmarks/results/large/sottogruppi
+Dataset Census 1990 dalla cache: /Users/jacoposantolupo/Desktop/Polito/tesi/codice_tesi/divexplorer/benchmarks/data_cache/census1990_n100000_rf_seed0.pkl
+  Census 1990: 40 attributi: ['iYearsch', 'dIndustry', 'dOccup', 'dTravtime', 'dAge', 'dHour89', 'dDepart', 'dHours', 'iFertil', 'iClass', 'iRPOB', 'iRelat1', 'dAncstry1', 'iRspouse', 'iMarital', 'iRagechld', 'iYearwrk', 'dWeek89', 'iMeans', 'iRiders', 'iRlabor', 'iWorklwk', 'dAncstry2', 'iRvetserv', 'iLooking', 'iTmpabsnt', 'iSex', 'iMobility', 'iMilitary', 'iWork89', 'dYrsserv', 'iImmigr', 'iEnglish', 'dPOB', 'iSchool', 'iDisabl1', 'iCitizen', 'iLang1', 'iDisabl2', 'iWWII']
+
+=== census1990_A40: 100000 righe, 40 attributi, outcome fp (bool), min_support=0.05, tau=2.0, eps=0.05

@@ -1,0 +1,9 @@
+dataset,riferimento,trovati_da,sottogruppi,percentuale
+nyc_sqf_A20,DivExplorer,nessuno,0,0.0
+nyc_sqf_A20,DivExplorer,solo random,0,0.0
+nyc_sqf_A20,DivExplorer,solo beam,0,0.0
+nyc_sqf_A20,DivExplorer,solo mcts,0,0.0
+nyc_sqf_A20,DivExplorer,solo random + beam,0,0.0
+nyc_sqf_A20,DivExplorer,solo random + mcts,0,0.0
+nyc_sqf_A20,DivExplorer,solo beam + mcts,0,0.0
+nyc_sqf_A20,DivExplorer,tutti,3,100.0

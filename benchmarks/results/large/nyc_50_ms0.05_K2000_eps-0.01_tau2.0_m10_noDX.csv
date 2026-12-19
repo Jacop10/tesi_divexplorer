@@ -1,0 +1,4 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+nyc_sqf_A50,Random rows,unione,820.26117875,815.606400917,0.302825927734375,,9427,14323,65.81721706346435,100.0,,"campioni=352252, frequenti=None, importanti_trovati=9427, fermato_da=pazienza, evaluation=matrix, output=important, riga=pesata, attributi=uniforme"
+nyc_sqf_A50,Beam search,unione,310.5823894590003,301.16831045900017,5.891510009765625,464407.0,13735,14323,95.89471479438664,100.0,,"passi=5734, valutazioni=7690757, frequenti=464407, riserva=411740, fermato_da=pazienza"
+nyc_sqf_A50,MCTS,unione,188.48151345800034,181.38887620800006,3.0474700927734375,556825.0,3491,14323,24.37338546393912,100.0,,"iterazioni=229796, valutazioni=3132467, nodi=146548, frequenti=556825, fermato_da=pazienza"

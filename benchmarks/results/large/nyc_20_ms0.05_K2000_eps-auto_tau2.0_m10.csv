@@ -1,0 +1,5 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+nyc_sqf_A20,DivExplorer,DivExplorer,32.16975062500023,32.16975062500023,0.6345367431640625,58808.0,3,3,100.0,100.0,0,
+nyc_sqf_A20,Random rows,DivExplorer,4.006775957999707,0.2147045829997296,0.171417236328125,,3,3,100.0,100.0,0,"campioni=2028, frequenti=None, importanti_trovati=3, fermato_da=pazienza, evaluation=matrix, output=important, riga=pesata, attributi=uniforme"
+nyc_sqf_A20,Beam search,DivExplorer,5.153004542000417,1.2064090420008142,0.3094940185546875,4359.0,3,3,100.0,100.0,0,"passi=260, valutazioni=149051, frequenti=4359, riserva=2117, fermato_da=pazienza"
+nyc_sqf_A20,MCTS,DivExplorer,3.0333165419997385,0.46942549999948824,0.1786956787109375,7928.0,3,3,100.0,100.0,0,"iterazioni=5737, valutazioni=84143, nodi=3637, frequenti=7928, fermato_da=pazienza"

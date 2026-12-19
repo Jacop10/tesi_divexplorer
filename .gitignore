@@ -164,4 +164,5 @@ cython_debug/
 benchmarks/data_cache/
 datasets/census_kdd/
 datasets/diabetes/
-datasets/hmda/
+datasets/hmda/datasets/census1990/
+datasets/nyc_sqf/

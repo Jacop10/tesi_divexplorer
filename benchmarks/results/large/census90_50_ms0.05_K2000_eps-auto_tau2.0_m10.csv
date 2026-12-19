@@ -1,0 +1,5 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+census1990_A50,DivExplorer,unione,,,,,,,,,,"crash (codice -9, memoria esaurita?)"
+census1990_A50,Random rows,unione,122.37456183300128,117.66542333300094,0.327545166015625,,1747.0,1862.0,93.82384532760473,100.0,,"campioni=51040, frequenti=None, importanti_trovati=1747, fermato_da=pazienza, evaluation=matrix, output=important, riga=pesata, attributi=uniforme"
+census1990_A50,Beam search,unione,158.5326605829996,146.5328089579998,7.6348724365234375,229227.0,1794.0,1862.0,96.34801288936627,100.0,,"passi=2161, valutazioni=3834098, frequenti=229227, riserva=208514, fermato_da=pazienza"
+census1990_A50,MCTS,unione,11.105044542000542,7.65295233300094,0.5499725341796875,46671.0,855.0,1862.0,45.91836734693877,100.0,,"iterazioni=15827, valutazioni=561775, nodi=11324, frequenti=46671, fermato_da=pazienza"

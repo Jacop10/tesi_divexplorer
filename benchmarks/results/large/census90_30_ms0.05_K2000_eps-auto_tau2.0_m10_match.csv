@@ -1,0 +1,9 @@
+dataset,riferimento,trovati_da,sottogruppi,percentuale
+census1990_A30,DivExplorer,nessuno,0,0.0
+census1990_A30,DivExplorer,solo random,34,2.045728038507822
+census1990_A30,DivExplorer,solo beam,12,0.7220216606498195
+census1990_A30,DivExplorer,solo mcts,0,0.0
+census1990_A30,DivExplorer,solo random + beam,812,48.856799037304455
+census1990_A30,DivExplorer,solo random + mcts,34,2.045728038507822
+census1990_A30,DivExplorer,solo beam + mcts,0,0.0
+census1990_A30,DivExplorer,tutti,770,46.32972322503009

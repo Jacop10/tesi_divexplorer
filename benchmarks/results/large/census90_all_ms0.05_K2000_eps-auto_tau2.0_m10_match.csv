@@ -1,0 +1,8 @@
+dataset,riferimento,trovati_da,sottogruppi,percentuale
+census1990_Aall,unione,solo random,36,1.8838304552590266
+census1990_Aall,unione,solo beam,160,8.372579801151229
+census1990_Aall,unione,solo mcts,0,0.0
+census1990_Aall,unione,solo random + beam,768,40.1883830455259
+census1990_Aall,unione,solo random + mcts,33,1.7268445839874411
+census1990_Aall,unione,solo beam + mcts,11,0.5756148613291471
+census1990_Aall,unione,tutti,903,47.252747252747255

@@ -1,0 +1,13 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+census1990_A40,DivExplorer,unione,,,,,,,,,,timeout (600 s)
+census1990_A40,Random rows,unione,163.393259167,146.73976933299855,0.416717529296875,,1808.0,1823.0,99.17718047174986,100.0,,"campioni=19528, frequenti=None, importanti_trovati=1808, fermato_da=pazienza, evaluation=matrix, output=important, riga=pesata, attributi=uniforme"
+census1990_A40,Beam search,unione,83.75356029199975,75.45946012499917,4.4499359130859375,116401.0,1756.0,1823.0,96.32473944048272,100.0,,"passi=1623, valutazioni=2512211, frequenti=116401, riserva=101350, fermato_da=pazienza"
+census1990_A40,MCTS,unione,12.446104458000264,9.879060999999638,0.7103118896484375,41964.0,867.0,1823.0,47.55896873285793,100.0,,"iterazioni=21430, valutazioni=733443, nodi=14434, frequenti=41964, fermato_da=pazienza"
+census1990_A50,DivExplorer,unione,,,,,,,,,,timeout (600 s)
+census1990_A50,Random rows,unione,358.9231001249991,341.3124742500004,0.4611053466796875,,1822.0,1863.0,97.7992485238862,100.0,,"campioni=40706, frequenti=None, importanti_trovati=1822, fermato_da=pazienza, evaluation=matrix, output=important, riga=pesata, attributi=uniforme"
+census1990_A50,Beam search,unione,157.8606053750009,146.15161445800004,7.87432861328125,229227.0,1794.0,1863.0,96.29629629629629,100.0,,"passi=2161, valutazioni=3834098, frequenti=229227, riserva=208514, fermato_da=pazienza"
+census1990_A50,MCTS,unione,11.09818025000095,7.64913345900095,0.5519256591796875,46671.0,855.0,1863.0,45.893719806763286,100.0,,"iterazioni=15827, valutazioni=561775, nodi=11324, frequenti=46671, fermato_da=pazienza"
+census1990_Aall,DivExplorer,unione,,,,,,,,,,timeout (600 s)
+census1990_Aall,Random rows,unione,,,,,,,,,,timeout (600 s)
+census1990_Aall,Beam search,unione,225.41937533300006,207.71049245799986,10.296539306640625,333874.0,1842.0,1875.0,98.24,100.0,,"passi=2588, valutazioni=4867390, frequenti=333874, riserva=308871, fermato_da=pazienza"
+census1990_Aall,MCTS,unione,25.623628540997743,22.69134479099739,0.8928070068359375,86755.0,947.0,1875.0,50.50666666666667,100.0,,"iterazioni=31848, valutazioni=883130, nodi=22305, frequenti=86755, fermato_da=pazienza"

@@ -1,0 +1,97 @@
+Dataset NYC Stop-and-Frisk dalla cache: /Users/jacoposantolupo/Desktop/Polito/tesi/codice_tesi/divexplorer/benchmarks/data_cache/nyc_sqf2012_n100000_seed0.pkl
+  NYC Stop-and-Frisk: 40 attributi: ['month', 'age', 'city', 'race', 'hour', 'weight', 'height', 'build', 'perobs', 'typeofid', 'haircolr', 'cs_furtv', 'frisked', 'ac_time', 'trhsloc', 'ac_incid', 'rf_furt', 'cs_casng', 'perstop', 'offunif', 'radio', 'offshld', 'forceuse', 'ac_cgdir', 'ac_proxm', 'inout', 'othpers', 'offverb', 'ac_evasv', 'cs_lkout', 'eyecolor', 'cs_descr', 'cs_other', 'ac_inves', 'pf_hands', 'rf_vcrim', 'ac_rept', 'cs_vcrim', 'sex', 'searched']
+
+=== nyc_sqf_A40: 100000 righe, 40 attributi, outcome arresto (bool), min_support=0.05, tau=2.0, eps=0.01
+Random rows : 466.4 s, 0.27 GB, nan frequenti, 6771 importanti
+Beam search : 118.8 s, 4.72 GB, 190641 frequenti, 7055 importanti
+MCTS        : 130.2 s, 1.98 GB, 371283 frequenti, 3770 importanti
+(riferimento: unione dei metodi, 7514 sottogruppi importanti)
+
+Match (sull'unione):
+  solo random                      269  (3.6%)
+  solo beam                        742  (9.9%)
+  solo mcts                          0  (0.0%)
+  solo random + beam              2733  (36.4%)
+  solo random + mcts               190  (2.5%)
+  solo beam + mcts                   1  (0.0%)
+  tutti                           3579  (47.6%)
+
+    dataset   algoritmo riferimento  tempo_s  t_ultimo_s  mem_GB  frequenti  importanti  importanti_su  recall_%  top10_%  falsi
+nyc_sqf_A40 Random rows      unione  466.389     462.056   0.269        NaN        6771           7514    90.112    100.0    NaN
+nyc_sqf_A40 Beam search      unione  118.768     111.677   4.725   190641.0        7055           7514    93.891    100.0    NaN
+nyc_sqf_A40        MCTS      unione  130.156     124.739   1.979   371283.0        3770           7514    50.173    100.0    NaN
+
+Note:
+  nyc_sqf_A40 / Random rows: campioni=208302, frequenti=None, importanti_trovati=6771, fermato_da=pazienza, evaluation=matrix, output=important, riga=pesata, attributi=uniforme
+  nyc_sqf_A40 / Beam search: passi=2873, valutazioni=3266807, frequenti=190641, riserva=164657, fermato_da=pazienza
+  nyc_sqf_A40 / MCTS: iterazioni=182895, valutazioni=2493272, nodi=110616, frequenti=371283, fermato_da=pazienza
+
+Salvato in /Users/jacoposantolupo/Desktop/Polito/tesi/codice_tesi/divexplorer/benchmarks/results/large/nyc_40_ms0.05_K2000_eps-0.01_tau2.0_m10_noDX.csv
+Match salvato in /Users/jacoposantolupo/Desktop/Polito/tesi/codice_tesi/divexplorer/benchmarks/results/large/nyc_40_ms0.05_K2000_eps-0.01_tau2.0_m10_noDX_match.csv
+Sottogruppi salvati in /Users/jacoposantolupo/Desktop/Polito/tesi/codice_tesi/divexplorer/benchmarks/results/large/sottogruppi
+Dataset NYC Stop-and-Frisk dalla cache: /Users/jacoposantolupo/Desktop/Polito/tesi/codice_tesi/divexplorer/benchmarks/data_cache/nyc_sqf2012_n100000_seed0.pkl
+  NYC Stop-and-Frisk: 50 attributi: ['month', 'age', 'city', 'race', 'hour', 'weight', 'height', 'build', 'perobs', 'typeofid', 'haircolr', 'cs_furtv', 'frisked', 'ac_time', 'trhsloc', 'ac_incid', 'rf_furt', 'cs_casng', 'perstop', 'offunif', 'radio', 'offshld', 'forceuse', 'ac_cgdir', 'ac_proxm', 'inout', 'othpers', 'offverb', 'ac_evasv', 'cs_lkout', 'eyecolor', 'cs_descr', 'cs_other', 'ac_inves', 'pf_hands', 'rf_vcrim', 'ac_rept', 'cs_vcrim', 'sex', 'searched', 'rf_vcact', 'rf_rfcmp', 'rf_attir', 'cs_bulge', 'cs_drgtr', 'rf_bulg', 'cs_cloth', 'ac_assoc', 'sb_hdobj', 'sb_other']
+
+=== nyc_sqf_A50: 100000 righe, 50 attributi, outcome arresto (bool), min_support=0.05, tau=2.0, eps=0.01
+Random rows : 820.3 s, 0.30 GB, nan frequenti, 9427 importanti
+Beam search : 310.6 s, 5.89 GB, 464407 frequenti, 13735 importanti
+MCTS        : 188.5 s, 3.05 GB, 556825 frequenti, 3491 importanti
+(riferimento: unione dei metodi, 14323 sottogruppi importanti)
+
+Match (sull'unione):
+  solo random                      470  (3.3%)
+  solo beam                       4888  (34.1%)
+  solo mcts                          0  (0.0%)
+  solo random + beam              5474  (38.2%)
+  solo random + mcts               118  (0.8%)
+  solo beam + mcts                   8  (0.1%)
+  tutti                           3365  (23.5%)
+
+    dataset   algoritmo riferimento  tempo_s  t_ultimo_s  mem_GB  frequenti  importanti  importanti_su  recall_%  top10_%  falsi
+nyc_sqf_A50 Random rows      unione  820.261     815.606   0.303        NaN        9427          14323    65.817    100.0    NaN
+nyc_sqf_A50 Beam search      unione  310.582     301.168   5.892   464407.0       13735          14323    95.895    100.0    NaN
+nyc_sqf_A50        MCTS      unione  188.482     181.389   3.047   556825.0        3491          14323    24.373    100.0    NaN
+
+Note:
+  nyc_sqf_A50 / Random rows: campioni=352252, frequenti=None, importanti_trovati=9427, fermato_da=pazienza, evaluation=matrix, output=important, riga=pesata, attributi=uniforme
+  nyc_sqf_A50 / Beam search: passi=5734, valutazioni=7690757, frequenti=464407, riserva=411740, fermato_da=pazienza
+  nyc_sqf_A50 / MCTS: iterazioni=229796, valutazioni=3132467, nodi=146548, frequenti=556825, fermato_da=pazienza
+
+Salvato in /Users/jacoposantolupo/Desktop/Polito/tesi/codice_tesi/divexplorer/benchmarks/results/large/nyc_50_ms0.05_K2000_eps-0.01_tau2.0_m10_noDX.csv
+Match salvato in /Users/jacoposantolupo/Desktop/Polito/tesi/codice_tesi/divexplorer/benchmarks/results/large/nyc_50_ms0.05_K2000_eps-0.01_tau2.0_m10_noDX_match.csv
+Sottogruppi salvati in /Users/jacoposantolupo/Desktop/Polito/tesi/codice_tesi/divexplorer/benchmarks/results/large/sottogruppi
+Dataset NYC Stop-and-Frisk dalla cache: /Users/jacoposantolupo/Desktop/Polito/tesi/codice_tesi/divexplorer/benchmarks/data_cache/nyc_sqf2012_n100000_seed0.pkl
+  NYC Stop-and-Frisk: 60 attributi: ['month', 'age', 'city', 'race', 'hour', 'weight', 'height', 'build', 'perobs', 'typeofid', 'haircolr', 'cs_furtv', 'frisked', 'ac_time', 'trhsloc', 'ac_incid', 'rf_furt', 'cs_casng', 'perstop', 'offunif', 'radio', 'offshld', 'forceuse', 'ac_cgdir', 'ac_proxm', 'inout', 'othpers', 'offverb', 'ac_evasv', 'cs_lkout', 'eyecolor', 'cs_descr', 'cs_other', 'ac_inves', 'pf_hands', 'rf_vcrim', 'ac_rept', 'cs_vcrim', 'sex', 'searched', 'rf_vcact', 'rf_rfcmp', 'rf_attir', 'cs_bulge', 'cs_drgtr', 'rf_bulg', 'cs_cloth', 'ac_assoc', 'sb_hdobj', 'sb_other', 'pf_hcuff', 'ac_other', 'rf_othsw', 'ac_stsnd', 'cs_objcs', 'pf_wall', 'rf_knowl', 'contrabn', 'knifcuti', 'rf_verbl']
+
+=== nyc_sqf_A60: 100000 righe, 60 attributi, outcome arresto (bool), min_support=0.05, tau=2.0, eps=0.01
+Random rows : 1449.9 s, 0.35 GB, nan frequenti, 13610 importanti
+Beam search : 1071.1 s, 5.66 GB, 1364205 frequenti, 23141 importanti
+MCTS        : 320.9 s, 5.23 GB, 809019 frequenti, 5665 importanti
+(riferimento: unione dei metodi, 23846 sottogruppi importanti)
+
+Match (sull'unione):
+  solo random                      528  (2.2%)
+  solo beam                      10193  (42.7%)
+  solo mcts                          3  (0.0%)
+  solo random + beam              7460  (31.3%)
+  solo random + mcts               174  (0.7%)
+  solo beam + mcts                  40  (0.2%)
+  tutti                           5448  (22.8%)
+
+    dataset   algoritmo riferimento  tempo_s  t_ultimo_s  mem_GB  frequenti  importanti  importanti_su  recall_%  top10_%  falsi
+nyc_sqf_A60 Random rows      unione 1449.946    1444.621   0.347        NaN       13610          23846    57.075    100.0    NaN
+nyc_sqf_A60 Beam search      unione 1071.109    1053.102   5.659  1364205.0       23141          23846    97.044    100.0    NaN
+nyc_sqf_A60        MCTS      unione  320.937     311.818   5.230   809019.0        5665          23846    23.757    100.0    NaN
+
+Note:
+  nyc_sqf_A60 / Random rows: campioni=563608, frequenti=None, importanti_trovati=13610, fermato_da=pazienza, evaluation=matrix, output=important, riga=pesata, attributi=uniforme
+  nyc_sqf_A60 / Beam search: passi=12278, valutazioni=19391033, frequenti=1364205, riserva=1247836, fermato_da=pazienza
+  nyc_sqf_A60 / MCTS: iterazioni=303718, valutazioni=5924856, nodi=179426, frequenti=809019, fermato_da=pazienza
+
+Salvato in /Users/jacoposantolupo/Desktop/Polito/tesi/codice_tesi/divexplorer/benchmarks/results/large/nyc_60_ms0.05_K2000_eps-0.01_tau2.0_m10_noDX.csv
+Match salvato in /Users/jacoposantolupo/Desktop/Polito/tesi/codice_tesi/divexplorer/benchmarks/results/large/nyc_60_ms0.05_K2000_eps-0.01_tau2.0_m10_noDX_match.csv
+Sottogruppi salvati in /Users/jacoposantolupo/Desktop/Polito/tesi/codice_tesi/divexplorer/benchmarks/results/large/sottogruppi
+Dataset NYC Stop-and-Frisk dalla cache: /Users/jacoposantolupo/Desktop/Polito/tesi/codice_tesi/divexplorer/benchmarks/data_cache/nyc_sqf2012_n100000_seed0.pkl
+  NYC Stop-and-Frisk: 74 attributi: ['month', 'age', 'city', 'race', 'hour', 'weight', 'height', 'build', 'perobs', 'typeofid', 'haircolr', 'cs_furtv', 'frisked', 'ac_time', 'trhsloc', 'ac_incid', 'rf_furt', 'cs_casng', 'perstop', 'offunif', 'radio', 'offshld', 'forceuse', 'ac_cgdir', 'ac_proxm', 'inout', 'othpers', 'offverb', 'ac_evasv', 'cs_lkout', 'eyecolor', 'cs_descr', 'cs_other', 'ac_inves', 'pf_hands', 'rf_vcrim', 'ac_rept', 'cs_vcrim', 'sex', 'searched', 'rf_vcact', 'rf_rfcmp', 'rf_attir', 'cs_bulge', 'cs_drgtr', 'rf_bulg', 'cs_cloth', 'ac_assoc', 'sb_hdobj', 'sb_other', 'pf_hcuff', 'ac_other', 'rf_othsw', 'ac_stsnd', 'cs_objcs', 'pf_wall', 'rf_knowl', 'contrabn', 'knifcuti', 'rf_verbl', 'pf_other', 'sb_outln', 'pf_grnd', 'sb_admis', 'pf_ptwep', 'othrweap', 'pf_drwep', 'pistol', 'explnstp', 'pf_baton', 'pf_pepsp', 'asltweap', 'riflshot', 'machgun']
+
+=== nyc_sqf_Aall: 100000 righe, 74 attributi, outcome arresto (bool), min_support=0.05, tau=2.0, eps=0.01

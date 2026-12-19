@@ -1,0 +1,17 @@
+dataset,riferimento,trovati_da,sottogruppi,percentuale
+nyc_sqf_A20,DivExplorer,nessuno,0,0.0
+nyc_sqf_A20,DivExplorer,solo random,2,0.21208907741251326
+nyc_sqf_A20,DivExplorer,solo beam,1,0.10604453870625663
+nyc_sqf_A20,DivExplorer,solo mcts,0,0.0
+nyc_sqf_A20,DivExplorer,solo random + beam,10,1.0604453870625663
+nyc_sqf_A20,DivExplorer,solo random + mcts,29,3.0752916224814424
+nyc_sqf_A20,DivExplorer,solo beam + mcts,0,0.0
+nyc_sqf_A20,DivExplorer,tutti,901,95.54612937433723
+nyc_sqf_A30,DivExplorer,nessuno,11,0.34810126582278483
+nyc_sqf_A30,DivExplorer,solo random,135,4.272151898734177
+nyc_sqf_A30,DivExplorer,solo beam,76,2.4050632911392404
+nyc_sqf_A30,DivExplorer,solo mcts,0,0.0
+nyc_sqf_A30,DivExplorer,solo random + beam,873,27.626582278481013
+nyc_sqf_A30,DivExplorer,solo random + mcts,148,4.6835443037974684
+nyc_sqf_A30,DivExplorer,solo beam + mcts,0,0.0
+nyc_sqf_A30,DivExplorer,tutti,1917,60.664556962025316

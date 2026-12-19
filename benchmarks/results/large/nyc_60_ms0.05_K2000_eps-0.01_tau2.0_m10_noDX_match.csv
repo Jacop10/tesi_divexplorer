@@ -1,0 +1,8 @@
+dataset,riferimento,trovati_da,sottogruppi,percentuale
+nyc_sqf_A60,unione,solo random,528,2.2142078335989264
+nyc_sqf_A60,unione,solo beam,10193,42.74511448460958
+nyc_sqf_A60,unione,solo mcts,3,0.012580726327266627
+nyc_sqf_A60,unione,solo random + beam,7460,31.28407280046968
+nyc_sqf_A60,unione,solo random + mcts,174,0.7296821269814644
+nyc_sqf_A60,unione,solo beam + mcts,40,0.16774301769688837
+nyc_sqf_A60,unione,tutti,5448,22.846599010316197

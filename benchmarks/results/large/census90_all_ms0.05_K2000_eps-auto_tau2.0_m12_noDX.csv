@@ -1,0 +1,4 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+census1990_Aall,Random rows,unione,647.4492825839989,629.1149594999988,0.5010833740234375,,1878,1921,97.76158250910984,100.0,,"campioni=72628, frequenti=None, importanti_trovati=1878, fermato_da=pazienza, evaluation=matrix, output=important, riga=pesata, attributi=uniforme"
+census1990_Aall,Beam search,unione,230.5597995829994,211.49306741700275,9.058380126953125,333874.0,1842,1921,95.8875585632483,100.0,,"passi=2588, valutazioni=4867390, frequenti=333874, riserva=308871, fermato_da=pazienza"
+census1990_Aall,MCTS,unione,25.611822249997203,22.659150999999838,0.89349365234375,86755.0,947,1921,49.297241020301925,100.0,,"iterazioni=31848, valutazioni=883130, nodi=22305, frequenti=86755, fermato_da=pazienza"

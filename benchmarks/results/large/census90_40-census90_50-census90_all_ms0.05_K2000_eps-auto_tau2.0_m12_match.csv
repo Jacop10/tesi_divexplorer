@@ -1,0 +1,18 @@
+dataset,riferimento,trovati_da,sottogruppi,percentuale
+census1990_A40,unione,solo random,29,1.5907844212835984
+census1990_A40,unione,solo beam,14,0.7679648930334614
+census1990_A40,unione,solo mcts,0,0.0
+census1990_A40,unione,solo random + beam,913,50.082281952825014
+census1990_A40,unione,solo random + mcts,38,2.084476138233681
+census1990_A40,unione,solo beam + mcts,1,0.05485463521667581
+census1990_A40,unione,tutti,828,45.41963795940757
+census1990_A50,unione,solo random,35,1.8786902844873858
+census1990_A50,unione,solo beam,41,2.200751476113795
+census1990_A50,unione,solo mcts,0,0.0
+census1990_A50,unione,solo random + beam,932,50.026838432635536
+census1990_A50,unione,solo random + mcts,34,1.8250134192163177
+census1990_A50,unione,solo beam + mcts,0,0.0
+census1990_A50,unione,tutti,821,44.06870638754697
+census1990_Aall,unione,solo beam,928,49.49333333333333
+census1990_Aall,unione,solo mcts,33,1.76
+census1990_Aall,unione,tutti,914,48.74666666666667

@@ -1,0 +1,9 @@
+dataset,algoritmo,riferimento,tempo_s,t_ultimo_s,mem_GB,frequenti,importanti,importanti_su,recall_%,top10_%,falsi,note
+nyc_sqf_A20,DivExplorer,DivExplorer,32.20859612499953,32.20859612499953,0.6419525146484375,58808.0,943,943,100.0,100.0,0,
+nyc_sqf_A20,Random rows,DivExplorer,18.18705512500037,14.425062582999999,0.172515869140625,,942,943,99.89395546129374,100.0,0,"campioni=9550, frequenti=None, importanti_trovati=942, fermato_da=pazienza, evaluation=matrix, output=important, riga=pesata, attributi=uniforme"
+nyc_sqf_A20,Beam search,DivExplorer,18.769253041999946,11.66291850000016,0.6200408935546875,11996.0,912,943,96.71261930010604,100.0,0,"passi=727, valutazioni=402600, frequenti=11996, riserva=5920, fermato_da=pazienza"
+nyc_sqf_A20,MCTS,DivExplorer,39.49928850000015,37.29603941700043,1.01605224609375,41704.0,930,943,98.62142099681867,100.0,0,"iterazioni=107195, valutazioni=1335541, nodi=34304, frequenti=41704, fermato_da=pazienza"
+nyc_sqf_A30,DivExplorer,DivExplorer,575.7951492909997,575.7951492909997,6.2674713134765625,6825480.0,3160,3160,100.0,100.0,0,
+nyc_sqf_A30,Random rows,DivExplorer,112.1413823339999,108.06556987499971,0.220550537109375,,3073,3160,97.24683544303798,100.0,0,"campioni=54703, frequenti=None, importanti_trovati=3073, fermato_da=pazienza, evaluation=matrix, output=important, riga=pesata, attributi=uniforme"
+nyc_sqf_A30,Beam search,DivExplorer,28.632101333999344,23.2403609590001,1.391082763671875,46164.0,2866,3160,90.69620253164557,100.0,0,"passi=1106, valutazioni=934382, frequenti=46164, riserva=36476, fermato_da=pazienza"
+nyc_sqf_A30,MCTS,DivExplorer,65.71315458400022,61.41745175000051,1.3482513427734375,151956.0,2065,3160,65.34810126582279,20.0,0,"iterazioni=117319, valutazioni=1845221, nodi=56205, frequenti=151956, fermato_da=pazienza"
