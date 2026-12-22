@@ -166,3 +166,6 @@ datasets/census_kdd/
 datasets/diabetes/
 datasets/hmda/datasets/census1990/
 datasets/nyc_sqf/
+datasets/census1990/
+datasets/hmda/
+datasets/nyc_sqf/
