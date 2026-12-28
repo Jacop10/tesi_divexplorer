@@ -36,15 +36,81 @@ import random
 import sys
 import time
 
-import numpy as np
 import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))          # cartella principale del repository
 sys.path.insert(0, HERE)
 
+import divexplorer.approximate_algorithms.adaptive_divergence as ad  # noqa: E402
 from divexplorer.approximate_algorithms.adaptive_divergence import (  # noqa: E402
     Dataset, adaptive_coverage_discovery, format_itemset)
+
+
+# ---------------------------------------------------------------------------
+# Scelta del migliore veloce (stesso risultato del codice del prof.)
+# ---------------------------------------------------------------------------
+# Nel codice del prof. la scelta del migliore a ogni turno chiama marginal_gain per
+# ogni sottogruppo interessante visto, e marginal_gain scorre le righe positive una
+# per una. Con molti positivi (HMDA: 93.449) e molti sottogruppi e' lentissimo.
+#
+# Trucco: v(x) assume pochi valori diversi (0 e gli ex dei sottogruppi scelti), quindi
+# le righe positive si dividono in "livelli" (bitmask delle righe con lo stesso v) e
+#     guadagno(T) = somma sui livelli di |T+ AND livello| * max(0, ex(T) - valore)
+# Si sostituiscono marginal_gain e apply_itemset_to_coverage del modulo del prof.
+# (il suo file non cambia): la nuova apply fa tutto quello che faceva la vecchia
+# (aggiorna v e w riga per riga, quindi i pesi del campionamento sono identici) e in
+# piu' aggiorna i livelli.
+
+_marginal_gain_originale = ad.marginal_gain
+_apply_originale = ad.apply_itemset_to_coverage
+_LIVELLI = {}                      # id(v) -> (v, [(valore, bitmask), ...])
+
+
+def _livelli(v):
+    voce = _LIVELLI.get(id(v))
+    if voce is None or voce[0] is not v:
+        gruppi = {}
+        for i, val in enumerate(v):                 # una volta sola per ogni v
+            gruppi[val] = gruppi.get(val, 0) | (1 << i)
+        voce = (v, sorted(gruppi.items()))
+        _LIVELLI[id(v)] = voce
+    return voce[1]
+
+
+def marginal_gain_veloce(stats, v):
+    ex = stats.excess_fraction
+    if ex <= 0.0:
+        return 0.0
+    pm = stats.pos_mask
+    g = 0.0
+    for val, mask in _livelli(v):
+        if ex > val:
+            g += (pm & mask).bit_count() * (ex - val)
+    return g
+
+
+def apply_veloce(stats, v, w, one_minus_p):
+    livelli = _livelli(v)                           # prima che v cambi
+    gain = _apply_originale(stats, v, w, one_minus_p)
+    ex, pm = stats.excess_fraction, stats.pos_mask
+    nuovi, salita = [], 0
+    for val, mask in livelli:
+        if ex > val and mask & pm:
+            salita |= mask & pm
+            mask &= ~pm
+        if mask:
+            nuovi.append((val, mask))
+    if salita:
+        nuovi.append((ex, salita))
+    _LIVELLI[id(v)] = (v, nuovi)
+    return gain
+
+
+def usa_scelta_veloce(si):
+    _LIVELLI.clear()
+    ad.marginal_gain = marginal_gain_veloce if si else _marginal_gain_originale
+    ad.apply_itemset_to_coverage = apply_veloce if si else _apply_originale
 
 
 def prepara(df, attrs, outcome, kind):
@@ -74,39 +140,49 @@ def interessanti_divexplorer(df, attrs, outcome, s, delta):
     return items, time.perf_counter() - t
 
 
-def _bits_to_idx(mask, n):
-    b = np.frombuffer(mask.to_bytes((n + 7) // 8, "little"), dtype=np.uint8)
-    return np.flatnonzero(np.unpackbits(b, bitorder="little")[:n])
-
-
 def greedy_veloce(stats, n_pos, k):
-    """Stesso risultato di greedy_summarize del prof. (guadagno = somma sui positivi del
-    sottogruppo di max(0, ex - v(x)), a parita' vince il piu' corto), ma con numpy:
-    con decine di migliaia di sottogruppi la versione in Python puro e' troppo lenta."""
+    """Stesso greedy di greedy_summarize del prof. (guadagno = somma sui positivi del
+    sottogruppo di max(0, ex - v(x)), a parita' vince il piu' corto), ma senza
+    scorrere le righe una per una.
+
+    Dopo j scelte, v(x) assume al massimo j + 1 valori diversi (0 e gli ex dei
+    sottogruppi scelti). Si tengono le righe positive divise in "livelli" (bitmask
+    delle righe con lo stesso v); il guadagno di T e' allora
+        somma sui livelli di |T+ AND livello| * max(0, ex(T) - valore del livello)
+    cioe' poche AND e conteggi di bit. Usa poca memoria anche con centinaia di
+    migliaia di positivi (HMDA), al contrario di una versione con array numpy."""
     stats = [st for st in stats if st.excess_fraction > 0]
-    if not stats:
-        return [], 0.0
-    idx = [_bits_to_idx(st.pos_mask, n_pos) for st in stats]
-    lens = np.array([len(i) for i in idx])
-    cols = np.concatenate(idx)
-    ex = np.repeat([st.excess_fraction for st in stats], lens)
-    starts = np.concatenate([[0], np.cumsum(lens)[:-1]])
-    length = np.array([len(st.items) for st in stats])
-    v = np.zeros(n_pos)
-    chosen, total, used = [], 0.0, np.zeros(len(stats), bool)
+    livelli = [(0.0, (1 << n_pos) - 1)]          # (valore di v, righe positive)
+    chosen, total, used = [], 0.0, set()
     for _ in range(k):
-        gain = np.add.reduceat(np.maximum(0.0, ex - v[cols]), starts)
-        gain[used] = -1.0
-        best = gain.max()
-        if best <= 1e-12:
+        best, best_g = None, 1e-12
+        for j, st in enumerate(stats):
+            if j in used:
+                continue
+            ex, pm = st.excess_fraction, st.pos_mask
+            g = 0.0
+            for val, mask in livelli:
+                if ex > val:
+                    g += (pm & mask).bit_count() * (ex - val)
+            if g > best_g + 1e-12 or (best is not None and abs(g - best_g) <= 1e-12
+                                      and len(st.items) < len(stats[best].items)):
+                best, best_g = j, g
+        if best is None:
             break
-        tied = np.flatnonzero(gain >= best - 1e-12)
-        j = tied[np.argmin(length[tied])]
-        i = idx[j]
-        v[i] = np.maximum(v[i], stats[j].excess_fraction)
-        used[j] = True
-        chosen.append(stats[j])
-        total += gain[j]
+        st = stats[best]
+        ex, pm = st.excess_fraction, st.pos_mask
+        nuovi, salita = [], 0
+        for val, mask in livelli:
+            if ex > val and mask & pm:
+                salita |= mask & pm
+                mask &= ~pm
+            if mask:
+                nuovi.append((val, mask))
+        nuovi.append((ex, salita))
+        livelli = nuovi
+        used.add(best)
+        chosen.append(st)
+        total += best_g
     return chosen, total
 
 
@@ -130,6 +206,8 @@ def main():
     p.add_argument("--min-support", type=float, default=0.05, help="s")
     p.add_argument("--delta", type=float, default=0.03, help="divergenza minima")
     p.add_argument("--k", type=int, default=10, help="sottogruppi nel riassunto")
+    p.add_argument("--delta-min", type=float, default=None,
+                   help="guadagno minimo per turno Delta_min (default s * delta * |D|)")
     p.add_argument("--gamma", type=float, default=0.5, help="margine (soglia = (1-gamma) q_r)")
     p.add_argument("--eta", type=float, default=0.05, help="probabilita' di fallimento")
     p.add_argument("--N", type=int, default=None,
@@ -160,6 +238,9 @@ def main():
                    help="togliere gli attributi con un valore su almeno questa frazione di righe")
     p.add_argument("--greedy", action="store_true",
                    help="calcolare anche il riferimento (DivExplorer + greedy offline)")
+    p.add_argument("--scelta-originale", action="store_true",
+                   help="scelta del migliore con il codice del prof. (lenta); default: "
+                        "versione veloce con lo stesso risultato")
     p.add_argument("--seed", type=int, default=0)
     args = p.parse_args()
     max_len = args.max_len or None
@@ -182,11 +263,13 @@ def main():
               f"weighting={args.weighting}, ceiling_buffer={args.ceiling_buffer}, "
               f"miner={args.miner}, strategia={args.strategia}"
               f"{f', B={args.B}, L={args.L}, workers={args.workers}' if args.strategia == 'random_subsampling' else ''}"
-              f", Delta_min={s * delta * ds.n_instances:.1f}, W0={W0:.1f}  "
+              f", scelta={'originale' if args.scelta_originale else 'veloce'}"
+              f", Delta_min={args.delta_min if args.delta_min is not None else s * delta * ds.n_instances:.1f}, W0={W0:.1f}  "
               f"(preparazione {t_prep:.1f} s)", flush=True)
 
+        usa_scelta_veloce(not args.scelta_originale)
         res = adaptive_coverage_discovery(
-            ds, s=s, delta=delta, k=args.k, gamma=args.gamma, eta=args.eta,
+            ds, s=s, delta=delta, k=args.k, delta_min=args.delta_min, gamma=args.gamma, eta=args.eta,
             fixed_sample_size=args.N, max_rounds=args.max_rounds, mode=args.mode, weighting=args.weighting,
             ceiling_buffer=args.ceiling_buffer, max_add_per_round=args.max_add,
             item_min_count=args.item_min_count, mining_strategy=args.strategia,
@@ -211,12 +294,13 @@ def main():
         stampa_riassunto("Riassunto dell'algoritmo", res.summary)
 
         riga = {"dataset": nome, "righe": ds.n_instances, "attributi": len(ds.attributes),
-                "p": ds.p, "s": s, "delta": delta, "k": args.k, "max_rounds": args.max_rounds, "gamma": args.gamma,
+                "p": ds.p, "s": s, "delta": delta, "k": args.k, "delta_min": args.delta_min, "max_rounds": args.max_rounds, "gamma": args.gamma,
                 "eta": args.eta, "N": args.N or "teorico", "max_len": max_len,
                 "mode": args.mode, "weighting": args.weighting,
                 "ceiling_buffer": args.ceiling_buffer, "max_add": args.max_add,
                 "miner": args.miner, "strategia": args.strategia, "B": args.B, "L": args.L,
                 "workers": args.workers, "seed": args.seed,
+                "scelta": "originale" if args.scelta_originale else "veloce",
                 "tempo_alg_s": t_alg, "tempo_ricerca_campione_s": t_mine,
                 "turni": len(res.rounds), "verificati": res.total_candidates_verified,
                 "interessanti_visti": res.interesting_discovered,
@@ -250,6 +334,8 @@ def main():
     os.makedirs(out_dir, exist_ok=True)
     tag = (f"k{args.k}_d{args.delta}_s{args.min_support}_L{max_len}_{args.mode}_"
            f"{args.weighting}_{args.miner}_{args.strategia}_seed{args.seed}")
+    if args.delta_min is not None:
+        tag += f"_dmin{args.delta_min:g}"
     if args.gamma != 0.5:
         tag += f"_g{args.gamma}"
     if args.eta != 0.05:
@@ -268,6 +354,8 @@ def main():
         tag += f"_mitem{args.item_min_count}"
     if args.quasi_costanti is not None:
         tag += f"_qc{args.quasi_costanti}"
+    if args.scelta_originale:
+        tag += "_sceltaorig"
     if args.greedy:
         tag += "_greedy"
     out = os.path.join(out_dir, f"copertura_{'_'.join(args.datasets)}_{tag}.csv")

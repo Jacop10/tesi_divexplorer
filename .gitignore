@@ -169,3 +169,4 @@ datasets/nyc_sqf/
 datasets/census1990/
 datasets/hmda/
 datasets/nyc_sqf/
+*_log*.txt
