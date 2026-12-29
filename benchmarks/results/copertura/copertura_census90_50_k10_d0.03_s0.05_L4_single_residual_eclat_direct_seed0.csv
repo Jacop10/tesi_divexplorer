@@ -1,0 +1,2 @@
+dataset,righe,attributi,p,s,delta,k,delta_min,max_rounds,gamma,eta,N,max_len,mode,weighting,ceiling_buffer,max_add,miner,strategia,B,L,workers,seed,scelta,tempo_alg_s,tempo_ricerca_campione_s,turni,verificati,interessanti_visti,F_alg,W0
+census1990_A50,78881,50,0.04533411087587632,0.05,0.03,10,,,0.5,0.05,teorico,4,single,residual,,1,eclat,direct,10,,1,0,veloce,30.745264625000118,10.182576336000466,10,2081119,229899,3150.052129304589,3413.885219507866

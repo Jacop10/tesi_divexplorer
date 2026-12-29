@@ -1,0 +1,2 @@
+dataset,righe,attributi,p,s,delta,k,delta_min,max_rounds,gamma,eta,N,max_len,mode,weighting,ceiling_buffer,max_add,miner,strategia,B,L,workers,seed,scelta,tempo_alg_s,tempo_ricerca_campione_s,turni,verificati,interessanti_visti,F_alg,W0
+nyc_sqf_A30,100000,30,0.06092,0.05,0.03,10,,,0.5,0.05,teorico,5,single,residual,,1,eclat,direct,10,,1,0,veloce,106.49463012500019,57.30898208499957,10,3062460,29754,3424.0310583211262,5720.87536

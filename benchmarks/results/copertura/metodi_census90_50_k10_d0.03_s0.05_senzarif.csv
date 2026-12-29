@@ -1,0 +1,4 @@
+dataset,metodo,s,delta,k,importanti,interessanti,F,F_riferimento,percentuale,tempo_metodo_s,file
+census1990_A50,Random rows,0.05,0.03,10,1822,624,3137.9799148954585,,100.0,358.9231001249991,census1990_A50__census90_40-census90_50-census90_all_ms0.05_K2000_eps-auto_tau2.0_m12.pkl
+census1990_A50,Beam search,0.05,0.03,10,1794,598,3137.9799148954585,,100.0,157.8606053750009,census1990_A50__census90_40-census90_50-census90_all_ms0.05_K2000_eps-auto_tau2.0_m12.pkl
+census1990_A50,MCTS,0.05,0.03,10,855,253,3077.419713217783,,98.07008956971946,11.09818025000095,census1990_A50__census90_40-census90_50-census90_all_ms0.05_K2000_eps-auto_tau2.0_m12.pkl

@@ -1,0 +1,4 @@
+dataset,metodo,s,delta,k,importanti,interessanti,F,F_riferimento,percentuale,tempo_metodo_s,file
+nyc_sqf_A50,Random rows,0.05,0.03,10,9427,5643,4580.274047522179,,99.98504272239653,820.26117875,nyc_sqf_A50__nyc_50_ms0.05_K2000_eps-0.01_tau2.0_m10_noDX.pkl
+nyc_sqf_A50,Beam search,0.05,0.03,10,13735,9623,4580.9592343117565,,100.0,310.5823894590003,nyc_sqf_A50__nyc_50_ms0.05_K2000_eps-0.01_tau2.0_m10_noDX.pkl
+nyc_sqf_A50,MCTS,0.05,0.03,10,3491,2105,4576.997122288517,,99.91350911849284,188.48151345800034,nyc_sqf_A50__nyc_50_ms0.05_K2000_eps-0.01_tau2.0_m10_noDX.pkl
